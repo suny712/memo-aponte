@@ -1,0 +1,10 @@
+/* TEAM */
+Site: Memo Aponte
+URL: https://memoaponte.com
+Role: Celebrity & entertainment news in 8 languages (es, en, ar, zh, ja, ko, fr, ur)
+
+/* SITE */
+Name: Memo Aponte — Farándula, cine, música y deportes
+Standards: HTML5, CSS3, RSS 2.0, Schema.org NewsArticle
+Sitemap: https://memoaponte.com/sitemap.xml
+Feed: https://memoaponte.com/assets/feed.xml
