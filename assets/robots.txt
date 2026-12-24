@@ -1,0 +1,8 @@
+# Memo Aponte - robots.txt
+# Servir en la raiz del dominio: /robots.txt
+# Sustituir __SITE_ORIGIN__ por el dominio real (SITE_CONFIG.origin en index.html).
+# En el bundle actual este archivo se sirve como /assets/robots.txt.
+User-agent: *
+Allow: /
+
+Sitemap: __SITE_ORIGIN__/sitemap.xml
