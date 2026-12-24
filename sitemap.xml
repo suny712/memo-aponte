@@ -1,8 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Memo Aponte sitemap. Generado desde los datos del sitio (98 notas x 8 idiomas).
-     Sustituir https://memoaponte.com por el dominio real (SITE_CONFIG.origin en index.html)
-     y servir este archivo en la raiz del dominio: /sitemap.xml
-     En el bundle actual se sirve como /assets/sitemap.xml. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://memoaponte.com/#/es/</loc>

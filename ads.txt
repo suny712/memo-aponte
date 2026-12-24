@@ -1,7 +1,1 @@
-# Memo Aponte - ads.txt
-# Servir en la raiz del dominio: /ads.txt
-# Todavia no hay ID de editor de AdSense: no se inventa ninguno.
-# Cuando AdSense apruebe el sitio, poner el ID en SITE_CONFIG.adsensePublisherId
-# (index.html) y regenerar; la linea sera:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-# En el bundle actual este archivo se sirve como /assets/ads.txt.
+# Memo Aponte ads.txt - AdSense publisher ID approval ke baad yahan lagega
