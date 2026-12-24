@@ -2,9 +2,16 @@
 <html lang="es" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script>/* SEO: si la URL es una ruta limpia (/es/articulo/...), los assets viven en la raíz;
+   el preload del hero solo en portada/secciones, no al aterrizar en una nota. */
+(function(){try{var p=location.pathname||"/";
+if(/^\/(es|en|ar|zh|ja|ko|fr|ur)(\/|$)/.test(p)){var b=document.createElement("base");b.href="/";document.head.appendChild(b)}
+var art=/articulo\//.test(location.hash||"")||/\/articulo\//.test(p);
+if(!art){var l=document.createElement("link");l.rel="preload";l.as="image";l.href="assets/clint-eastwood.webp";l.setAttribute("fetchpriority","high");document.head.appendChild(l)}
+}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Memo Aponte, 24 dic 2026: Tom Holland volvería en «Avengers: Secret Wars» según Collider, Bunnie XO dice que un NDA la silenció, Lily-Rose Depp desea ser madre y Hollywood supera los 10.000 millones de dólares. Farándula, cine, música y deportes en 8 idiomas.">
+<meta name="description" content="Memo Aponte, 24 dic 2026: Katy Perry y Justin Trudeau patinan en Montreal con Daisy, rumor sin confirmar de Margot Robbie como villana de James Bond, «Nasty» gana su disputa con «Naughty» y muere Chuy Hernández. Farándula, cine, música y deportes en 8 idiomas.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#c8002e">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#100d12">
@@ -19,16 +26,36 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Memo Aponte">
 <meta property="og:title" content="Muere Clint Eastwood a los 96 años: se apaga el hombre que casi no hablaba y lo decía todo — Memo Aponte">
-<meta property="og:description" content="24 dic 2026: Tom Holland y «Secret Wars», Bunnie XO y Jelly Roll, Lily-Rose Depp y la taquilla de Hollywood. Noticias en 8 idiomas.">
+<meta property="og:description" content="24 dic 2026: Katy Perry y Justin Trudeau en Montreal, rumor de Margot Robbie y James Bond, «Nasty» contra «Naughty» y la muerte de Chuy Hernández. Noticias en 8 idiomas.">
 <meta property="og:image:alt" content="Clint Eastwood en 2019 (foto de archivo)">
-<meta property="og:image" content="assets/clint-eastwood.webp">
+<meta property="og:image" content="https://memoaponte.com/assets/clint-eastwood.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Muere Clint Eastwood a los 96 años — Memo Aponte">
-<meta name="twitter:description" content="24 dic 2026: Tom Holland, Bunnie XO, Lily-Rose Depp y Hollywood. Farándula, cine, música y deportes en 8 idiomas.">
-<meta name="twitter:image" content="assets/clint-eastwood.webp">
-<link rel="preload" as="image" href="assets/clint-eastwood.webp" fetchpriority="high">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"Memo Aponte","inLanguage":["es","en","ar","zh","ja","ko","fr","ur"],"sameAs":["https://www.youtube.com/@memoapont","https://www.facebook.com/share/1F74WWYYLj/","https://www.tiktok.com/@nemoapont","https://x.com/nemoaponte","https://www.instagram.com/memoapont"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Memo Aponte","inLanguage":["es","en","ar","zh","ja","ko","fr","ur"],"publisher":{"@type":"Organization","name":"Memo Aponte"}},{"@type":"Organization","name":"Memo Aponte","sameAs":["https://www.youtube.com/@memoapont","https://www.facebook.com/share/1F74WWYYLj/","https://www.tiktok.com/@nemoapont","https://x.com/nemoaponte","https://www.instagram.com/memoapont"]}]}</script>
+<meta name="twitter:description" content="24 dic 2026: Katy Perry, Margot Robbie, Jenna Ortega y Chuy Hernández. Farándula, cine, música y deportes en 8 idiomas.">
+<meta name="twitter:image" content="https://memoaponte.com/assets/clint-eastwood.webp">
+<meta name="twitter:image:alt" content="Clint Eastwood en 2019 (foto de archivo)">
+<meta property="og:url" content="https://memoaponte.com/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ur_PK">
+<meta name="author" content="Redacción Memo Aponte">
+<link rel="canonical" href="https://memoaponte.com/es/">
+<link rel="alternate" hreflang="es" href="https://memoaponte.com/es/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="en" href="https://memoaponte.com/en/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="ar" href="https://memoaponte.com/ar/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="zh" href="https://memoaponte.com/zh/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="ja" href="https://memoaponte.com/ja/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="ko" href="https://memoaponte.com/ko/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/" data-ma-hreflang="1">
+<link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/" data-ma-hreflang="1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"Memo Aponte","url":"https://memoaponte.com/es/","logo":{"@type":"ImageObject","url":"https://memoaponte.com/assets/icon-512.png","width":512,"height":512},"inLanguage":["es","en","ar","zh","ja","ko","fr","ur"],"sameAs":["https://www.youtube.com/@memoapont","https://www.facebook.com/share/1F74WWYYLj/","https://www.tiktok.com/@nemoapont","https://x.com/nemoaponte","https://www.instagram.com/memoapont"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Memo Aponte","url":"https://memoaponte.com/es/","inLanguage":["es","en","ar","zh","ja","ko","fr","ur"],"publisher":{"@type":"Organization","name":"Memo Aponte"}},{"@type":"Organization","name":"Memo Aponte","url":"https://memoaponte.com/es/","logo":{"@type":"ImageObject","url":"https://memoaponte.com/assets/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@memoapont","https://www.facebook.com/share/1F74WWYYLj/","https://www.tiktok.com/@nemoapont","https://x.com/nemoaponte","https://www.instagram.com/memoapont"]}]}</script>
 <title>Memo Aponte — Farándula, cine, música y deportes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -696,6 +723,13 @@ html[data-theme="dark"] .yt-btn:hover{background:var(--red);color:#fff;border-co
 .mainnav.scrolled{box-shadow:0 6px 18px rgba(16,8,16,.14)}
 .mainnav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .mainnav .wrap::-webkit-scrollbar{display:none}
+/* Afordancia de scroll en la nav de secciones (móvil): degradado + flecha */
+@media (max-width:760px){
+.mainnav .wrap{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent);padding-inline-end:34px}
+html[dir="rtl"] .mainnav .wrap{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 44px),transparent)}
+.mainnav::after{content:"›";position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);font-size:1.15rem;font-weight:800;color:var(--red);pointer-events:none}
+html[dir="rtl"] .mainnav::after{content:"‹"}
+}
 .nav-btn{white-space:nowrap;padding-top:11px;padding-bottom:11px}
 /* Ticker: una línea, pausa al pasar el ratón, flechas prev/next */
 .ticker{min-height:42px}
@@ -1128,6 +1162,7 @@ html[dir="rtl"] .cine-panel .bo-fill{background:linear-gradient(270deg,#ff5c73,v
  .rel-row{grid-template-columns:42px 1fr}
  .bo-row{grid-template-columns:22px 42px 1fr}
 }
+a.tag{text-decoration:none;display:inline-block}a.kicker{text-decoration:none}
 </style>
 </head>
 <body>
@@ -1590,7 +1625,7 @@ var BIRTHDAYS={
 es:[["Jane Fonda", "Actriz · cumple 89"], ["Samuel L. Jackson", "Actor · cumple 78"], ["Kiefer Sutherland", "Actor · cumple 60"], ["Ray Romano", "Actor y comediante · cumple 69"]],
 en:[["Jane Fonda", "Actress · turns 89"], ["Samuel L. Jackson", "Actor · turns 78"], ["Kiefer Sutherland", "Actor · turns 60"], ["Ray Romano", "Actor and comedian · turns 69"]],
 ar:[["جين فوندا", "ممثلة · تتم 89 عامًا"], ["صامويل إل. جاكسون", "ممثل · يتم 78 عامًا"], ["كيفر ساذرلاند", "ممثل · يتم 60 عامًا"], ["راي رومانو", "ممثل وكوميدي · يتم 69 عامًا"]]};
-var BOXOFFICE=[["Avengers: Doomsday",100,"$—"],["Dune: Parte tres",72,"$—"],["Jumanji",48,"$—"],["La bola negra",31,"$—"],["Tres adioses",18,"$—"]];
+var BOXOFFICE=[["Avengers: Doomsday",100,"$—"],["Dune: Parte tres",72,"$—"],["La bola negra",31,"$—"]];
 var LEGAL={
 es:{nosotros:{t:"Quiénes somos",b:"<p>Memo Aponte es un medio digital de entretenimiento en español, inglés, árabe, chino, japonés, coreano, francés y urdu dedicado a la farándula, el cine, la música, la televisión y el deporte espectáculo.</p><p>Cada nota cita su fuente y enlaza la publicación original. Las fotografías se publican con el crédito y la licencia indicados en cada nota; la mayoría procede de Wikimedia Commons y las imágenes de archivo se etiquetan como tales.</p><p>También publicamos video en YouTube: <a href='https://www.youtube.com/@memoapont' target='_blank' rel='noopener'>youtube.com/@memoapont</a>.</p>"},privacidad:{t:"Política de privacidad",b:"<p>Memo Aponte no pide registro ni cuentas para leer sus noticias y no vende datos personales.</p><p>Cuando la publicidad esté activa, proveedores como Google AdSense podrán usar cookies para mostrar anuncios según visitas anteriores. Puedes desactivar la publicidad personalizada en la configuración de anuncios de Google.</p><p>Los enlaces externos llevan a sitios de terceros con sus propias políticas.</p>"},cookies:{t:"Política de cookies",b:"<p>Este sitio puede usar cookies técnicas y, con la publicidad activa, cookies de terceros (por ejemplo Google AdSense) para medir audiencia y mostrar anuncios.</p><p>Puedes bloquear o eliminar cookies desde tu navegador.</p>"},terminos:{t:"Términos de uso",b:"<p>El contenido es informativo y de entretenimiento, elaborado a partir de las fuentes citadas en cada nota.</p><p>Las ilustraciones y textos propios pertenecen a Memo Aponte; las marcas citadas pertenecen a sus titulares.</p>"},contacto:{t:"Contacto",b:"<p>Para sugerencias, correcciones o asuntos comerciales, escríbenos a través de nuestro canal oficial:</p><p><a href='https://www.youtube.com/@memoapont' target='_blank' rel='noopener'>youtube.com/@memoapont</a></p>"}},
 en:{nosotros:{t:"About us",b:"<p>Memo Aponte is a digital entertainment outlet in Spanish, English, Arabic, Chinese, Japanese, Korean, French and Urdu covering celebrities, movies, music, television and sports.</p><p>Every story cites its source and links to the original reporting. Photographs are published with the credit and licence stated in each story; most come from Wikimedia Commons and archive images are labelled as such.</p><p>We also publish video on YouTube: <a href='https://www.youtube.com/@memoapont' target='_blank' rel='noopener'>youtube.com/@memoapont</a>.</p>"},privacidad:{t:"Privacy policy",b:"<p>Memo Aponte requires no registration or account to read the news and does not sell personal data.</p><p>When advertising is active, providers such as Google AdSense may use cookies to show ads based on previous visits. You can turn off personalized ads in your Google ad settings.</p><p>External links lead to third-party sites with their own policies.</p>"},cookies:{t:"Cookie policy",b:"<p>This site may use technical cookies and, once advertising is active, third-party cookies (for example Google AdSense) to measure audience and show ads.</p><p>You can block or delete cookies in your browser settings.</p>"},terminos:{t:"Terms of use",b:"<p>Content is informational and for entertainment, produced from the sources cited in each story.</p><p>Our illustrations and texts belong to Memo Aponte; cited brands belong to their owners.</p>"},contacto:{t:"Contact",b:"<p>For story tips, corrections or business enquiries, reach us through our official channel:</p><p><a href='https://www.youtube.com/@memoapont' target='_blank' rel='noopener'>youtube.com/@memoapont</a></p>"}},
@@ -2153,7 +2188,7 @@ function sideStoryHTML(a){return '<a class="side-story" href="'+maHashFor(state.
 function leadHTML(a,wide){var l=loc(a);
   if(wide)return '<a class="cat-lead-wide" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="'+esc(l.title)+'" width="1200" height="675" loading="lazy" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'"><div><span class="kicker">'+catName(a)+'</span><h2>'+esc(l.title)+'</h2><p>'+esc(l.excerpt)+'</p><div class="meta">'+U().byline+' · '+metaLine(a)+'</div></div></a>';
   return '<a class="cat-lead pick-lead" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="1200" height="800" loading="lazy" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'"><span class="pl-copy"><span class="kicker">'+esc(catName(a))+'</span><h3>'+esc(l.title)+'</h3><p>'+esc(l.excerpt)+'</p><div class="meta">'+esc(U().byline)+' · '+metaLine(a)+'</div></span></a>'}
-var THEATRES=[["Avengers: Doomsday","Marvel Studios","avengers-doomsday-record-taquilla"],["Dune: Parte tres","Warner Bros.","dune-parte-tres-china-cancelacion"],["La bola negra","Cine español","premios-forque-2026"],["Jumanji","Sony Pictures"],["Tres adioses","Cine europeo"]];
+var THEATRES=[["Avengers: Doomsday","Marvel Studios","avengers-doomsday-record-taquilla"],["Dune: Parte tres","Warner Bros.","dune-parte-tres-china-cancelacion"],["La bola negra","Cine español","premios-forque-2026"]];
 var RELEASES=[["23/12","Las nuevas desventuras de Cliff Booth","Netflix · Brad Pitt · David Fincher","cliff-booth-brad-pitt"],["24/12","Emily en París — temporada final","Netflix · Lily Collins","emily-en-paris-final"],["24/12","King — Shah Rukh Khan","Estreno mundial en cines","shah-rukh-khan-king-dubai"],["25/12","Año Cero: el nacimiento de Cristo","Cines en España · Deva Cassel","deva-cassel-el-hormiguero-22-diciembre"],["25/12","Harry Potter y la piedra filosofal — serie","HBO Max · 2 episodios","harry-potter-serie-navidad"],["15/01","Flor Vigna — nuevo sencillo","«No preguntes con quién» · con Ecko","flor-vigna-regreso"],["27/02","Gilberto Santa Rosa — Altos de Chavón","La Romana · Sold out","gilberto-santa-rosa-sold-out"]];
 function theatresHTML(){var c=CU();return THEATRES.map(function(t){var inner='<span class="rel-date">'+c.inCinemas+'</span><span><strong>'+t[0]+'</strong><small>'+t[1]+'</small></span>';return t[2]?'<a class="rel-row" href="'+maHashFor(state.lang,{type:"article",slug:t[2]})+'">'+inner+'</a>':'<div class="rel-row">'+inner+'</div>'}).join("")}
 function releasesHTML(){return RELEASES.map(function(r){return '<a class="rel-row" href="'+maHashFor(state.lang,{type:"article",slug:r[3]})+'"><span class="rel-date">'+r[0]+'</span><span><strong>'+r[1]+'</strong><small>'+r[2]+'</small></span></a>'}).join("")}
@@ -2293,7 +2328,7 @@ function renderTrending(){
   $("trending").innerHTML=["muere-clint-eastwood-96-anos", "bam-margera-detenido-florida-presunto-dui", "charli-xcx-responde-sky-ferreira-chains-of-love", "lucas-arnau-muerte-azul-gemela-recien-nacida", "marvel-doctor-doom-instagram-battleworld"].map(function(s,i){var a=bySlug(s);
     return '<a class="trend-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><span class="trend-num">'+(i+1)+'</span><div><span class="cat '+catClass(a.cat)+'">'+catName(a)+'</span><h4>'+esc(loc(a).title)+'</h4></div></a>'}).join("");
   var tags=["Clint Eastwood","Bam Margera","Lucas Arnau","Charli XCX","Sky Ferreira","Dirty Harry","Jackass","Chains of Love","Doctor Doom","Olivia Rodrigo"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 }
 function bindTags(){var b=document.querySelectorAll("[data-tag]");for(var i=0;i<b.length;i++)b[i].onclick=function(){
@@ -2335,13 +2370,13 @@ function openArticle(slug){
   var bodyHTML=l.body.slice(0,mid).map(function(p){return "<p>"+esc(p)+"</p>"}).join("")
     +'<div class="ad ad-inline"><div><small>'+u.ad+'</small><strong>728 × 90</strong></div></div>'
     +l.body.slice(mid).map(function(p){return "<p>"+esc(p)+"</p>"}).join("");
-  $("articleBody").innerHTML='<span class="kicker red">'+catName(a)+'</span><h1>'+esc(l.title)+'</h1>'
+  $("articleBody").innerHTML='<a class="kicker red" href="'+maHashFor(state.lang,{type:"cat",cat:CATKEY[a.cat]})+'">'+catName(a)+'</a><h1>'+esc(l.title)+'</h1>'
     +'<p class="deck">'+esc(l.excerpt)+'</p>'
     +'<div class="byline"><span class="who">'+u.byline+'</span><span>'+(a.d24?u.dateShort24:(a.d23?u.dateShort23:(a.d22?u.dateShort22:(a.d21?u.dateShort21:(a.d20?u.dateShort20:u.dateShort)))))+'</span><span>'+readMin(a)+' '+u.read+'</span></div>'
     +'<div class="art-tools"><button type="button" id="listenBtn">'+u.listen+'</button><button type="button" id="artBm" data-bm="'+a.slug+'">'+(savedStories[a.slug]?BM_SVG_ON+" "+u.savedStory:BM_SVG+" "+u.saveStory)+'</button></div>'
     +'<figure><img src="'+a.img+'" alt="'+esc(l.title)+'" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" style="object-position:'+a.pos+'"><figcaption>'+CU().credit+': '+esc(a.credit||'')+(a.creditUrl?' <a href="'+a.creditUrl+'" target="_blank" rel="noopener">Wikimedia Commons ↗</a>':'')+'. '+u.figcap+'</figcaption></figure>'
     +'<div class="body">'+bodyHTML+'</div>'
-    +'<div class="tags">'+a.tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("")+'</div>'
+    +'<div class="tags">'+a.tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("")+'</div>'
     +prevNextHTML(a)
     +'<div class="source-box"><strong>'+u.source+'</strong>'+u.sourceBy+' '+esc(a.source)+'. <a href="'+a.sourceUrl+'" target="_blank" rel="noopener">'+u.sourceLink+'</a>'+(a.sources?a.sources.map(function(x){return ' · <a href="'+x[1]+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'}).join(""):"")+'</div>';
   var related=(a.relatedSlug?[bySlug(a.relatedSlug)]:[]).concat(ARTICLES.filter(function(x){return x.slug!==slug&&x.slug!==a.relatedSlug&&x.cat===a.cat}))
@@ -2563,7 +2598,7 @@ mostReadHTML=maMostReadHTML;
 renderTrending=function(){
   $("trending").innerHTML=maMostReadHTML();
   var tags=["Clint Eastwood","50 Cent","Zelda","Paula Vázquez","Daisy Tomlinson","Bam Margera","Lucas Arnau","Charli XCX","Doctor Doom","Louis Tomlinson"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 };
 
@@ -2663,11 +2698,17 @@ function maPathFor(v){
   if(v.type==="article")return "/articulo/"+v.slug;
   if(v.type==="cat")return "/seccion/"+v.cat;
   if(v.type==="legal")return "/pagina/"+v.key;
+  if(v.type==="tag")return "/tag/"+encodeURIComponent(v.tag);
   return "/";
 }
 function maHashFor(lang,v){return "#/"+lang+maPathFor(v)}
-function maUrlFor(lang,v){return maOrigin()+location.pathname+maHashFor(lang,v)}
-function maAbsImg(img){return maOrigin()+location.pathname.replace(/[^/]*$/,"")+img}
+/* URL canónica limpia (SEO): https://memoaponte.com/es/articulo/<slug>/ — sin hash.
+   La navegación interna sigue con hash (funciona hoy en GitHub Pages sin prerender);
+   el router acepta también la ruta limpia al cargar (ver capa SEO al final). */
+function maUrlFor(lang,v){var p=maPathFor(v);return maOrigin()+"/"+lang+(p==="/"?"/":p+"/")}
+/* URL para compartir/copiar: con hash, abre la nota hoy mismo sin depender del prerender. */
+function maShareUrlFor(lang,v){return maOrigin()+"/"+maHashFor(lang,v)}
+function maAbsImg(img){return maOrigin()+"/"+String(img).replace(/^\//,"")}
 function maParseHash(h){
   h=(h||"#/").replace(/^#/,"");
   var parts=h.split("/").filter(function(p){return p!==""});
@@ -2677,6 +2718,7 @@ function maParseHash(h){
   if(parts[0]==="articulo"&&parts[1])return {lang:lang,type:"article",slug:decodeURIComponent(parts[1])};
   if(parts[0]==="seccion"&&parts[1])return {lang:lang,type:"cat",cat:parts[1]};
   if(parts[0]==="pagina"&&parts[1]&&MA_LEGAL_KEYS.indexOf(parts[1])>-1)return {lang:lang,type:"legal",key:parts[1]};
+  if(parts[0]==="tag"&&parts[1])return {lang:lang,type:"tag",tag:decodeURIComponent(parts[1])};
   return {lang:lang,type:"home"};
 }
 function maSetMeta(attr,key,content){
@@ -2745,7 +2787,7 @@ function maUpdateSEO(v,title,desc,img,type,article){
    se colocan en la raíz (/sitemap.xml, /robots.txt, /ads.txt). */
 function maSitemapFull(origin){
   origin=(origin||SITE_CONFIG.origin||"__SITE_ORIGIN__").replace(/\/$/,"");
-  var base=origin+(location.pathname||"/");
+  var base=origin;
   var views=[{type:"home"}]
     .concat(CATS.slice(1).map(function(c){return {type:"cat",cat:c}}))
     .concat(MA_LEGAL_KEYS.map(function(k){return {type:"legal",key:k}}))
@@ -2756,12 +2798,12 @@ function maSitemapFull(origin){
   views.forEach(function(v){
     MA_LANGS.forEach(function(l){
       out.push("  <url>");
-      out.push("    <loc>"+base+"#/"+l+maPathFor(v)+"</loc>");
+      out.push("    <loc>"+base+"/"+l+(maPathFor(v)==="/"?"/":maPathFor(v)+"/")+"</loc>");
       if(v.iso)out.push("    <lastmod>"+v.iso+"</lastmod>");
       MA_LANGS.forEach(function(al){
-        out.push('    <xhtml:link rel="alternate" hreflang="'+al+'" href="'+base+"#/"+al+maPathFor(v)+'"/>');
+        out.push('    <xhtml:link rel="alternate" hreflang="'+al+'" href="'+base+"/"+al+(maPathFor(v)==="/"?"/":maPathFor(v)+"/")+'"/>');
       });
-      out.push('    <xhtml:link rel="alternate" hreflang="x-default" href="'+base+"#/es"+maPathFor(v)+'"/>');
+      out.push('    <xhtml:link rel="alternate" hreflang="x-default" href="'+base+"/es"+(maPathFor(v)==="/"?"/":maPathFor(v)+"/")+'"/>');
       out.push("  </url>");
     });
   });
@@ -3145,7 +3187,7 @@ MOST_READ=["muere-clint-eastwood-96-anos"].concat(MA3_SLUGS);
 renderTrending=function(){
   $("trending").innerHTML=maMostReadHTML();
   var tags=["Tini Stoessel","Amanda Bynes","Idris Elba","Nicky Jam","Clint Eastwood","Rauw Alejandro","Adamari López","Jessica Biel","Fito Páez","50 Cent"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 };
 var MA3_UI={"es": {"dateShort24": "24 dic 2026", "searchPh": "Buscar: Tini Stoessel, Amanda Bynes, Idris Elba, Nicky Jam…"}, "en": {"dateShort24": "Dec 24, 2026", "searchPh": "Search: Tini Stoessel, Amanda Bynes, Idris Elba, Nicky Jam…"}, "ar": {"dateShort24": "24 ديسمبر 2026", "searchPh": "ابحث: تيني ستوسيل، أماندا باينز، إدريس إلبا، نيكي جام…"}, "zh": {"dateShort24": "2026年12月24日", "searchPh": "搜索：Tini Stoessel、Amanda Bynes、Idris Elba、Nicky Jam…"}, "ja": {"dateShort24": "2026年12月24日", "searchPh": "検索：ティニ・ストエッセル、アマンダ・バインズ、イドリス・エルバ、ニッキー・ジャム…"}, "ko": {"dateShort24": "2026년 12월 24일", "searchPh": "검색: 티니 스토에셀, 어맨다 바인스, 이드리스 엘바, 니키 잼…"}, "fr": {"dateShort24": "24 déc. 2026", "searchPh": "Rechercher : Tini Stoessel, Amanda Bynes, Idris Elba, Nicky Jam…"}, "ur": {"dateShort24": "24 دسمبر 2026", "searchPh": "تلاش کریں: ٹینی اسٹوئیسل، امینڈا بائنز، ادریس ایلبا، نکی جام…"}};
@@ -3176,7 +3218,7 @@ MOST_READ=["muere-clint-eastwood-96-anos"].concat(MA4_SLUGS);
 renderTrending=function(){
   $("trending").innerHTML=maMostReadHTML();
   var tags=["Ángel de Brito","Shah Rukh Khan","Horacio Beamonte","Dacre Montgomery","Clint Eastwood","Tini Stoessel","Amanda Bynes","Idris Elba","Nicky Jam","Rauw Alejandro"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 };
 var MA4_UI={"es": {"searchPh": "Buscar: Ángel de Brito, Shah Rukh Khan, Horacio Beamonte, Dacre Montgomery…"}, "en": {"searchPh": "Search: Ángel de Brito, Shah Rukh Khan, Horacio Beamonte, Dacre Montgomery…"}, "ar": {"searchPh": "ابحث: أنخيل دي بريتو، شاه روخ خان، هوراسيو بيامونتي، داكر مونتغومري…"}, "zh": {"searchPh": "搜索：Ángel de Brito、Shah Rukh Khan、Horacio Beamonte、Dacre Montgomery…"}, "ja": {"searchPh": "検索：アンヘル・デ・ブリート、シャー・ルク・カーン、オラシオ・ベアモンテ、デイカー・モンゴメリー…"}, "ko": {"searchPh": "검색: 앙헬 데 브리토, 샤룩 칸, 오라시오 베아몬테, 데이커 몽고메리…"}, "fr": {"searchPh": "Rechercher : Ángel de Brito, Shah Rukh Khan, Horacio Beamonte, Dacre Montgomery…"}, "ur": {"searchPh": "تلاش کریں: اینخل ڈی بریٹو، شاہ رخ خان، ہوراسیو بیامونتے، ڈیکر مونٹگمری…"}};
@@ -3206,7 +3248,7 @@ MOST_READ=["muere-clint-eastwood-96-anos"].concat(MA5_SLUGS);
 renderTrending=function(){
   $("trending").innerHTML=maMostReadHTML();
   var tags=["Tom Holland","Bunnie XO","Lily-Rose Depp","Avengers","Clint Eastwood","Ángel de Brito","Shah Rukh Khan","Jelly Roll","Werwulf","Taquilla"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 };
 var MA5_UI={"es": {"searchPh": "Buscar: Tom Holland, Bunnie XO, Lily-Rose Depp, taquilla…"}, "en": {"searchPh": "Search: Tom Holland, Bunnie XO, Lily-Rose Depp, box office…"}, "ar": {"searchPh": "ابحث: توم هولاند، بوني إكس أو، ليلي روز ديب، شباك التذاكر…"}, "zh": {"searchPh": "搜索：Tom Holland、Bunnie XO、Lily-Rose Depp、票房…"}, "ja": {"searchPh": "検索：トム・ホランド、バニーXO、リリー＝ローズ・デップ、興行収入…"}, "ko": {"searchPh": "검색: 톰 홀랜드, 버니 XO, 릴리-로즈 뎁, 박스오피스…"}, "fr": {"searchPh": "Rechercher : Tom Holland, Bunnie XO, Lily-Rose Depp, box-office…"}, "ur": {"searchPh": "تلاش کریں: ٹام ہالینڈ، بنی ایکس او، للی روز ڈیپ، باکس آفس…"}};
@@ -3238,7 +3280,7 @@ MOST_READ=["muere-clint-eastwood-96-anos"].concat(MA9_SLUGS);
 renderTrending=function(){
   $("trending").innerHTML=maMostReadHTML();
   var tags=["Bruce Willis","Jonas Brothers","Jay-Z","Lizzo","Clint Eastwood","Tom Holland","Priyanka Chopra","Rumi Carter","Die Hard","Super Bowl LXI"];
-  $("tagCloud").innerHTML=tags.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("");
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
   bindTags();
 };
 var MA9_UI={"es":{"searchPh":"Buscar: Bruce Willis, Jonas Brothers, Jay-Z, Lizzo…"},"en":{"searchPh":"Search: Bruce Willis, Jonas Brothers, Jay-Z, Lizzo…"},"ar":{"searchPh":"ابحث: بروس ويليس، جوناس براذرز، جاي-زي، ليزو…"},"zh":{"searchPh":"搜索：Bruce Willis、Jonas Brothers、Jay-Z、Lizzo…"},"ja":{"searchPh":"検索：ブルース・ウィリス、ジョナス・ブラザーズ、ジェイ・Z、リゾ…"},"ko":{"searchPh":"검색: 브루스 윌리스, 조나스 브라더스, 제이-지, 리조…"},"fr":{"searchPh":"Rechercher : Bruce Willis, Jonas Brothers, Jay-Z, Lizzo…"},"ur":{"searchPh":"تلاش کریں: بروس ولس، جوناس برادرز، جے-زی، لزو…"}};
@@ -3249,6 +3291,44 @@ if(typeof AGENDA_EVENTS!=="undefined"&&!AGENDA_EVENTS.some(function(e){return e.
    "n":{"es":"SoFi Stadium, Inglewood · Apple Music","en":"SoFi Stadium, Inglewood · Apple Music","ar":"ملعب سوفي، إنغلوود · Apple Music","zh":"英格尔伍德 SoFi 体育场 · Apple Music","ja":"イングルウッド SoFiスタジアム · Apple Music","ko":"잉글우드 소파이 스타디움 · Apple Music","fr":"SoFi Stadium, Inglewood · Apple Music","ur":"SoFi اسٹیڈیم، انگل ووڈ · Apple Music"}});
 })();
 
+
+
+/* Ronda 2026-12-24 22:24 PKT: 4 notas nuevas (106 en total), 8 idiomas.
+   Desarrollo verificado: paginas legales completas #/<lang>/pagina/<key> con
+   formulario validado+honeypot y huecos de anuncio etiquetados; SEO canonical/
+   hreflang 8+x-default/JSON-LD, sitemap y feed regenerados con 106 notas,
+   og:image absoluta; SITE_CONFIG con IDs vacios (sin cuentas inventadas,
+   consentimiento y doble opt-in en el boletin, cola local honesta); agenda/
+   cumpleanos/cuenta atras desde el reloj del visitante, con Nasty (17 sep
+   2027) y Naughty (5 nov 2027) en agenda. Hero Clint Eastwood intacto.
+   Pendiente del dueno, sin afirmar un 100%: buzon de contacto, cuentas de
+   boletin/analitica/AdSense y paso de hash a rutas reales con prerender. */
+(function(){
+var MA10_NEW=[{"slug": "katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy", "cat": "Famosos", "img": "assets/katy-perry.webp", "pos": "center 18%", "credit": "Katy Perry en el Festival de Tribeca (foto de archivo, 2026) — Colleen Sturtevant / Wikimedia Commons (CC BY-SA 4.0)", "creditUrl": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped).jpg", "date": "24 dic 2026", "d24": 1, "iso": "2026-12-24", "read": "3 min", "title": "Katy Perry y Justin Trudeau patinan en Montreal con Daisy y ella se cuela como «tercera en discordia» en el TikTok navideño de Xavier", "excerpt": "El 22 de diciembre la pareja ayudó a patinar en Montreal a Daisy Dove Bloom, de 6 años, cada uno tomándola de una mano; después, Perry apareció bailando entre Xavier Trudeau y su novia en un vídeo navideño.", "tags": ["Katy Perry", "Justin Trudeau", "Montreal", "Navidad", "Xavier Trudeau"], "source": "TMZ vía Just Jared y HELLO! / Indulge Express (24 de diciembre de 2026)", "sourceUrl": "https://www.justjared.com/2026/12/24/katy-perry-justin-trudeau-ice-skating-daughter-daisy-christmas/", "sources": [["HELLO!", "https://www.hellomagazine.com/us/942870/katy-perry-in-rare-appearance-with-justin-trudeaus-lookalike-son/"], ["Indulge Express", "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/24/katy-perry-crashes-xavier-trudeaus-christmas-tiktok-as-a-playful-third-wheel"]], "body": ["La Navidad de Katy Perry y Justin Trudeau tuvo pista de hielo y vídeo familiar. El martes 22 de diciembre, la cantante y el ex primer ministro canadiense patinaron en Montreal con Daisy Dove Bloom, la hija de Perry, de 6 años, según las fotos y testimonios recogidos por TMZ y publicados por Just Jared el 24 de diciembre. Cada uno la tomó de una mano mientras aprendía a deslizarse, la salida duró alrededor de una hora y Trudeau también ayudó a Perry, descrita como principiante sobre el hielo. Uno de los hijos de Trudeau y su novia también estuvieron en la pista. No reproducimos las fotos de TMZ; la imagen de esta nota es de archivo.", "El segundo momento llegó en redes: en el TikTok navideño de Xavier Trudeau, de 19 años, difundido entre el 23 y el 24 de diciembre, Perry aparece con un vestido rojo de cuadros bailando entre Xavier y su novia, con el guiño de ser la «tercera en discordia» (third wheel), según HELLO! e Indulge Express. El cameo es breve y juguetón: entra, baila unos compases y deja que la pareja siga.", "Conviene nombrar bien la relación: Perry es la novia de Trudeau, no su esposa ni, en términos legales, la madrastra de sus hijos. La pareja fue vinculada por primera vez tras una cena en Montreal en julio de 2025 y confirmó la relación en octubre de 2025. Daisy es hija de Perry y Orlando Bloom; Trudeau tiene tres hijos con Sophie Grégoire, de quien anunció su separación en 2023.", "Nuestra lectura: lo llamativo no es el patinaje ni el baile, sino la normalidad calculada de ambos gestos. Una familia reconstituida se presenta en público sin comunicado: una niña entre dos manos, un hijo mayor que la incluye en su broma navideña. Es imagen, sí, pero también una señal de integración que ningún titular de «madrastra» debería exagerar más allá de lo que las fotos y el vídeo muestran."]}, {"slug": "margot-robbie-rumor-james-bond-villana-sin-confirmar", "cat": "Cine", "img": "assets/margot-robbie.webp", "pos": "center 20%", "credit": "Margot Robbie en un estreno (foto de archivo, 2026) — Ondine Goat / Wikimedia Commons (CC0)", "creditUrl": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg", "date": "24 dic 2026", "d24": 1, "iso": "2026-12-24", "read": "3 min", "relatedSlug": "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "title": "Rumor sin confirmar: un aviso anónimo vincula a Margot Robbie con la villana del nuevo James Bond de Robert Pattinson", "excerpt": "DeuxMoi difundió una pista anónima recogida por el Daily Mail el 24 de diciembre; ni Amazon MGM ni Robbie han anunciado nada y la prensa especializada guarda silencio.", "tags": ["Margot Robbie", "James Bond", "Robert Pattinson", "Rumor", "Amazon MGM"], "source": "Rumor de DeuxMoi recogido por el Daily Mail (24 de diciembre de 2026), sin confirmación oficial", "sourceUrl": "https://arynews.tv/margot-robbie-in-talks-to-join-robert-pattinson-in-new-james-bond-film", "sources": [["World of Reel", "https://www.worldofreel.com/blog/2026/12/24/margot-robbie-rumored-for-villeneuves-james-bond-margaret-qualley-still-leads-bond-girl-odds"]], "body": ["Que quede claro desde el titular: es un rumor, no un fichaje. El 24 de diciembre, el Daily Mail recogió una pista anónima enviada a la cuenta de cotilleos DeuxMoi según la cual Margot Robbie estaría en conversaciones con Amazon MGM para interpretar a la villana o protagonista femenina del nuevo James Bond, frente a Robert Pattinson, anunciado en noviembre de 2026 como sucesor de Daniel Craig. La misma pista afirma que el rodaje empezaría en junio de 2027, con estreno en 2028 y dirección de Denis Villeneuve.", "La propia DeuxMoi admite que no puede confirmar la validez del aviso anónimo. No hay anuncio de Amazon MGM ni de Robbie, y las publicaciones especializadas de Hollywood no han respaldado la historia. Hasta que un estudio o una representación lo confirme, lo único verificable es que el rumor circula, no que exista una negociación.", "La coincidencia de la semana es curiosa: LuckyChap, la productora de Robbie, produce a la vez «Nasty», de Jenna Ortega, y «Naughty», de Jennifer Aniston, las dos películas que acaban de resolver su disputa de títulos. Robbie aparece así en dos frentes de la cartelera de 2027 sin haber confirmado ninguno como actriz en esta saga.", "Nuestra lectura: una villana con el carisma de Robbie frente al Bond de Pattinson es una idea fácil de vender y por eso mismo hay que tratarla con cautela. Los rumores de casting alimentan la conversación mientras el estudio calla; convertir una pista anónima en «fichaje» sería regalarle al cotilleo el trabajo que solo puede hacer un anuncio oficial."]}, {"slug": "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "cat": "Cine", "img": "assets/jenna-ortega.webp", "pos": "center 18%", "credit": "Jenna Ortega (foto de archivo, 2024) — Harald Krichel / Wikimedia Commons (CC BY-SA 4.0)", "creditUrl": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg", "date": "24 dic 2026", "d24": 1, "iso": "2026-12-24", "read": "3 min", "relatedSlug": "jennifer-aniston-termina-rodaje-naughty", "title": "«Nasty» conserva su título y se adelanta al 17 de septiembre de 2027: así terminó su disputa con «Naughty»", "excerpt": "Variety contó el 23 de diciembre el desenlace del choque entre la película de Jenna Ortega y la comedia navideña de Jennifer Aniston: títulos intactos y calendarios separados.", "tags": ["Jenna Ortega", "Jennifer Aniston", "Nasty", "Naughty", "LuckyChap"], "source": "Variety (23 de diciembre de 2026), vía Just Jared", "sourceUrl": "https://www.justjared.com/2026/12/23/jenna-ortega-jennifer-aniston-nasty-naughty-movie-title-dispute/", "sources": [["ComingSoon", "https://www.comingsoon.net/movies/news/2251908-jenna-ortega-nasty-m-night-shyamalan-next-movie-release-dates"]], "body": ["Dos adjetivos casi idénticos estuvieron a punto de costarle el nombre a una película. «Nasty», con Jenna Ortega, y «Naughty», con Jennifer Aniston, miraban ambas a noviembre de 2027, y Universal había registrado «Naughty» primero ante la Motion Picture Association (MPA), en 2023, con fecha del 5 de noviembre de 2027. El caso pasó por la revisión y el arbitraje de títulos de la MPA, según informó Variety el 23 de diciembre.", "El desenlace reparte el botín: «Nasty» conservará su título y se estrenará en salas de forma amplia el 17 de septiembre de 2027, fuera de la ventana de noviembre; a cambio, Universal retirará su objeción y «Naughty» se quedará en noviembre de 2027. Ambos estudios declinaron comentar el acuerdo.", "Las películas, en realidad, no se parecen en nada. «Nasty», de Mary Bronstein, presenta a Ortega como una gimnasta aspirante olímpica entrenada por una exigente Rose Byrne. «Naughty», comedia navideña de Olivia Wilde, sigue a una madre soltera interpretada por Aniston que intenta convencer a Santa Claus —Peter Dinklage— de testificar en su audiencia de divorcio. La productora LuckyChap, de Margot Robbie, está detrás de las dos.", "Nuestra lectura: es una victoria doble y una lección de calendario. «Nasty» salva el título que define su tono; «Naughty» protege su ventana navideña sin una rival de nombre parecido. En Hollywood, a veces la batalla más feroz no es por el reparto ni por el presupuesto, sino por cuatro letras y unas semanas de diferencia."]}, {"slug": "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico", "cat": "Música", "img": "assets/mariachi-sol.webp", "pos": "center 35%", "credit": "El Mariachi Sol de México de José Hernández (foto de archivo, 2014) — Eustaquio Ochoa / Wikimedia Commons (CC BY-SA 3.0)", "creditUrl": "https://commons.wikimedia.org/wiki/File:Mariachi_Sol_de_Mexico_de_Jose_Hernandez.jpg", "date": "24 dic 2026", "d24": 1, "iso": "2026-12-24", "read": "3 min", "title": "Muere Jesús «Chuy» Hernández, voz y guitarra del Mariachi Sol de México", "excerpt": "La noticia trascendió la noche del 22 de diciembre y se anunció el 23: una muerte repentina, sin causa oficial confirmada, que enluta a la comunidad del mariachi.", "tags": ["Chuy Hernández", "Mariachi Sol de México", "Mariachi", "Obituario", "Música mexicana"], "source": "Lado.mx y Revista Fama (23-24 de diciembre de 2026)", "sourceUrl": "https://lado.mx/noticia/22633938/", "sources": [["Revista Fama", "https://www.revistafama.com/celebridades/jesus-chuy-hernandez-de-que-murio-integrante-mariachi-sol-de-mexico"], ["El Diario de Sonora", "https://eldiariodesonora.com.mx/espectaculos/2026/12/23/fallece-jesus-chuy-hernandez-icono-figura-legendaria-mariachi-mexicano.html"]], "body": ["La música mexicana despide a una de sus voces de familia. Jesús «Chuy» Hernández, cantante, guitarrista y maestro de mariachi, murió de forma repentina: la noticia trascendió la noche del martes 22 de diciembre y fue anunciada el 23. Chuy formó parte del Mariachi Sol de México, fundado y dirigido por su hermano José Hernández, y también del Mariachi Los Galleros. La foto que acompaña esta nota es de archivo y muestra a la agrupación; no es un retrato suyo en solitario.", "No hay causa oficial confirmada y no corresponde especular: los primeros reportes hablaron de una muerte repentina y no existían informaciones previas sobre una enfermedad. José Hernández contó que se encontraba de gira con el espectáculo «Merry-achi Christmas» y no pudo ver a su hermano por última vez. Su mensaje de despedida abrazó especialmente a María, esposa de Chuy, y a sus hijos Jessica, Erick y Julio.", "El Mariachi Vargas de Tecalitlán, una de las agrupaciones históricas del género, lamentó la partida de un músico cuya voz, talento y amor por esta música dejaron, dijo, una huella imborrable en la historia del mariachi. Colegas y seguidores repitieron la misma idea: su legado seguirá sonando cada vez que se interpreten las canciones que grabó.", "Nuestra lectura: en el mariachi, la herencia se transmite de oído a oído, de hermano a hermano, de maestro a alumno. Chuy Hernández ocupó los tres lugares. Por eso su muerte duele más allá de un escenario: se apaga una voz, pero queda la escuela informal que formó a quienes hoy sostienen el traje, la guitarra y el repertorio."]}];
+for(var i=MA10_NEW.length-1;i>=0;i--)ARTICLES.unshift(MA10_NEW[i]);
+var MA10_T={"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"en": {"title": "Katy Perry and Justin Trudeau skate in Montreal with Daisy, and she pops up as the “third wheel” in Xavier's Christmas TikTok", "excerpt": "On December 22 the couple helped 6-year-old Daisy Dove Bloom skate in Montreal, each holding one of her hands; Perry later appeared dancing between Xavier Trudeau and his girlfriend in a Christmas video.", "body": ["Katy Perry and Justin Trudeau's Christmas had an ice rink and a family video. On Tuesday, December 22, the singer and the former Canadian prime minister skated in Montreal with Perry's 6-year-old daughter, Daisy Dove Bloom, according to photos and witnesses reported by TMZ and published by Just Jared on December 24. Each held one of her hands as she learned to glide, the outing lasted about an hour, and Trudeau also helped Perry, described as a beginner on the ice. One of Trudeau's sons and his girlfriend were also on the rink. We do not reproduce TMZ's photos; the image with this story is from the archive.", "The second moment came on social media: in the Christmas TikTok of 19-year-old Xavier Trudeau, shared between December 23 and 24, Perry appears in a red plaid dress dancing between Xavier and his girlfriend, playfully cast as the “third wheel”, according to HELLO! and Indulge Express. The cameo is brief and playful: she steps in, dances a few beats and lets the couple carry on.", "The relationship deserves precise naming: Perry is Trudeau's girlfriend, not his wife and not, in legal terms, his children's stepmother. The couple were first linked after a dinner in Montreal in July 2025 and confirmed the relationship in October 2025. Daisy is the daughter of Perry and Orlando Bloom; Trudeau has three children with Sophie Grégoire, from whom he announced his separation in 2023.", "Our take: what stands out is not the skating or the dance, but the calculated normalcy of both gestures. A blended family presents itself in public without a statement: a little girl between two hands, an older son including her in his Christmas joke. It is image-making, yes, but also a sign of integration that no “stepmom” headline should exaggerate beyond what the photos and video show."]}, "ar": {"title": "كاتي بيري وجاستن ترودو يتزلجان في مونتريال مع ديزي، وتظهر كـ«الطرف الثالث» في تيك توك عيد الميلاد لكزافييه", "excerpt": "في 22 ديسمبر ساعد الثنائي ديزي دوف بلوم، البالغة 6 سنوات، على التزلج في مونتريال وكل منهما يمسك إحدى يديها؛ ثم ظهرت بيري ترقص بين كزافييه ترودو وصديقته في فيديو عيد الميلاد.", "body": ["كان عيد ميلاد كاتي بيري وجاستن ترودو على حلبة جليد وفيديو عائلي. يوم الثلاثاء 22 ديسمبر، تزلجت المغنية ورئيس الوزراء الكندي السابق في مونتريال مع ابنة بيري ديزي دوف بلوم، البالغة 6 سنوات، بحسب صور وشهود نقلتهم TMZ ونشرهم Just Jared في 24 ديسمبر. أمسك كل منهما إحدى يديها وهي تتعلم الانزلاق، واستمرت النزهة نحو ساعة، وساعد ترودو أيضًا بيري التي وُصفت بأنها مبتدئة على الجليد. وكان أحد أبناء ترودو وصديقته على الحلبة أيضًا. لا نعيد نشر صور TMZ؛ الصورة المرافقة من الأرشيف.", "وجاءت اللحظة الثانية على الشبكات: في تيك توك عيد الميلاد لكزافييه ترودو، البالغ 19 عامًا، والمنشور بين 23 و24 ديسمبر، تظهر بيري بفستان أحمر مخطط ترقص بين كزافييه وصديقته في دور مرح هو «الطرف الثالث»، بحسب HELLO! وIndulge Express. ظهورها قصير ومرح: تدخل، ترقص قليلًا، وتترك الثنائي يكمل.", "تستحق العلاقة تسمية دقيقة: بيري هي صديقة ترودو، لا زوجته ولا، قانونيًا، زوجة أب لأطفاله. ارتبط الثنائي أول مرة بعد عشاء في مونتريال في يوليو 2025 وأكدا العلاقة في أكتوبر 2025. ديزي ابنة بيري وأورلاندو بلوم؛ ولترودو ثلاثة أطفال من صوفي غريغوار التي أعلن انفصاله عنها في 2023.", "قراءتنا: اللافت ليس التزلج ولا الرقص، بل بساطة المشهدين المحسوبة. عائلة مدمجة تقدم نفسها للجمهور دون بيان: طفلة بين يدين، وابن أكبر يشركها في مزحة عيد الميلاد. إنها صناعة صورة، نعم، لكنها أيضًا علامة اندماج لا ينبغي لأي عنوان عن «زوجة الأب» أن يبالغ فيها بما تظهره الصور والفيديو."]}}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"en": {"title": "Unconfirmed rumor: an anonymous tip links Margot Robbie to the villain in Robert Pattinson's new James Bond", "excerpt": "DeuxMoi shared an anonymous tip picked up by the Daily Mail on December 24; neither Amazon MGM nor Robbie has announced anything and the trade press is silent.", "body": ["Let it be clear from the headline: this is a rumor, not a signing. On December 24, the Daily Mail reported an anonymous tip sent to gossip account DeuxMoi claiming Margot Robbie is in talks with Amazon MGM to play the villain or female lead in the new James Bond film, opposite Robert Pattinson, announced in November 2026 as Daniel Craig's successor. The same tip claims filming would begin in June 2027, with a 2028 release and Denis Villeneuve directing.", "DeuxMoi itself admits it cannot confirm the anonymous tip's validity. There is no announcement from Amazon MGM or Robbie, and Hollywood's trade publications have not backed the story. Until a studio or a representative confirms it, the only verifiable fact is that the rumor is circulating, not that a negotiation exists.", "The week's coincidence is curious: LuckyChap, Robbie's production company, produces both Jenna Ortega's “Nasty” and Jennifer Aniston's “Naughty”, the two films that have just settled their title dispute. Robbie thus appears on two fronts of the 2027 slate without having confirmed either as an actress in this franchise.", "Our take: a villain with Robbie's charisma opposite Pattinson's Bond is an easy idea to sell, and that is exactly why it needs caution. Casting rumors feed conversation while the studio stays silent; turning an anonymous tip into a “signing” would hand gossip the job only an official announcement can do."]}, "ar": {"title": "شائعة غير مؤكدة: معلومة مجهولة تربط مارغو روبي بدور الشريرة في جيمس بوند الجديد لروبرت باتينسون", "excerpt": "نشرت DeuxMoi معلومة مجهولة نقلتها Daily Mail في 24 ديسمبر؛ لم تعلن Amazon MGM ولا روبي شيئًا والصحافة المتخصصة صامتة.", "body": ["ليكن واضحًا من العنوان: هذه شائعة، لا تعاقد. في 24 ديسمبر نقلت Daily Mail معلومة مجهولة أُرسلت إلى حساب النميمة DeuxMoi تزعم أن مارغو روبي تتفاوض مع Amazon MGM لأداء دور الشريرة أو البطلة في فيلم جيمس بوند الجديد، أمام روبرت باتينسون الذي أُعلن في نوفمبر 2026 خليفةً لدانيال كريغ. وتزعم المعلومة نفسها أن التصوير يبدأ في يونيو 2027، مع إصدار في 2028 وإخراج دوني فيلنوف.", "تعترف DeuxMoi نفسها بأنها لا تستطيع تأكيد صحة المعلومة المجهولة. لا إعلان من Amazon MGM ولا من روبي، ولم تدعم منشورات هوليوود المتخصصة القصة. حتى يؤكد استوديو أو ممثل ذلك، فالحقيقة الوحيدة القابلة للتحقق هي أن الشائعة تنتشر، لا أن مفاوضة قائمة.", "ومصادفة الأسبوع لافتة: شركة LuckyChap، شركة روبي للإنتاج، تنتج في الوقت نفسه «Nasty» لجينا أورتيغا و«Naughty» لجينيفر أنيستون، الفيلمين اللذين حلا للتو نزاع العنوان بينهما. هكذا تظهر روبي على جبهتين من جدول 2027 دون أن تؤكد أيًا منهما كممثلة في هذه السلسلة.", "قراءتنا: شريرة بكاريزما روبي أمام بوند باتينسون فكرة سهلة التسويق، ولهذا بالضبط تحتاج إلى حذر. شائعات التمثيل تغذي الحديث بينما يصمت الاستوديو؛ وتحويل معلومة مجهولة إلى «تعاقد» يمنح النميمة عملًا لا يقوم به إلا إعلان رسمي."]}}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"en": {"title": "“Nasty” keeps its title and moves up to September 17, 2027: how its dispute with “Naughty” ended", "excerpt": "Variety reported on December 23 the outcome of the clash between Jenna Ortega's film and Jennifer Aniston's Christmas comedy: titles intact, calendars separated.", "body": ["Two nearly identical adjectives almost cost a film its name. “Nasty”, with Jenna Ortega, and “Naughty”, with Jennifer Aniston, were both eyeing November 2027, and Universal had registered “Naughty” first with the Motion Picture Association (MPA), in 2023, for November 5, 2027. The case went through the MPA's title review and arbitration, Variety reported on December 23.", "The outcome splits the prize: “Nasty” will keep its title and open wide in theaters on September 17, 2027, outside the November window; in return, Universal will withdraw its objection and “Naughty” will stay in November 2027. Both studios declined to comment on the agreement.", "The films, in truth, resemble each other not at all. Mary Bronstein's “Nasty” casts Ortega as an Olympic-hopeful gymnast trained by a demanding Rose Byrne. Olivia Wilde's Christmas comedy “Naughty” follows a single mother played by Aniston who tries to persuade Santa Claus — Peter Dinklage — to testify at her divorce hearing. Margot Robbie's LuckyChap produces both.", "Our take: a double win and a lesson in calendars. “Nasty” saves the title that defines its tone; “Naughty” protects its Christmas window with no similarly named rival. In Hollywood, sometimes the fiercest battle is not over cast or budget, but over a few letters and a few weeks' difference."]}, "ar": {"title": "«Nasty» يحتفظ بعنوانه ويتقدم إلى 17 سبتمبر 2027: هكذا انتهى نزاعه مع «Naughty»", "excerpt": "روت Variety في 23 ديسمبر نهاية الصدام بين فيلم جينا أورتيغا وكوميديا عيد الميلاد لجينيفر أنيستون: عناوين سليمة وجداول منفصلة.", "body": ["كادت صفتان شبه متطابقتين أن تكلفا فيلمًا اسمه. كان «Nasty» مع جينا أورتيغا و«Naughty» مع جينيفر أنيستون ينظران معًا إلى نوفمبر 2027، وكانت Universal قد سجلت «Naughty» أولًا لدى جمعية الصور المتحركة (MPA) في 2023 بتاريخ 5 نوفمبر 2027. ومرت القضية بمراجعة وتحكيم العناوين في الجمعية، كما أفادت Variety في 23 ديسمبر.", "تقسم النتيجة الغنيمة: سيحتفظ «Nasty» بعنوانه ويُعرض على نطاق واسع في 17 سبتمبر 2027، خارج نافذة نوفمبر؛ وفي المقابل تسحب Universal اعتراضها ويبقى «Naughty» في نوفمبر 2027. ورفض الاستوديوان التعليق على الاتفاق.", "الفيلمان في الحقيقة لا يتشابهان أبدًا. يقدم «Nasty» لماري برونشتاين أورتيغا لاعبة جمباز تطمح للأولمبياد تدربها روز بيرن الصارمة. وتتابع كوميديا عيد الميلاد «Naughty» لأوليفيا وايلد أمًا عزباء تؤديها أنيستون تحاول إقناع سانتا كلوز — بيتر دينكلاج — بالشهادة في جلسة طلاقها. وتنتج LuckyChap لمارغو روبي الفيلمين معًا.", "قراءتنا: فوز مزدوج ودرس في الجداول. ينقذ «Nasty» العنوان الذي يحدد نبرته؛ ويحمي «Naughty» نافذة عيد الميلاد دون منافس مشابه الاسم. في هوليوود أحيانًا لا تكون المعركة الأشرس على الممثلين أو الميزانية، بل على حروف قليلة وأسابيع قليلة."]}}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"en": {"title": "Jesús “Chuy” Hernández, voice and guitar of Mariachi Sol de México, dies", "excerpt": "The news emerged on the night of December 22 and was announced on the 23rd: a sudden death, with no official cause confirmed, that mourns the mariachi community.", "body": ["Mexican music bids farewell to one of its family voices. Jesús “Chuy” Hernández, singer, guitarist and mariachi teacher, died suddenly: the news emerged on the night of Tuesday, December 22 and was announced on the 23rd. Chuy was part of Mariachi Sol de México, founded and directed by his brother José Hernández, and also of Mariachi Los Galleros. The photo with this story is from the archive and shows the ensemble; it is not a solo portrait of him.", "There is no confirmed official cause and speculation is out of place: early reports spoke of a sudden death and there had been no prior reports of illness. José Hernández said he was on tour with the “Merry-achi Christmas” show and could not see his brother one last time. His farewell message embraced especially María, Chuy's wife, and his children Jessica, Erick and Julio.", "Mariachi Vargas de Tecalitlán, one of the genre's historic ensembles, mourned a musician whose voice, talent and love for this music left, it said, an indelible mark on mariachi history. Colleagues and followers repeated the same idea: his legacy will keep sounding whenever the songs he recorded are played.", "Our take: in mariachi, heritage passes from ear to ear, brother to brother, teacher to student. Chuy Hernández occupied all three places. That is why his death hurts beyond one stage: a voice falls silent, but the informal school that formed those who now carry the suit, the guitar and the repertoire remains."]}, "ar": {"title": "وفاة خيسوس «تشوي» هيرنانديز، صوت وغيتار مارياتشي سول دي مكسيكو", "excerpt": "ظهر الخبر ليلة 22 ديسمبر وأُعلن في 23: وفاة مفاجئة دون سبب رسمي مؤكد تُحزن مجتمع المارياتشي.", "body": ["تودع الموسيقى المكسيكية أحد أصواتها العائلية. توفي خيسوس «تشوي» هيرنانديز، المغني وعازف الغيتار ومعلم المارياتشي، فجأة: ظهر الخبر ليلة الثلاثاء 22 ديسمبر وأُعلن في 23. كان تشوي عضوًا في مارياتشي سول دي مكسيكو الذي أسسه ويديره شقيقه خوسيه هيرنانديز، وفي مارياتشي لوس غاييروس أيضًا. الصورة المرافقة من الأرشيف وتظهر الفرقة؛ ليست صورة فردية له.", "لا سبب رسمي مؤكد ولا مكان للتكهن: تحدثت التقارير الأولى عن وفاة مفاجئة ولم تكن هناك تقارير سابقة عن مرض. قال خوسيه هيرنانديز إنه كان في جولة بعرض «Merry-achi Christmas» ولم يستطع رؤية شقيقه مرة أخيرة. واحتضنت رسالة وداعه خاصة ماريا، زوجة تشوي، وأطفاله جيسيكا وإريك وخوليو.", "ونعى مارياتشي فارغاس دي تيكاليتلان، إحدى فرق النوع التاريخية، موسيقيًا ترك صوته وموهبته وحبه لهذه الموسيقى، كما قال، بصمة لا تُمحى في تاريخ المارياتشي. وكرر الزملاء والمتابعون الفكرة نفسها: سيبقى إرثه يرن كلما عُزفت الأغاني التي سجلها.", "قراءتنا: في المارياتشي ينتقل الإرث من أذن إلى أذن، ومن أخ إلى أخ، ومن معلم إلى تلميذ. احتل تشوي هيرنانديز المواضع الثلاثة. لهذا يؤلم موته خارج مسرح واحد: يصمت صوت، لكن تبقى المدرسة غير الرسمية التي كوّنت من يحملون اليوم البدلة والغيتار والريبرتوار."]}}};
+for(var s in MA10_T)TRANS[s]=MA10_T[s];
+var MA10_T2={"zh": {"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"title": "Katy Perry 与 Justin Trudeau 在蒙特利尔陪 Daisy 滑冰，她又以“电灯泡”身份出现在 Xavier 的圣诞 TikTok 中", "excerpt": "12月22日，这对情侣在蒙特利尔各牵着6岁的 Daisy Dove Bloom 的一只手教她滑冰；之后 Perry 又出现在 Xavier Trudeau 与女友之间的圣诞视频里跳舞。", "body": ["Katy Perry 与 Justin Trudeau 的圣诞有冰场，也有家庭视频。12月22日星期二，这位歌手与加拿大前总理在蒙特利尔陪 Perry 6岁的女儿 Daisy Dove Bloom 滑冰，据 TMZ 的照片与目击者说法，Just Jared 于12月24日报道。两人各牵着她的一只手教她滑行，出行持续约一小时，Trudeau 还帮助了被形容为冰上新手的 Perry。Trudeau 的一个儿子和其女友也在冰场。我们不转载 TMZ 的照片；本文配图为资料照片。", "第二个瞬间出现在社交媒体：19岁的 Xavier Trudeau 在12月23日至24日分享的圣诞 TikTok 中，Perry 穿着红色格纹裙在 Xavier 与女友之间跳舞，俏皮地扮演“电灯泡”（third wheel），据 HELLO! 与 Indulge Express 报道。她的客串短暂而有趣：走进来跳几拍，便让这对情侣继续。", "这段关系值得准确命名：Perry 是 Trudeau 的女友，不是妻子，法律上也不是他孩子的继母。两人于2025年7月在蒙特利尔共进晚餐后首次被联系在一起，并于2025年10月确认关系。Daisy 是 Perry 与 Orlando Bloom 的女儿；Trudeau 与 Sophie Grégoire 育有三个孩子，他于2023年宣布与她分居。", "我们的看法：引人注目的不是滑冰或跳舞，而是两个举动中刻意的日常感。一个重组家庭无需声明便公开亮相：小女孩在两只手之间，大儿子把她纳入圣诞玩笑。这是形象经营，但也是融合的信号，任何“继母”标题都不应夸大到超出照片与视频所呈现的程度。"]}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"title": "未经证实的传闻：匿名爆料将 Margot Robbie 与 Robert Pattinson 新版 James Bond 的反派联系起来", "excerpt": "DeuxMoi 发布了一条匿名爆料，Daily Mail 于12月24日转载；Amazon MGM 与 Robbie 均未宣布任何消息，专业媒体保持沉默。", "body": ["标题先说清楚：这是传闻，不是签约。12月24日，Daily Mail 报道了一条发送给八卦账号 DeuxMoi 的匿名爆料，称 Margot Robbie 正在与 Amazon MGM 谈判，在新版 James Bond 电影中饰演反派或女主角，与2026年11月宣布接替 Daniel Craig 的 Robert Pattinson 对戏。同一爆料称拍摄将于2027年6月开始，2028年上映，由 Denis Villeneuve 执导。", "DeuxMoi 本身承认无法确认这条匿名爆料的真实性。Amazon MGM 与 Robbie 均无宣布，好莱坞专业刊物也未支持这一说法。在制片厂或经纪方确认之前，唯一可核实的是传闻正在流传，而不是谈判确实存在。", "本周的巧合颇为有趣：Robbie 的制片公司 LuckyChap 同时制作 Jenna Ortega 的《Nasty》与 Jennifer Aniston 的《Naughty》，这两部刚刚解决片名纠纷的电影。Robbie 就这样出现在2027年片单的两条战线上，却未以演员身份确认参与该系列。", "我们的看法：让富有魅力的 Robbie 饰演反派、与 Pattinson 的 Bond 对峙，是很容易推销的想法，正因如此更需谨慎。选角传闻在制片厂沉默时喂养话题；把匿名爆料变成“签约”，就是把只有官方宣布才能完成的工作交给八卦。"]}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"title": "《Nasty》保留片名并提前至2027年9月17日：它与《Naughty》的纠纷如何结束", "excerpt": "Variety 于12月23日报道了 Jenna Ortega 电影与 Jennifer Aniston 圣诞喜剧冲突的结果：片名完好，日程分离。", "body": ["两个几乎相同的形容词差点让一部电影失去名字。Jenna Ortega 的《Nasty》与 Jennifer Aniston 的《Naughty》都瞄准2027年11月，而环球影业已于2023年先向美国电影协会（MPA）注册《Naughty》，日期为2027年11月5日。据 Variety 12月23日报道，此案经历了 MPA 的片名审查与仲裁。", "结果分配了战利品：《Nasty》将保留片名，于2027年9月17日在院线大规模上映，避开11月档期；作为交换，环球将撤回反对，《Naughty》留在2027年11月。两家制片厂均拒绝评论该协议。", "事实上两部电影毫不相像。Mary Bronstein 的《Nasty》中，Ortega 饰演奥运希望之星体操运动员，由严厉的 Rose Byrne 执教。Olivia Wilde 的圣诞喜剧《Naughty》讲述 Aniston 饰演的单亲母亲试图说服圣诞老人——Peter Dinklage——在离婚听证会上作证。Margot Robbie 的 LuckyChap 制作了两部作品。", "我们的看法：这是双赢，也是日程的教训。《Nasty》保住了定义其基调的片名；《Naughty》保护了圣诞档期，没有名称相近的对手。在好莱坞，有时最激烈的战斗不是为演员或预算，而是为几个字母和几周之差。"]}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"title": "Mariachi Sol de México 的歌手兼吉他手 Jesús “Chuy” Hernández 去世", "excerpt": "消息于12月22日晚传出，23日宣布：突然离世，官方死因未确认，令 mariachi 社群哀悼。", "body": ["墨西哥音乐告别了它的一位家庭之声。歌手、吉他手兼 mariachi 教师 Jesús “Chuy” Hernández 突然去世：消息于12月22日星期二晚传出，23日宣布。Chuy 是其兄 José Hernández 创立并领导的 Mariachi Sol de México 的成员，也曾在 Mariachi Los Galleros。本文配图为资料照片，显示乐团；并非他的个人肖像。", "官方死因未确认，不应猜测：早期报道称其突然去世，此前没有疾病报道。José Hernández 说他当时正随“Merry-achi Christmas”演出巡演，未能最后见弟弟一面。他的告别信息特别拥抱了 Chuy 的妻子 María 与孩子 Jessica、Erick 和 Julio。", "该流派历史悠久的乐团 Mariachi Vargas de Tecalitlán 哀悼这位音乐家，称其声音、才华与对这种音乐的热爱在 mariachi 历史上留下了不可磨灭的印记。同行与追随者重复同一想法：每当他录制的歌曲被演奏，他的遗产就会继续回响。", "我们的看法：在 mariachi 中，传承从耳朵到耳朵、兄弟到兄弟、老师到学生。Chuy Hernández 占据了这三个位置。因此他的去世之痛超越一个舞台：一个声音沉寂了，但培养了如今承载服装、吉他与曲目之人的非正式学校依然存在。"]}}, "ja": {"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"title": "ケイティ・ペリーとジャスティン・トルドー、モントリオールでデイジーとスケート、ザビエのクリスマスTikTokには「お邪魔虫」で登場", "excerpt": "12月22日、カップルはモントリオールで6歳のデイジー・ダヴ・ブルームの両手をそれぞれ握ってスケートを教えた。その後ペリーはザビエ・トルドーと恋人の間で踊るクリスマス動画に現れた。", "body": ["ケイティ・ペリーとジャスティン・トルドーのクリスマスにはスケートリンクと家族動画があった。12月22日火曜日、歌手とカナダ元首相はモントリオールでペリーの6歳の娘デイジー・ダヴ・ブルームとスケートをした。TMZの写真と目撃者証言をJust Jaredが12月24日に伝えた。2人はそれぞれ彼女の手を握って滑り方を教え、外出は約1時間続き、トルドーは氷上の初心者とされたペリーも手助けした。トルドーの息子の1人とその恋人もリンクにいた。TMZの写真は転載しない。本文の画像は資料写真である。", "2つ目の瞬間はSNSに来た。19歳のザビエ・トルドーが12月23〜24日に共有したクリスマスTikTokで、ペリーは赤いチェックのドレスでザビエと恋人の間で踊り、遊び心で「お邪魔虫（third wheel）」役を演じたとHELLO!とIndulge Expressが伝えた。カメオは短く楽しい。入ってきて数拍踊り、カップルに続けさせる。", "関係は正確に名指すべきだ。ペリーはトルドーの恋人であり、妻ではなく、法的に子供たちの継母でもない。2人は2025年7月のモントリオールでの夕食後に初めて結び付けられ、2025年10月に関係を確認した。デイジーはペリーとオーランド・ブルームの娘。トルドーにはソフィー・グレゴワールとの間に3人の子供がおり、2023年に別居を発表した。", "私たちの見方：目立つのはスケートやダンスではなく、両方の仕草の計算された日常性だ。再構成家族が声明なしに公に現れる。2つの手の間の少女、長男が彼女をクリスマスの冗談に含める。イメージ作りではあるが、統合の兆しでもあり、「継母」という見出しが写真と動画の示す以上に誇張すべきではない。"]}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"title": "未確認の噂：匿名情報がマーゴット・ロビーをロバート・パティンソンの新ジェームズ・ボンドの悪役に結び付ける", "excerpt": "DeuxMoiが匿名情報を共有し、Daily Mailが12月24日に取り上げた。Amazon MGMもロビーも何も発表しておらず、専門紙は沈黙している。", "body": ["見出しから明確にしよう。これは噂であり、契約ではない。12月24日、Daily MailはゴシップアカウントDeuxMoiに送られた匿名情報を報じた。マーゴット・ロビーがAmazon MGMと、新ジェームズ・ボンド映画で悪役または女性主役を演じる交渉中だというもので、相手は2026年11月にダニエル・クレイグの後継者と発表されたロバート・パティンソン。同じ情報は撮影が2027年6月開始、2028年公開、監督ドゥニ・ヴィルヌーヴと主張する。", "DeuxMoi自体、匿名情報の真偽を確認できないと認めている。Amazon MGMやロビーからの発表はなく、ハリウッドの専門誌もこの話を裏付けていない。スタジオや代理人が確認するまで、検証できるのは噂が流れていることだけで、交渉が存在することではない。", "今週の偶然は興味深い。ロビーの制作会社LuckyChapは、ジェナ・オルテガの『Nasty』とジェニファー・アニストンの『Naughty』、題名紛争を解決したばかりの2作を同時に制作している。ロビーはこうして2027年ラインナップの2つの前線に現れながら、このシリーズへの出演を確認していない。", "私たちの見方：ロビーのカリスマを持つ悪役がパティンソンのボンドと対峙するのは売りやすいアイデアであり、だからこそ慎重さが必要だ。キャスティングの噂はスタジオが沈黙する間、会話を養う。匿名情報を「契約」に変えることは、公式発表だけができる仕事をゴシップに渡すことだ。"]}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"title": "『Nasty』題名を守り2027年9月17日に前倒し：『Naughty』との紛争の結末", "excerpt": "Varietyは12月23日、ジェナ・オルテガの映画とジェニファー・アニストンのクリスマスコメディの衝突の結果を報じた。題名は無事、カレンダーは分離。", "body": ["ほぼ同一の2つの形容詞が映画の名前を奪いかけた。ジェナ・オルテガの『Nasty』とジェニファー・アニストンの『Naughty』は共に2027年11月を狙い、ユニバーサルは2023年にモーション・ピクチャー・アソシエーション（MPA）に『Naughty』を先に登録し、日付は2027年11月5日だった。事件はMPAの題名審査と仲裁を経たとVarietyが12月23日に報じた。", "結果は戦利品を分ける。『Nasty』は題名を守り、2027年9月17日に11月の枠外で大規模公開される。代わりにユニバーサルは異議を撤回し、『Naughty』は2027年11月に残る。両スタジオは合意へのコメントを拒否した。", "映画は実際、まったく似ていない。メアリー・ブロンスタインの『Nasty』ではオルテガが五輪候補の体操選手、厳しいローズ・バーンがコーチ。オリヴィア・ワイルドのクリスマスコメディ『Naughty』は、アニストン演じるシングルマザーがサンタクロース（ピーター・ディンクレイジ）に離婚審問での証言を説得しようとする話。マーゴット・ロビーのLuckyChapが両方を制作する。", "私たちの見方：二重の勝利であり、カレンダーの教訓だ。『Nasty』はトーンを定義する題名を救い、『Naughty』は似た名前の rival なしにクリスマスの枠を守る。ハリウッドでは時に最も激しい戦いはキャストや予算ではなく、数文字と数週間の差をめぐるものだ。"]}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"title": "マリアッチ・ソル・デ・メヒコの声とギター、ヘスス「チュイ」エルナンデス死去", "excerpt": "知らせは12月22日夜に伝わり23日に発表された。公式死因未確認の突然の死がマリアッチ界を悲しませる。", "body": ["メキシコ音楽は家族の声の1つに別れを告げる。歌手、ギタリスト、マリアッチ教師のヘスス「チュイ」エルナンデスが突然死去した。知らせは12月22日火曜夜に伝わり、23日に発表された。チュイは兄ホセ・エルナンデスが設立し率いるマリアッチ・ソル・デ・メヒコと、マリアッチ・ロス・ガジェロスのメンバーだった。本文の写真は資料で楽団を示す。彼の単独肖像ではない。", "公式に確認された死因はなく、憶測は場違いだ。初期報道は突然の死を伝え、それ以前に病気の報道はなかった。ホセ・エルナンデスは「Merry-achi Christmas」公演のツアー中で、弟に最後に会えなかったと述べた。別れのメッセージは特にチュイの妻マリアと子供たちジェシカ、エリック、フリオを抱きしめた。", "ジャンルの歴史的楽団マリアッチ・バルガス・デ・テカリトランは、その声、才能、この音楽への愛がマリアッチ史に消えない跡を残した音楽家を悼んだ。同僚とファンは同じ考えを繰り返した。彼が録音した歌が演奏されるたび、遺産は鳴り続ける。", "私たちの見方：マリアッチでは遺産は耳から耳へ、兄から弟へ、教師から生徒へ渡る。チュイ・エルナンデスは3つの位置を占めた。だから彼の死は1つの舞台を超えて痛む。声は沈黙するが、今スーツ、ギター、レパートリーを担う人々を育てた非公式の学校は残る。"]}}, "ko": {"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"title": "케이티 페리와 저스틴 트뤼도, 몬트리올에서 데이지와 스케이트… 자비에의 크리스마스 틱톡에는 ‘제3의 바퀴’로 등장", "excerpt": "12월 22일 커플은 몬트리올에서 6세 데이지 도브 블룸의 양손을 각각 잡고 스케이트를 가르쳤고, 이후 페리는 자비에 트뤼도와 여자친구 사이에서 춤추는 크리스마스 영상에 나타났다.", "body": ["케이티 페리와 저스틴 트뤼도의 크리스마스에는 아이스링크와 가족 영상이 있었다. 12월 22일 화요일, 가수와 캐나다 전 총리는 몬트리올에서 페리의 6세 딸 데이지 도브 블룸과 스케이트를 탔다고 TMZ의 사진과 목격자를 Just Jared가 12월 24일 전했다. 두 사람은 각각 그녀의 손을 잡고 미끄러지는 법을 가르쳤고, 외출은 약 한 시간 이어졌으며, 트뤼도는 얼음 위 초보자로 묘사된 페리도 도왔다. 트뤼도의 아들 중 한 명과 그 여자친구도 링크에 있었다. TMZ 사진은 재게재하지 않는다. 이 기사의 이미지는 자료 사진이다.", "두 번째 순간은 소셜 미디어에서 왔다. 19세 자비에 트뤼도가 12월 23~24일에 공유한 크리스마스 틱톡에서 페리는 빨간 체크 드레스를 입고 자비에와 여자친구 사이에서 춤추며 장난스럽게 ‘제3의 바퀴(third wheel)’ 역할을 맡았다고 HELLO!와 Indulge Express가 전했다. 카메오는 짧고 유쾌하다. 들어와 몇 박자 춤추고 커플이 계속하게 둔다.", "관계는 정확히 이름 붙일 가치가 있다. 페리는 트뤼도의 여자친구이지 아내가 아니며, 법적으로 자녀들의 새어머니도 아니다. 커플은 2025년 7월 몬트리올 저녁 식사 후 처음 연결됐고 2025년 10월 관계를 확인했다. 데이지는 페리와 올랜도 블룸의 딸이다. 트뤼도는 소피 그레구아르와의 사이에 세 자녀가 있으며 2023년 별거를 발표했다.", "우리의 시각: 눈에 띄는 것은 스케이트나 춤이 아니라 두 몸짓의 계산된 일상성이다. 재구성 가족이 성명 없이 공개적으로 나타난다. 두 손 사이의 어린 소녀, 큰아들이 그녀를 크리스마스 농담에 포함시킨다. 이미지 메이킹인 것은 맞지만 통합의 신호이기도 하며, 어떤 ‘새엄마’ 헤드라인도 사진과 영상이 보여주는 이상으로 과장해서는 안 된다."]}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"title": "확인되지 않은 소문: 익명 제보가 마고 로비를 로버트 패틴슨의 새 제임스 본드 악역과 연결", "excerpt": "DeuxMoi가 익명 제보를 공유했고 Daily Mail이 12월 24일 전했다. Amazon MGM도 로비도 아무것도 발표하지 않았고 전문지는 침묵한다.", "body": ["헤드라인부터 분명히 하자. 이것은 소문이지 계약이 아니다. 12월 24일 Daily Mail은 가십 계정 DeuxMoi에 보내진 익명 제보를 보도했다. 마고 로비가 Amazon MGM과 새 제임스 본드 영화에서 악역 또는 여주인공을 연기하는 협상을 중이라는 것으로, 상대는 2026년 11월 다니엘 크레이그의 후계자로 발표된 로버트 패틴슨이다. 같은 제보는 촬영이 2027년 6월 시작, 2028년 개봉, 감독 드니 빌뇌브라고 주장한다.", "DeuxMoi 자체도 익명 제보의 진위를 확인할 수 없다고 인정한다. Amazon MGM이나 로비의 발표는 없고, 할리우드 전문 매체도 이 이야기를 뒷받침하지 않았다. 스튜디오나 대리인이 확인할 때까지 검증 가능한 것은 소문이 돌고 있다는 것뿐, 협상이 존재한다는 것이 아니다.", "이번 주 우연은 흥미롭다. 로비의 제작사 LuckyChap은 제나 오르테가의 ‘Nasty’와 제니퍼 애니스턴의 ‘Naughty’, 제목 분쟁을 막 해결한 두 영화를 동시에 제작한다. 로비는 이렇게 2027년 라인업의 두 전선에 나타나면서 이 시리즈 출연을 확인하지 않았다.", "우리의 시각: 로비의 카리스마를 가진 악역이 패틴슨의 본드와 대결하는 것은 팔기 쉬운 아이디어이며, 그래서 정확히 조심이 필요하다. 캐스팅 소문은 스튜디오가 침묵하는 동안 대화를 먹인다. 익명 제보를 ‘계약’으로 바꾸는 것은 공식 발표만이 할 수 있는 일을 가십에 넘기는 것이다."]}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"title": "‘Nasty’ 제목 지키고 2027년 9월 17일로 앞당겨… ‘Naughty’와의 분쟁 결말", "excerpt": "Variety는 12월 23일 제나 오르테가 영화와 제니퍼 애니스턴 크리스마스 코미디 충돌의 결과를 전했다. 제목은 온전하고 일정은 분리됐다.", "body": ["거의 동일한 두 형용사가 영화의 이름을 빼앗을 뻔했다. 제나 오르테가의 ‘Nasty’와 제니퍼 애니스턴의 ‘Naughty’는 모두 2027년 11월을 노렸고, 유니버설은 2023년 모션 픽처 협회(MPA)에 ‘Naughty’를 먼저 등록했으며 날짜는 2027년 11월 5일이었다. 사건은 MPA의 제목 심사와 중재를 거쳤다고 Variety가 12월 23일 보도했다.", "결과는 전리품을 나눈다. ‘Nasty’는 제목을 지키고 2027년 9월 17일 11월 창구 밖에서 대규모 개봉한다. 대신 유니버설은 이의를 철회하고 ‘Naughty’는 2027년 11월에 남는다. 두 스튜디오 모두 합의에 대한 논평을 거부했다.", "영화는 실제로 전혀 닮지 않았다. 메리 브론스타인의 ‘Nasty’에서 오르테가는 올림픽 희망 체조 선수, 엄격한 로즈 번이 코치다. 올리비아 와일드의 크리스마스 코미디 ‘Naughty’는 애니스턴이 연기하는 싱글맘이 산타클로스(피터 딘클리지)에게 이혼 청문회 증언을 설득하려는 이야기다. 마고 로비의 LuckyChap이 둘 다 제작한다.", "우리의 시각: 이중 승리이자 일정의 교훈이다. ‘Nasty’는 톤을 정의하는 제목을 구하고, ‘Naughty’는 비슷한 이름의 라이벌 없이 크리스마스 창구를 지킨다. 할리우드에서는 때로 가장 치열한 싸움이 캐스트나 예산이 아니라 몇 글자와 몇 주의 차이를 둘러싼 것이다."]}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"title": "마리아치 솔 데 멕시코의 목소리와 기타, 헤수스 ‘추이’ 에르난데스 별세", "excerpt": "소식은 12월 22일 밤 전해져 23일 발표됐다. 공식 사인 미확인의 갑작스러운 죽음이 마리아치 공동체를 애도하게 한다.", "body": ["멕시코 음악은 가족 목소리 중 하나와 작별한다. 가수, 기타리스트, 마리아치 교사 헤수스 ‘추이’ 에르난데스가 갑자기 별세했다. 소식은 12월 22일 화요일 밤 전해졌고 23일 발표됐다. 추이는 형 호세 에르난데스가 설립하고 이끄는 마리아치 솔 데 멕시코와 마리아치 로스 가예로스의 멤버였다. 이 기사의 사진은 자료로 앙상블을 보여준다. 그의 단독 초상이 아니다.", "공식 확인된 사인은 없고 추측은 부적절하다. 초기 보도는 갑작스러운 죽음을 전했고 이전에 질병 보도는 없었다. 호세 에르난데스는 ‘Merry-achi Christmas’ 공연 투어 중이라 동생을 마지막으로 볼 수 없었다고 말했다. 작별 메시지는 특히 추이의 아내 마리아와 자녀 제시카, 에릭, 훌리오를 안았다.", "장르의 역사적 앙상블 마리아치 바르가스 데 테칼리틀란은 그 목소리, 재능, 이 음악에 대한 사랑이 마리아치 역사에 지울 수 없는 흔적을 남긴 음악가를 애도했다. 동료와 팬들은 같은 생각을 반복했다. 그가 녹음한 노래가 연주될 때마다 유산은 울릴 것이다.", "우리의 시각: 마리아치에서 유산은 귀에서 귀로, 형제에서 형제로, 교사에서 학생으로 건너간다. 추이 에르난데스는 세 위치를 차지했다. 그래서 그의 죽음은 한 무대를 넘어 아프다. 목소리는 침묵하지만, 지금 수트, 기타, 레퍼토리를 짊어진 사람들을 키운 비공식 학교는 남는다."]}}, "fr": {"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"title": "Katy Perry et Justin Trudeau patinent à Montréal avec Daisy, et elle s'invite en « troisième roue » dans le TikTok de Noël de Xavier", "excerpt": "Le 22 décembre, le couple a aidé Daisy Dove Bloom, 6 ans, à patiner à Montréal, chacun lui tenant une main ; Perry est ensuite apparue dansant entre Xavier Trudeau et sa petite amie dans une vidéo de Noël.", "body": ["Le Noël de Katy Perry et Justin Trudeau a eu une patinoire et une vidéo de famille. Le mardi 22 décembre, la chanteuse et l'ancien Premier ministre canadien ont patiné à Montréal avec Daisy Dove Bloom, la fille de Perry âgée de 6 ans, selon les photos et témoins rapportés par TMZ et publiés par Just Jared le 24 décembre. Chacun lui tenait une main pendant qu'elle apprenait à glisser, la sortie a duré environ une heure et Trudeau a aussi aidé Perry, décrite comme débutante sur la glace. Un des fils de Trudeau et sa petite amie étaient aussi sur la patinoire. Nous ne reproduisons pas les photos de TMZ ; l'image de cet article est d'archive.", "Le second moment est venu des réseaux : dans le TikTok de Noël de Xavier Trudeau, 19 ans, partagé entre le 23 et le 24 décembre, Perry apparaît en robe rouge à carreaux dansant entre Xavier et sa petite amie, dans le rôle espiègle de la « troisième roue » (third wheel), selon HELLO! et Indulge Express. Le caméo est bref et joyeux : elle entre, danse quelques temps et laisse le couple continuer.", "La relation mérite d'être nommée précisément : Perry est la petite amie de Trudeau, pas sa femme ni, légalement, la belle-mère de ses enfants. Le couple a d'abord été lié après un dîner à Montréal en juillet 2025 et a confirmé la relation en octobre 2025. Daisy est la fille de Perry et Orlando Bloom ; Trudeau a trois enfants avec Sophie Grégoire, dont il a annoncé la séparation en 2023.", "Notre lecture : ce qui frappe n'est ni le patinage ni la danse, mais la normalité calculée des deux gestes. Une famille recomposée se présente en public sans communiqué : une petite fille entre deux mains, un fils aîné qui l'inclut dans sa blague de Noël. C'est de l'image, oui, mais aussi un signe d'intégration qu'aucun titre de « belle-mère » ne devrait exagérer au-delà de ce que montrent les photos et la vidéo."]}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"title": "Rumeur non confirmée : un tuyau anonyme lie Margot Robbie à la méchante du nouveau James Bond de Robert Pattinson", "excerpt": "DeuxMoi a diffusé un tuyau anonyme repris par le Daily Mail le 24 décembre ; ni Amazon MGM ni Robbie n'ont rien annoncé et la presse spécialisée se tait.", "body": ["Que ce soit clair dès le titre : c'est une rumeur, pas une signature. Le 24 décembre, le Daily Mail a rapporté un tuyau anonyme envoyé au compte de potins DeuxMoi selon lequel Margot Robbie serait en pourparlers avec Amazon MGM pour jouer la méchante ou le rôle féminin principal du nouveau James Bond, face à Robert Pattinson, annoncé en novembre 2026 comme successeur de Daniel Craig. Le même tuyau affirme que le tournage commencerait en juin 2027, avec une sortie en 2028 et Denis Villeneuve à la réalisation.", "DeuxMoi elle-même admet ne pas pouvoir confirmer la validité du tuyau anonyme. Il n'y a aucune annonce d'Amazon MGM ni de Robbie, et les publications spécialisées d'Hollywood n'ont pas soutenu l'histoire. Jusqu'à ce qu'un studio ou un représentant le confirme, le seul fait vérifiable est que la rumeur circule, pas qu'une négociation existe.", "La coïncidence de la semaine est curieuse : LuckyChap, la société de production de Robbie, produit à la fois « Nasty » de Jenna Ortega et « Naughty » de Jennifer Aniston, les deux films qui viennent de régler leur dispute de titres. Robbie apparaît ainsi sur deux fronts du calendrier 2027 sans avoir confirmé l'un ou l'autre comme actrice dans cette franchise.", "Notre lecture : une méchante au charisme de Robbie face au Bond de Pattinson est une idée facile à vendre, et c'est exactement pourquoi elle exige de la prudence. Les rumeurs de casting nourrissent la conversation pendant que le studio se tait ; transformer un tuyau anonyme en « signature » donnerait au potin le travail que seule une annonce officielle peut faire."]}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"title": "« Nasty » garde son titre et avance au 17 septembre 2027 : comment sa dispute avec « Naughty » s'est terminée", "excerpt": "Variety a raconté le 23 décembre l'issue du choc entre le film de Jenna Ortega et la comédie de Noël de Jennifer Aniston : titres intacts, calendriers séparés.", "body": ["Deux adjectifs presque identiques ont failli coûter son nom à un film. « Nasty », avec Jenna Ortega, et « Naughty », avec Jennifer Aniston, visaient tous deux novembre 2027, et Universal avait enregistré « Naughty » en premier auprès de la Motion Picture Association (MPA), en 2023, pour le 5 novembre 2027. L'affaire est passée par la révision et l'arbitrage des titres de la MPA, a rapporté Variety le 23 décembre.", "L'issue partage le butin : « Nasty » gardera son titre et sortira largement en salles le 17 septembre 2027, hors de la fenêtre de novembre ; en échange, Universal retirera son objection et « Naughty » restera en novembre 2027. Les deux studios ont refusé de commenter l'accord.", "Les films, en vérité, ne se ressemblent pas du tout. « Nasty » de Mary Bronstein présente Ortega en gymnaste aspirant aux Jeux olympiques, entraînée par une exigeante Rose Byrne. La comédie de Noël « Naughty » d'Olivia Wilde suit une mère célibataire jouée par Aniston qui tente de convaincre le Père Noël — Peter Dinklage — de témoigner à son audience de divorce. LuckyChap, de Margot Robbie, produit les deux.", "Notre lecture : une double victoire et une leçon de calendrier. « Nasty » sauve le titre qui définit son ton ; « Naughty » protège sa fenêtre de Noël sans rivale au nom semblable. À Hollywood, parfois la bataille la plus féroce n'est ni pour le casting ni pour le budget, mais pour quelques lettres et quelques semaines d'écart."]}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"title": "Mort de Jesús « Chuy » Hernández, voix et guitare du Mariachi Sol de México", "excerpt": "La nouvelle a émergé dans la nuit du 22 décembre et a été annoncée le 23 : une mort soudaine, sans cause officielle confirmée, qui endeuille la communauté du mariachi.", "body": ["La musique mexicaine dit adieu à l'une de ses voix de famille. Jesús « Chuy » Hernández, chanteur, guitariste et professeur de mariachi, est mort soudainement : la nouvelle a émergé dans la nuit du mardi 22 décembre et a été annoncée le 23. Chuy faisait partie du Mariachi Sol de México, fondé et dirigé par son frère José Hernández, et aussi du Mariachi Los Galleros. La photo de cet article est d'archive et montre l'ensemble ; ce n'est pas un portrait solo de lui.", "Il n'y a pas de cause officielle confirmée et la spéculation n'a pas sa place : les premiers rapports parlaient d'une mort soudaine et il n'y avait eu aucun rapport préalable de maladie. José Hernández a dit qu'il était en tournée avec le spectacle « Merry-achi Christmas » et n'a pas pu voir son frère une dernière fois. Son message d'adieu a embrassé spécialement María, l'épouse de Chuy, et ses enfants Jessica, Erick et Julio.", "Le Mariachi Vargas de Tecalitlán, l'un des ensembles historiques du genre, a pleuré un musicien dont la voix, le talent et l'amour de cette musique ont laissé, a-t-il dit, une marque indélébile dans l'histoire du mariachi. Collègues et admirateurs ont répété la même idée : son héritage continuera de sonner chaque fois que les chansons qu'il a enregistrées seront jouées.", "Notre lecture : dans le mariachi, l'héritage passe d'oreille à oreille, de frère à frère, de professeur à élève. Chuy Hernández occupait les trois places. C'est pourquoi sa mort fait mal au-delà d'une scène : une voix se tait, mais l'école informelle qui a formé ceux qui portent aujourd'hui le costume, la guitare et le répertoire demeure."]}}, "ur": {"katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy": {"title": "کیٹی پیری اور جسٹن ٹروڈو مونٹریال میں ڈیزی کے ساتھ اسکیٹنگ، اور زیویئر کے کرسمس ٹک ٹاک میں «تیسرا پہیہ» بن کر آ گئیں", "excerpt": "22 دسمبر کو جوڑے نے مونٹریال میں 6 سالہ ڈیزی ڈوو بلوم کا ایک ایک ہاتھ پکڑ کر اسے اسکیٹنگ سکھائی؛ بعد میں پیری زیویئر ٹروڈو اور اس کی گرل فرینڈ کے درمیان کرسمس ویڈیو میں رقص کرتی نظر آئیں۔", "body": ["کیٹی پیری اور جسٹن ٹروڈو کے کرسمس میں آئس رنک بھی تھا اور خاندانی ویڈیو بھی۔ منگل 22 دسمبر کو گلوکارہ اور کینیڈا کے سابق وزیر اعظم نے مونٹریال میں پیری کی 6 سالہ بیٹی ڈیزی ڈوو بلوم کے ساتھ اسکیٹنگ کی، TMZ کی تصاویر اور عینی شاہدین کے مطابق جو Just Jared نے 24 دسمبر کو شائع کیے۔ دونوں نے اس کا ایک ایک ہاتھ پکڑا جب وہ پھسلنا سیکھ رہی تھی، یہ سیر تقریباً ایک گھنٹہ جاری رہی اور ٹروڈو نے پیری کی بھی مدد کی جسے برف پر نوآموز بتایا گیا۔ ٹروڈو کا ایک بیٹا اور اس کی گرل فرینڈ بھی رنک پر تھے۔ ہم TMZ کی تصاویر دوبارہ نہیں لگاتے؛ اس خبر کی تصویر آرکائیو کی ہے۔", "دوسرا لمحہ سوشل میڈیا پر آیا: 19 سالہ زیویئر ٹروڈو کے کرسمس ٹک ٹاک میں، جو 23 اور 24 دسمبر کے درمیان شیئر ہوا، پیری سرخ چیک دار لباس میں زیویئر اور اس کی گرل فرینڈ کے درمیان رقص کرتی نظر آئیں، شرارتی طور پر «تیسرا پہیہ» (third wheel) کے کردار میں، HELLO! اور Indulge Express کے مطابق۔ یہ جھلک مختصر اور کھیل کود بھری ہے: وہ آتی ہیں، چند لمحے رقص کرتی ہیں اور جوڑے کو جاری رکھنے دیتی ہیں۔", "رشتے کو درست نام دینا ضروری ہے: پیری ٹروڈو کی گرل فرینڈ ہیں، بیوی نہیں اور قانونی طور پر ان کے بچوں کی سوتیلی ماں بھی نہیں۔ جوڑا پہلی بار جولائی 2025 میں مونٹریال کے کھانے کے بعد جوڑا گیا اور اکتوبر 2025 میں رشتے کی تصدیق ہوئی۔ ڈیزی پیری اور اورلینڈو بلوم کی بیٹی ہے؛ ٹروڈو کے سوفے گریگوائر سے تین بچے ہیں جن سے علیحدگی کا اعلان 2023 میں ہوا تھا۔", "ہماری رائے: نمایاں بات اسکیٹنگ یا رقص نہیں بلکہ دونوں اشاروں کی سوچی سمجھی سادگی ہے۔ ایک ملا جلا خاندان بغیر بیان کے عوام کے سامنے آتا ہے: دو ہاتھوں کے درمیان ایک بچی، بڑا بیٹا جو اسے اپنے کرسمس مذاق میں شامل کرتا ہے۔ یہ تصویر سازی ہے، ہاں، مگر انضمام کی علامت بھی، جسے کوئی «سوتیلی ماں» سرخی تصاویر اور ویڈیو سے بڑھا کر پیش نہ کرے۔"]}, "margot-robbie-rumor-james-bond-villana-sin-confirmar": {"title": "غیر مصدقہ افواہ: گمنام اطلاع مارگوٹ روبی کو رابرٹ پیٹنسن کی نئی جیمز بانڈ کی ولن سے جوڑتی ہے", "excerpt": "DeuxMoi نے گمنام اطلاع پھیلائی جسے Daily Mail نے 24 دسمبر کو اٹھایا؛ نہ Amazon MGM نے کچھ اعلان کیا نہ روبی نے، اور ماہر پریس خاموش ہے۔", "body": ["سرخی سے واضح رہے: یہ افواہ ہے، معاہدہ نہیں۔ 24 دسمبر کو Daily Mail نے گپ شپ اکاؤنٹ DeuxMoi کو بھیجی گئی گمنام اطلاع رپورٹ کی جس کے مطابق مارگوٹ روبی Amazon MGM سے نئی جیمز بانڈ فلم میں ولن یا مرکزی خاتون کردار کے لیے بات چیت کر رہی ہیں، رابرٹ پیٹنسن کے مقابل جنہیں نومبر 2026 میں ڈینیئل کریگ کا جانشین اعلان کیا گیا۔ اسی اطلاع کا دعویٰ ہے کہ فلم بندی جون 2027 میں شروع ہوگی، ریلیز 2028 میں اور ہدایت ڈینی ولنیو کریں گے۔", "DeuxMoi خود تسلیم کرتا ہے کہ وہ گمنام اطلاع کی صداقت کی تصدیق نہیں کر سکتا۔ Amazon MGM یا روبی کا کوئی اعلان نہیں اور ہالی ووڈ کی ماہر اشاعتوں نے اس کہانی کی حمایت نہیں کی۔ جب تک اسٹوڈیو یا نمائندہ تصدیق نہ کرے، واحد قابل تصدیق بات یہ ہے کہ افواہ گردش کر رہی ہے، یہ نہیں کہ مذاکرات موجود ہیں۔", "ہفتے کا اتفاق دلچسپ ہے: روبی کی پروڈکشن کمپنی LuckyChap بیک وقت جینا اورٹیگا کی «Nasty» اور جینیفر اینسٹن کی «Naughty» بناتی ہے، وہ دو فلمیں جنہوں نے ابھی عنوان کا تنازع حل کیا۔ یوں روبی 2027 کی فہرست کے دو محاذوں پر نظر آتی ہیں بغیر اس فرنچائز میں بطور اداکارہ تصدیق کیے۔", "ہماری رائے: پیٹنسن کے بانڈ کے مقابل روبی کے کرشمے والی ولن آسانی سے بکنے والا خیال ہے اور اسی لیے احتیاط چاہیے۔ کاسٹنگ افواہیں اسٹوڈیو کی خاموشی میں گفتگو کو خوراک دیتی ہیں؛ گمنام اطلاع کو «معاہدہ» بنانا گپ شپ کو وہ کام دینا ہے جو صرف سرکاری اعلان کر سکتا ہے۔"]}, "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston": {"title": "«Nasty» نے عنوان برقرار رکھا اور 17 ستمبر 2027 پر آ گئی: «Naughty» سے تنازع کیسے ختم ہوا", "excerpt": "Variety نے 23 دسمبر کو جینا اورٹیگا کی فلم اور جینیفر اینسٹن کی کرسمس کامیڈی کے ٹکراؤ کا انجام بتایا: عنوان سلامت، کیلنڈر الگ۔", "body": ["دو تقریباً ایک جیسی صفات ایک فلم کا نام چھیننے کے قریب تھیں۔ جینا اورٹیگا کی «Nasty» اور جینیفر اینسٹن کی «Naughty» دونوں نومبر 2027 دیکھ رہی تھیں اور یونیورسل نے «Naughty» پہلے موشن پکچر ایسوسی ایشن (MPA) میں 2023 میں درج کیا تھا، تاریخ 5 نومبر 2027۔ معاملہ MPA کے عنوان جائزے اور ثالثی سے گزرا، Variety نے 23 دسمبر کو رپورٹ کیا۔", "انجام مال تقسیم کرتا ہے: «Nasty» اپنا عنوان برقرار رکھے گی اور 17 ستمبر 2027 کو نومبر کی کھڑکی سے باہر وسیع ریلیز ہوگی؛ بدلے میں یونیورسل اعتراض واپس لے گا اور «Naughty» نومبر 2027 میں رہے گی۔ دونوں اسٹوڈیوز نے معاہدے پر تبصرے سے انکار کیا۔", "فلمیں درحقیقت بالکل نہیں ملتیں۔ میری برونسٹائن کی «Nasty» میں اورٹیگا اولمپک امیدوار جمناسٹ ہیں جنہیں سخت روز برن تربیت دیتی ہیں۔ اولیویا وائلڈ کی کرسمس کامیڈی «Naughty» اینسٹن کی اکیلی ماں کی کہانی ہے جو سانتا کلاز — پیٹر ڈنکلیج — کو طلاق کی سماعت میں گواہی پر منانے کی کوشش کرتی ہے۔ مارگوٹ روبی کی LuckyChap دونوں بناتی ہے۔", "ہماری رائے: یہ دوہری جیت اور کیلنڈر کا سبق ہے۔ «Nasty» وہ عنوان بچاتی ہے جو اس کا لہجہ متعین کرتا ہے؛ «Naughty» ملتے جلتے نام کی حریف کے بغیر کرسمس کھڑکی محفوظ رکھتی ہے۔ ہالی ووڈ میں کبھی سب سے سخت لڑائی کاسٹ یا بجٹ کی نہیں بلکہ چند حروف اور چند ہفتوں کے فرق کی ہوتی ہے۔"]}, "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico": {"title": "ماریاچی سول ڈی میکسیکو کی آواز اور گٹار، خیسوس «چوئی» ہرناندیز انتقال کر گئے", "excerpt": "خبر 22 دسمبر کی رات آئی اور 23 کو اعلان ہوا: اچانک وفات، سرکاری وجہ مصدقہ نہیں، جس نے ماریاچی برادری کو سوگوار کر دیا۔", "body": ["میکسیکن موسیقی اپنی ایک خاندانی آواز کو الوداع کہتی ہے۔ گلوکار، گٹارسٹ اور ماریاچی استاد خیسوس «چوئی» ہرناندیز اچانک انتقال کر گئے: خبر منگل 22 دسمبر کی رات آئی اور 23 کو اعلان ہوا۔ چوئی ماریاچی سول ڈی میکسیکو کے رکن تھے جسے ان کے بھائی خوسے ہرناندیز نے قائم کیا اور چلاتے ہیں، اور ماریاچی لوس گاییروس کے بھی۔ اس خبر کی تصویر آرکائیو کی ہے اور گروپ کو دکھاتی ہے؛ یہ ان کی اکیلی تصویر نہیں۔", "سرکاری مصدقہ وجہ نہیں اور قیاس کی جگہ نہیں: ابتدائی رپورٹوں میں اچانک وفات کہا گیا اور پہلے بیماری کی کوئی رپورٹ نہیں تھی۔ خوسے ہرناندیز نے بتایا کہ وہ «Merry-achi Christmas» شو کے دورے پر تھے اور بھائی کو آخری بار نہ دیکھ سکے۔ ان کے الوداعی پیغام نے خاص طور پر چوئی کی بیوی ماریا اور بچوں جیسیکا، ایرک اور خولیو کو گلے لگایا۔", "اس صنف کے تاریخی گروپ ماریاچی وارگاس ڈی ٹیکالیٹلان نے اس موسیقار کا سوگ منایا جس کی آواز، صلاحیت اور اس موسیقی سے محبت نے، اس کے بقول، ماریاچی کی تاریخ پر انمٹ نشان چھوڑا۔ ساتھیوں اور مداحوں نے وہی بات دہرائی: جب بھی ان کے ریکارڈ کیے گانے بجیں گے، ان کی میراث گونجتی رہے گی۔", "ہماری رائے: ماریاچی میں میراث کان سے کان، بھائی سے بھائی، استاد سے شاگرد تک جاتی ہے۔ چوئی ہرناندیز تینوں جگہوں پر تھے۔ اسی لیے ان کی وفات ایک اسٹیج سے بڑھ کر دکھ دیتی ہے: ایک آواز خاموش ہوئی، مگر وہ غیر رسمی مکتب باقی ہے جس نے آج لباس، گٹار اور ذخیرہ سنبھالنے والوں کو بنایا۔"]}}};
+for(var l in MA10_T2)for(var s2 in MA10_T2[l])TRANS2[l][s2]=MA10_T2[l][s2];
+var MA10_SLUGS=["katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy", "margot-robbie-rumor-james-bond-villana-sin-confirmar", "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico"];
+tickerItems=MA10_SLUGS.concat(tickerItems);
+renderHeroSide=function(){
+  $("heroSide").innerHTML=MA10_SLUGS.map(function(slug){var a=bySlug(slug);
+    return '<a class="side-story" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="236" height="184" loading="lazy" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'"><div><span class="cat '+catClass(a.cat)+'">'+catName(a)+'</span><h3>'+esc(loc(a).title)+'</h3><div class="meta">'+metaLine(a)+'</div></div></a>'}).join("");
+};
+MOST_READ=["muere-clint-eastwood-96-anos"].concat(MA10_SLUGS);
+renderTrending=function(){
+  $("trending").innerHTML=maMostReadHTML();
+  var tags=["Katy Perry","Justin Trudeau","Margot Robbie","James Bond","Jenna Ortega","Jennifer Aniston","Chuy Hernández","Mariachi","Clint Eastwood","Nasty"];
+  $("tagCloud").innerHTML=tags.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("");
+  bindTags();
+};
+var MA10_UI={"es": {"searchPh": "Buscar: Katy Perry, Margot Robbie, Jenna Ortega, Chuy Hernández…"}, "en": {"searchPh": "Search: Katy Perry, Margot Robbie, Jenna Ortega, Chuy Hernández…"}, "ar": {"searchPh": "ابحث: كاتي بيري، مارغو روبي، جينا أورتيغا، تشوي هيرنانديز…"}, "zh": {"searchPh": "搜索：Katy Perry、Margot Robbie、Jenna Ortega、Chuy Hernández…"}, "ja": {"searchPh": "検索：ケイティ・ペリー、マーゴット・ロビー、ジェナ・オルテガ、チュイ・エルナンデス…"}, "ko": {"searchPh": "검색: 케이티 페리, 마고 로비, 제나 오르테가, 추이 에르난데스…"}, "fr": {"searchPh": "Rechercher : Katy Perry, Margot Robbie, Jenna Ortega, Chuy Hernández…"}, "ur": {"searchPh": "تلاش کریں: کیٹی پیری، مارگوٹ روبی، جینا اورٹیگا، چوئی ہرناندیز…"}};
+for(var pl in MA10_UI)if(UI[pl])for(var k in MA10_UI[pl])UI[pl][k]=MA10_UI[pl][k];
+var MA10_AG=[{"iso": "2027-09-17", "slug": "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "t": {"es": "Estreno de «Nasty», con Jenna Ortega", "en": "“Nasty” opens, with Jenna Ortega", "ar": "عرض «Nasty» مع جينا أورتيغا", "zh": "Jenna Ortega《Nasty》上映", "ja": "ジェナ・オルテガ『Nasty』公開", "ko": "제나 오르테가 ‘Nasty’ 개봉", "fr": "Sortie de « Nasty », avec Jenna Ortega", "ur": "جینا اورٹیگا کی «Nasty» ریلیز"}, "n": {"es": "Cines · Mary Bronstein · Rose Byrne", "en": "Theaters · Mary Bronstein · Rose Byrne", "ar": "سينما · ماري برونشتاين · روز بيرن", "zh": "院线 · Mary Bronstein · Rose Byrne", "ja": "劇場 · メアリー・ブロンスタイン · ローズ・バーン", "ko": "극장 · 메리 브론스타인 · 로즈 번", "fr": "Cinéma · Mary Bronstein · Rose Byrne", "ur": "سنیما · میری برونسٹائن · روز برن"}}, {"iso": "2027-11-05", "slug": "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "t": {"es": "Estreno de «Naughty», con Jennifer Aniston", "en": "“Naughty” opens, with Jennifer Aniston", "ar": "عرض «Naughty» مع جينيفر أنيستون", "zh": "Jennifer Aniston《Naughty》上映", "ja": "ジェニファー・アニストン『Naughty』公開", "ko": "제니퍼 애니스턴 ‘Naughty’ 개봉", "fr": "Sortie de « Naughty », avec Jennifer Aniston", "ur": "جینیفر اینسٹن کی «Naughty» ریلیز"}, "n": {"es": "Cines · Olivia Wilde · Peter Dinklage como Santa", "en": "Theaters · Olivia Wilde · Peter Dinklage as Santa", "ar": "سينما · أوليفيا وايلد · بيتر دينكلاج في دور سانتا", "zh": "院线 · Olivia Wilde · Peter Dinklage 饰圣诞老人", "ja": "劇場 · オリヴィア・ワイルド · ピーター・ディンクレイジがサンタ", "ko": "극장 · 올리비아 와일드 · 피터 딘클리지 산타 역", "fr": "Cinéma · Olivia Wilde · Peter Dinklage en Père Noël", "ur": "سنیما · اولیویا وائلڈ · پیٹر ڈنکلیج سانتا کے کردار میں"}}];
+if(typeof AGENDA_EVENTS!=="undefined")for(var ai=0;ai<MA10_AG.length;ai++)
+  if(!AGENDA_EVENTS.some(function(e){return e.iso===MA10_AG[ai].iso&&e.slug===MA10_AG[ai].slug}))AGENDA_EVENTS.push(MA10_AG[ai]);
+})();
 
 
 /* ===== Edición profesional 24 dic 2026: funciones nuevas y mejoras =====
@@ -3267,7 +3347,7 @@ ur:{loadMore:"مزید خبریں لوڈ کریں",showing:"{b} میں سے {a} 
 };
 function ma6(){return MA6[state.lang]||MA6.es}
 var MA6_HERO="muere-clint-eastwood-96-anos";
-var MA6_RAIL=["bruce-willis-emma-heming-carta-usa-today-yippee-ki-yay", "jonas-brothers-cierre-gira-newark-priyanka-chopra-frankie-valli", "rumi-carter-narra-trailer-jay-z-super-bowl-lxi-the-distance", "lizzo-trasplante-capilar-alopecia-traccion-inseguridad"];
+var MA6_RAIL=["katy-perry-justin-trudeau-navidad-montreal-patinaje-daisy", "margot-robbie-rumor-james-bond-villana-sin-confirmar", "nasty-naughty-disputa-titulo-jenna-ortega-jennifer-aniston", "muere-jesus-chuy-hernandez-mariachi-sol-de-mexico"];
 var MA6_EXCLUDE={};MA6_EXCLUDE[MA6_HERO]=1;MA6_RAIL.forEach(function(s){MA6_EXCLUDE[s]=1});
 
 /* --- Tema: icono luna/sol + etiqueta, persistente --- */
@@ -3330,7 +3410,7 @@ openArticle=function(slug){
   __ma6OpenArticle(slug);
   var a=bySlug(slug);if(!a)return;
   var u=U(),x=ma6(),l=loc(a),cat=CATKEY[a.cat];
-  var url=maUrlFor(state.lang,{type:"article",slug:slug});
+  var url=maShareUrlFor(state.lang,{type:"article",slug:slug});
   var body=$("articleBody");
   var crumb='<nav class="art-crumb" aria-label="breadcrumb"><a href="'+maHashFor(state.lang,{type:"home"})+'">'+esc(u.cats.inicio)+'</a><span class="sep">›</span><a href="'+maHashFor(state.lang,{type:"cat",cat:cat})+'">'+esc(u.cats[cat])+'</a><span class="sep">›</span><span aria-current="page">'+esc(l.title.length>64?l.title.slice(0,64)+"…":l.title)+"</span></nav>";
   body.insertAdjacentHTML("afterbegin",crumb);
@@ -3394,7 +3474,7 @@ if($("tickerNext")){var __ma6Next=$("tickerNext").onclick;$("tickerNext").onclic
     }).slice(0,6);
     if(!hits.length){box.innerHTML='<div class="suggest-empty">'+esc(ma6().noRes)+"</div>";box.className="search-suggest open";return}
     box.innerHTML=hits.map(function(a){
-      return '<a class="suggest-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="" width="128" height="92" loading="lazy" decoding="async" style="object-position:'+a.pos+'"><span><span class="s-cat">'+esc(catName(a))+'</span><span class="s-title">'+esc(loc(a).title)+"</span></span></a>";
+      return '<a class="suggest-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="128" height="92" loading="lazy" decoding="async" style="object-position:'+a.pos+'"><span><span class="s-cat">'+esc(catName(a))+'</span><span class="s-title">'+esc(loc(a).title)+"</span></span></a>";
     }).join("");
     box.className="search-suggest open";
     var items=box.querySelectorAll(".suggest-item");
@@ -3573,7 +3653,7 @@ function ma7Copy(text,msg){
 }
 function ma7Store(key,val){try{if(val===undefined)return JSON.parse(localStorage.getItem(key)||"null");localStorage.setItem(key,JSON.stringify(val))}catch(e){return null}}
 function ma7DigestSlugs(){return [MA6_HERO].concat(MA6_RAIL)}
-function ma7DigestText(){var x=ma7();return x.digest+" — Memo Aponte\n"+ma7DigestSlugs().map(function(s,i){var a=bySlug(s);return (i+1)+". "+(a?loc(a).title:s)}).join("\n")+"\n"+maUrlFor(state.lang,{type:"home"})}
+function ma7DigestText(){var x=ma7();return x.digest+" — Memo Aponte\n"+ma7DigestSlugs().map(function(s,i){var a=bySlug(s);return (i+1)+". "+(a?loc(a).title:s)}).join("\n")+"\n"+maShareUrlFor(state.lang,{type:"home"})}
 var ma7DigestSpeaking=false;
 function ma7StopDigest(){if(window.speechSynthesis&&ma7DigestSpeaking)speechSynthesis.cancel();ma7DigestSpeaking=false;
   var b=$("digestListen");if(b)b.textContent="▶ "+ma7().listenDigest}
@@ -3694,7 +3774,7 @@ renderFeatures=function(){
   box.innerHTML='<h4>'+esc(x.upcoming)+'</h4>'+list.map(function(e){
       return '<a class="cd-up" href="'+maHashFor(state.lang,{type:"article",slug:e.slug})+'"><span class="when">'+esc(maDayLabel(e.iso))+'</span><strong>'+esc(maEventTitle(e))+'</strong></a>'}).join("")
     +(nx?'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button type="button" class="digest-btn" id="cdCal">📅 '+esc(x.addCal)+'</button>'
-      +'<a class="digest-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(maEventTitle(nx.e)+" — "+maFmtDate(maParseISO(nx.e.iso),{day:"numeric",month:"long",year:"numeric"})+" · Memo Aponte "+maUrlFor(state.lang,{type:"article",slug:nx.e.slug}))+'">WhatsApp</a></div>':"");
+      +'<a class="digest-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(maEventTitle(nx.e)+" — "+maFmtDate(maParseISO(nx.e.iso),{day:"numeric",month:"long",year:"numeric"})+" · Memo Aponte "+maShareUrlFor(state.lang,{type:"article",slug:nx.e.slug}))+'">WhatsApp</a></div>':"");
   var cal=$("cdCal");
   if(cal&&nx)cal.onclick=function(){
     var d=maParseISO(nx.e.iso),end=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);
@@ -3703,7 +3783,7 @@ renderFeatures=function(){
       "UID:"+nx.e.iso+"-"+nx.e.slug+"@memoaponte.com",
       "DTSTART;VALUE=DATE:"+f(d),"DTEND;VALUE=DATE:"+f(end),
       "SUMMARY:"+maEventTitle(nx.e).replace(/,/g,"\\,"),
-      "DESCRIPTION:"+(maEventNote(nx.e)+" · "+maUrlFor(state.lang,{type:"article",slug:nx.e.slug})).replace(/,/g,"\\,"),
+      "DESCRIPTION:"+(maEventNote(nx.e)+" · "+maShareUrlFor(state.lang,{type:"article",slug:nx.e.slug})).replace(/,/g,"\\,"),
       "END:VEVENT","END:VCALENDAR"].join("\r\n");
     var blob=new Blob([ics],{type:"text/calendar"});
     var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="memo-aponte-evento.ics";
@@ -3750,7 +3830,7 @@ function ma7RenderTag(tag){
     +(arts.length?'<div class="cards">'+arts.map(cardHTML).join("")+'</div>'
       :'<div class="empty show"><strong>'+esc(u.emptyT)+'</strong></div>')
     +(rel.length?'<h2 style="margin-top:34px">'+esc(x.relatedTags)+'</h2><div class="tag-related">'
-      +rel.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("")+'</div>':"");
+      +rel.map(function(t){return '<a class="tag" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'" data-tag="'+esc(t)+'">#'+esc(t)+'</a>'}).join("")+'</div>':"");
   bindBookmarks();bindTags();
   $("homeView").style.display="none";$("articleView").className="";$("legalView").className="";
   $("catView").className="open";
@@ -4097,7 +4177,7 @@ openArticle=function(slug){
   var a=bySlug(slug);if(!a)return;
   ma7Current=a;
   var x=ma7(),u=U(),l=loc(a);
-  var url=maUrlFor(state.lang,{type:"article",slug:slug});
+  var url=maShareUrlFor(state.lang,{type:"article",slug:slug});
   var body=$("articleBody");
   /* Palabras en la firma */
   var by=body.querySelector(".byline");
@@ -4364,7 +4444,7 @@ renderTrending=function(){
    Box Office arriba, con miniaturas tipo póster y filas limpias ===== */
 function ma9Thumb(slug,cls){
   var a=slug?bySlug(slug):null;
-  if(a&&a.img)return '<img class="rel-thumb '+(cls||"")+'" src="'+a.img+'" alt="" width="92" height="128" loading="eager" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'">';
+  if(a&&a.img)return '<img class="rel-thumb '+(cls||"")+'" src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="92" height="128" loading="lazy" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'">';
   return '<span class="rel-thumb '+(cls||"")+'" aria-hidden="true">▶</span>';
 }
 theatresHTML=function(){var c=CU();return THEATRES.map(function(x){
@@ -4388,6 +4468,154 @@ renderStatic=function(){
   __ma9RenderStatic();
   ma9RenderCine();
 };
+
+
+/* ===== SEO (24 dic 2026, noche): URLs limpias + rutas por pathname =====
+   - Canonical/hreflang/OG/schema/sitemap apuntan a la URL limpia
+     (https://memoaponte.com/es/articulo/<slug>/), sin hash.
+   - La navegación interna sigue con hash (#/es/articulo/...) y el router acepta
+     TAMBIÉN la ruta limpia al cargar (/es/articulo/<slug>/ abre la misma nota),
+     listo para cuando el despliegue sirva páginas prerenderizadas o un 404.html
+     con este mismo index.html en GitHub Pages.
+   - Meta por vista reforzados: descripción truncada, og/twitter image:alt,
+     og:locale real + alternates, article:section/tag/modified_time, keywords.
+   - NewsArticle enriquecido (@id/url, logo 512, ImageObject, autor con URL)
+     y BreadcrumbList también en páginas de etiqueta.
+   - Un solo <h1> en el DOM por vista (el hero se degrada a <p> fuera de portada).
+   - Lista completa de URLs limpias para el sitemap: MemoAponteSEO.urls(). */
+var MA_SEO_LOCALES={es:"es_ES",en:"en_US",ar:"ar_AR",zh:"zh_CN",ja:"ja_JP",ko:"ko_KR",fr:"fr_FR",ur:"ur_PK"};
+function maSeoTrunc(t,n){
+  t=String(t||"").replace(/\s+/g," ").trim();
+  if(t.length<=n)return t;
+  var cut=t.slice(0,n-1),sp=cut.lastIndexOf(" ");
+  return (sp>60?cut.slice(0,sp):cut).replace(/[,;:.\s]+$/,"")+"…";
+}
+function maCleanUrls(){
+  var views=[{type:"home"}]
+    .concat(CATS.slice(1).map(function(c){return {type:"cat",cat:c}}))
+    .concat(MA_LEGAL_KEYS.map(function(k){return {type:"legal",key:k}}))
+    .concat(ARTICLES.map(function(a){return {type:"article",slug:a.slug,iso:a.iso}}));
+  var tags={};
+  ARTICLES.forEach(function(a){(a.tags||[]).forEach(function(t){tags[t]=1})});
+  Object.keys(tags).sort().forEach(function(t){views.push({type:"tag",tag:t})});
+  var out=[];
+  views.forEach(function(v){
+    MA_LANGS.forEach(function(l){
+      out.push({lang:l,type:v.type,url:maUrlFor(l,v),lastmod:v.iso||null});
+    });
+  });
+  return out;
+}
+if(window.MemoAponteSEO){
+  window.MemoAponteSEO.urls=maCleanUrls;
+  window.MemoAponteSEO.cleanUrl=maUrlFor;
+  window.MemoAponteSEO.shareUrl=maShareUrlFor;
+}
+var __maSeoUpdateSEO=maUpdateSEO;
+maUpdateSEO=function(v,title,desc,img,type,article){
+  __maSeoUpdateSEO(v,title,desc,img,type,article);
+  var shortDesc=maSeoTrunc(desc,160);
+  maSetMeta("name","description",shortDesc);
+  maSetMeta("property","og:description",shortDesc);
+  maSetMeta("name","twitter:description",shortDesc);
+  var alt=article?loc(article).title:title;
+  maSetMeta("property","og:image:alt",alt);
+  maSetMeta("name","twitter:image:alt",alt);
+  maSetMeta("property","og:locale",MA_SEO_LOCALES[state.lang]||state.lang);
+  var oldAlt=document.head.querySelectorAll('meta[property="og:locale:alternate"]');
+  for(var i=0;i<oldAlt.length;i++)oldAlt[i].parentNode.removeChild(oldAlt[i]);
+  MA_LANGS.forEach(function(l){
+    if(l===state.lang)return;
+    var m=document.createElement("meta");
+    m.setAttribute("property","og:locale:alternate");
+    m.setAttribute("content",MA_SEO_LOCALES[l]||l);
+    document.head.appendChild(m);
+  });
+  var oldTags=document.head.querySelectorAll('meta[property="article:tag"]');
+  for(var j=0;j<oldTags.length;j++)oldTags[j].parentNode.removeChild(oldTags[j]);
+  if(article){
+    maSetMeta("property","article:modified_time",article.iso);
+    maSetMeta("property","article:section",catName(article));
+    maSetMeta("name","author","Redacción Memo Aponte");
+    maSetMeta("name","keywords",(article.tags||[]).join(", "));
+    (article.tags||[]).forEach(function(t){
+      var m=document.createElement("meta");
+      m.setAttribute("property","article:tag");m.setAttribute("content",t);
+      document.head.appendChild(m);
+    });
+  }else{
+    ["article:published_time","article:modified_time","article:section"].forEach(function(k){
+      var el=document.head.querySelector('meta[property="'+k+'"]');
+      if(el)el.parentNode.removeChild(el);
+    });
+    var kw=document.head.querySelector('meta[name="keywords"]');
+    if(kw)kw.parentNode.removeChild(kw);
+  }
+  /* NewsArticle enriquecido + breadcrumb de etiqueta, sobre el JSON-LD ya generado */
+  var el=document.getElementById("ma-jsonld"),data=null;
+  if(el){try{data=JSON.parse(el.textContent)}catch(e){data=null}}
+  if(!data||!data["@graph"])data={"@context":"https://schema.org","@graph":[]};
+  var changed=false;
+  data["@graph"].forEach(function(g){
+    if(g["@type"]==="NewsArticle"&&article){
+      var url=maUrlFor(state.lang,v);
+      g["@id"]=url;g.url=url;
+      g.image=[{"@type":"ImageObject","url":maAbsImg(article.img),"width":1200,"height":675,
+        "caption":article.credit||loc(article).title}];
+      g.author={"@type":"Organization","name":"Redacción Memo Aponte","url":maOrigin()+"/"+state.lang+"/"};
+      g.publisher={"@type":"NewsMediaOrganization","name":"Memo Aponte","url":maOrigin()+"/"+state.lang+"/",
+        "logo":{"@type":"ImageObject","url":maAbsImg("assets/icon-512.png"),"width":512,"height":512}};
+      g.isPartOf={"@type":"WebSite","name":"Memo Aponte","url":maOrigin()+"/"+state.lang+"/"};
+      changed=true;
+    }
+  });
+  if(v&&v.type==="tag"){
+    var hasCrumb=data["@graph"].some(function(g){return g["@type"]==="BreadcrumbList"});
+    if(!hasCrumb){
+      data["@graph"].push({"@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":U().cats.inicio,"item":maUrlFor(state.lang,{type:"home"})},
+        {"@type":"ListItem","position":2,"name":"#"+v.tag,"item":maUrlFor(state.lang,v)}]});
+      changed=true;
+    }
+  }
+  if(changed){
+    if(!el){el=document.createElement("script");el.type="application/ld+json";el.id="ma-jsonld";document.head.appendChild(el)}
+    el.textContent=JSON.stringify(data);
+  }
+};
+function maSeoSwapTag(el,tag){
+  if(!el||el.tagName===tag.toUpperCase())return el;
+  var n=document.createElement(tag);
+  for(var i=0;i<el.attributes.length;i++)n.setAttribute(el.attributes[i].name,el.attributes[i].value);
+  n.innerHTML=el.innerHTML;
+  el.parentNode.replaceChild(n,el);
+  return n;
+}
+function maSeoSyncH1(){
+  var homeOpen=$("homeView").style.display!=="none";
+  maSeoSwapTag($("heroTitle"),homeOpen?"h1":"p");
+  ["articleView","catView","legalView"].forEach(function(id){
+    var view=$(id);if(!view)return;
+    if(view.className!=="open"){
+      var h=view.querySelector("h1");
+      if(h)maSeoSwapTag(h,"p");
+    }
+  });
+}
+var __maSeoRoute=route;
+route=function(){
+  var h=location.hash||"";
+  if(!h||h==="#"||h==="#/"){
+    var m=(location.pathname||"").match(/^\/(es|en|ar|zh|ja|ko|fr|ur)(?:\/(articulo|seccion|pagina|tag)\/([^\/]+))?\/?$/);
+    if(m){
+      var target="#/"+m[1]+(m[2]?"/"+m[2]+"/"+m[3]:"/");
+      try{history.replaceState(null,"",location.pathname+target)}catch(e){location.hash=target}
+    }
+  }
+  __maSeoRoute();
+  maSeoSyncH1();
+};
+window.addEventListener("popstate",function(){if(!location.hash)route()});
 
 renderAll();
 </script>
