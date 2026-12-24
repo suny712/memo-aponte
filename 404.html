@@ -11,6 +11,7 @@
 <link rel="icon" type="image/png" sizes="128x128" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="manifest" href="assets/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Memo Aponte — RSS" href="assets/feed.xml">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Memo Aponte">
@@ -818,10 +819,204 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
   .cookie-btn{min-width:92px;min-height:34px;padding:6px 10px;font-size:.84rem}
   #utilDate{max-width:none;font-size:.7rem}
 }
+
+/* ===== Edición 24 dic 2026 (II): resumen del día, etiquetas, barra de lectura,
+   horóscopo, FAQ, zoom, esqueletos, modo lectura y accesibilidad ===== */
+.skip-link{position:fixed;inset-inline-start:14px;top:-70px;z-index:120;background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:4px;font-weight:900;text-decoration:none;transition:top .18s ease}
+.skip-link:focus{top:12px}
+.digest{border-top:4px solid var(--red);border-bottom:1px solid var(--line);padding:22px 0 8px;margin-top:6px}
+.digest-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.digest-head h2{font-family:var(--serif,Georgia,serif);font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.12;margin:0}
+html[dir="rtl"] .digest-head h2{font-family:Cairo,sans-serif;font-weight:900}
+.digest-head p{margin:0;color:var(--muted)}
+.digest-actions{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
+.digest-btn{border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:9px 15px;font-weight:800;font-size:.88rem;text-decoration:none;display:inline-flex;align-items:center;gap:7px;min-height:40px}
+.digest-btn:hover{border-color:var(--red);color:var(--red)}
+.digest-btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.digest-btn.solid:hover{background:var(--red-dark);color:#fff}
+.digest-list{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:12px}
+.digest-item{padding:14px 16px 16px;border-inline-start:1px solid var(--line);text-decoration:none;min-width:0}
+.digest-item:first-child{border-inline-start:0;padding-inline-start:0}
+.digest-num{font-family:var(--serif,Georgia,serif);font-size:1.9rem;font-weight:900;color:var(--red);line-height:1}
+.digest-item h3{margin:8px 0 6px;font-size:1rem;line-height:1.35;font-weight:800}
+.digest-item:hover h3{color:var(--red)}
+.digest-item p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.digest-item .meta{margin-top:9px}
+.recent-rail{padding:20px 0 2px}
+.recent-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.recent-head h2{font-size:1.25rem;margin:0;text-transform:uppercase;letter-spacing:.04em}
+html[dir="rtl"] .recent-head h2{letter-spacing:0;text-transform:none}
+.recent-clear{margin-inline-start:auto;border:0;background:none;color:var(--red);font-weight:800;padding:8px 4px}
+.recent-list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px}
+.recent-item{display:grid;grid-template-columns:74px 1fr;gap:12px;text-decoration:none;align-items:center;min-width:0}
+.recent-item img{width:74px;height:58px;object-fit:cover;border-radius:4px}
+.recent-item h3{margin:0 0 4px;font-size:.92rem;line-height:1.35}
+.recent-item:hover h3{color:var(--red)}
+.recent-bar{height:5px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:6px}
+.recent-bar i{display:block;height:100%;background:var(--red)}
+.keypoints{border:1px solid var(--line);border-top:4px solid var(--ink);padding:18px 20px 8px;margin:20px 0;background:var(--bg2)}
+.keypoints h2{margin:0 0 4px;font-size:1.02rem;text-transform:uppercase;letter-spacing:.06em}
+html[dir="rtl"] .keypoints h2{letter-spacing:0;text-transform:none}
+.keypoints ul{margin:8px 0 12px;padding-inline-start:20px}
+.keypoints li{margin:0 0 9px;line-height:1.6}
+.resume-btn{border:1.5px solid var(--red);color:var(--red);background:none;border-radius:4px;padding:9px 16px;font-weight:900;margin:0 0 14px}
+.resume-btn:hover{background:var(--red);color:#fff}
+.art-tools .tool-on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.speaking-now{background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:4px;box-shadow:0 0 0 6px color-mix(in srgb,var(--gold) 22%,transparent)}
+body.reader-mode .ticker,body.reader-mode .utility,body.reader-mode .ad,body.reader-mode .share-row{display:none!important}
+body.reader-mode .article{max-width:720px}
+body.reader-mode .article .body p{font-size:1.24rem;line-height:1.95}
+.article figure{position:relative}
+.zoom-btn{position:absolute;inset-inline-end:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(10,5,12,.72);color:#fff;font-size:1.15rem;display:grid;place-items:center;z-index:2}
+.zoom-btn:hover{background:var(--red)}
+.article figure img{cursor:zoom-in}
+.lb-inner img.zoomed{transform:scale(1.9);cursor:zoom-out}
+.lb-inner img{transition:transform .25s ease;cursor:zoom-in}
+.lb-story{display:inline-block;margin-top:12px;color:#ffd9e4;font-weight:900;text-decoration:none;border:1px solid rgba(255,255,255,.45);padding:9px 18px;border-radius:999px}
+.lb-story:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.sticky-bar{position:fixed;inset-inline:0;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:72;display:none;justify-content:center;pointer-events:none;padding:0 14px}
+.sticky-bar.show{display:flex}
+.sticky-inner{pointer-events:auto;display:flex;align-items:center;gap:4px;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 10px;box-shadow:0 16px 40px rgba(0,0,0,.35);max-width:100%;overflow-x:auto;scrollbar-width:none}
+.sticky-inner::-webkit-scrollbar{display:none}
+.sticky-inner a,.sticky-inner button{flex:none;border:0;background:none;color:inherit;text-decoration:none;font-weight:900;font-size:.86rem;padding:9px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sticky-inner a:hover,.sticky-inner button:hover{background:var(--red);color:#fff}
+.sticky-pct{flex:none;font-weight:900;color:var(--gold);padding:0 8px;font-size:.9rem;white-space:nowrap}
+.toast{position:fixed;inset-inline:0;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:110;display:none;justify-content:center;pointer-events:none;padding:0 16px}
+.toast.show{display:flex}
+.toast span{background:var(--ink);color:var(--bg);font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:0 16px 40px rgba(0,0,0,.35);text-align:center;max-width:92vw}
+.skel-card{border:1px solid var(--line);border-radius:var(--radius,12px);overflow:hidden}
+.skel-thumb{aspect-ratio:16/10;background:linear-gradient(100deg,var(--bg2) 40%,var(--line) 50%,var(--bg2) 60%);background-size:200% 100%;animation:ma7shim 1.2s infinite}
+.skel-line{height:14px;margin:16px 18px 0;border-radius:4px;background:linear-gradient(100deg,var(--bg2) 40%,var(--line) 50%,var(--bg2) 60%);background-size:200% 100%;animation:ma7shim 1.2s infinite}
+.skel-line.short{width:55%;margin-bottom:20px}
+@keyframes ma7shim{from{background-position:180% 0}to{background-position:-20% 0}}
+@media (prefers-reduced-motion:reduce){.skel-thumb,.skel-line{animation:none}.lb-inner img{transition:none}}
+.horo-signs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.horo-sign{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:800;font-size:.9rem;min-height:40px}
+.horo-sign:hover{border-color:var(--red);color:var(--red)}
+.horo-sign.active{background:var(--red);border-color:var(--red);color:#fff}
+.horo-out{border-top:3px solid var(--gold);padding-top:14px}
+.horo-out h4{margin:0 0 6px;font-size:1.15rem}
+.horo-out p{margin:0;color:var(--muted);line-height:1.65}
+.horo-luck{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.horo-luck span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-weight:800;font-size:.86rem}
+.bday30-item{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.bday30-item:last-child{border-bottom:0}
+.bday30-when{flex:none;min-width:86px;font-weight:900;color:var(--red);font-size:.88rem}
+.bday30-item h4{margin:0;font-size:.98rem}
+.bday30-item p{margin:2px 0 0;color:var(--muted);font-size:.86rem}
+.cd-extra{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.cd-extra h4{margin:0 0 8px;font-size:.92rem;text-transform:uppercase;letter-spacing:.05em}
+html[dir="rtl"] .cd-extra h4{letter-spacing:0;text-transform:none}
+.cd-up{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.cd-up:last-of-type{border-bottom:0}
+.cd-up .when{flex:none;font-weight:900;color:var(--red);font-size:.86rem;min-width:74px}
+.cd-up strong{font-size:.95rem;line-height:1.35}
+.cd-up:hover strong{color:var(--red)}
+.faq-list{border-top:3px solid var(--ink)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{cursor:pointer;font-weight:900;font-size:1.05rem;padding:18px 6px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-size:1.5rem;color:var(--red);flex:none;line-height:1}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list details p{margin:0;padding:0 6px 20px;color:var(--muted);line-height:1.7;max-width:820px}
+.video-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.video-actions a{border:1.5px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-weight:900;border-radius:999px;padding:10px 20px;min-height:44px;display:inline-flex;align-items:center}
+.video-actions a:hover{background:var(--red);border-color:var(--red)}
+.video-actions a.solid{background:var(--red);border-color:var(--red)}
+.cat-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 20px}
+.cat-toolbar input{flex:1;min-width:200px;border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;font:inherit;background:var(--surface);color:var(--ink)}
+.cat-toolbar select{border:1.5px solid var(--line);border-radius:999px;padding:11px 16px;font:inherit;font-weight:700;background:var(--surface);color:var(--ink);min-height:44px}
+.cat-stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.cat-stats span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-weight:800;font-size:.88rem}
+.tag-related{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.prev-next a{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center}
+.prev-next img{width:86px;height:64px;object-fit:cover;border-radius:4px}
+.prev-next .pn-txt{min-width:0}
+.suggest-item.active{background:var(--bg2);outline:2px solid var(--red);outline-offset:-2px}
+.recent-searches{padding:12px 14px}
+.recent-searches strong{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:9px}
+html[dir="rtl"] .recent-searches strong{letter-spacing:0;text-transform:none}
+.gallery{grid-template-columns:repeat(4,1fr)}
+.gal-btn img{height:128px}
+@media (max-width:980px){.digest-list{grid-template-columns:repeat(2,1fr)}.digest-item{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line)}.digest-item:first-child{border-top:0}.recent-list{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+ .digest-actions{margin-inline-start:0}
+ .digest-list{grid-template-columns:1fr}
+ .recent-list{grid-template-columns:1fr}
+ .sticky-bar{bottom:calc(66px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .sticky-inner{flex-wrap:wrap;justify-content:center;border-radius:24px;overflow:visible}
+ .lb-inner img{max-height:56vh}
+ .lb-cap{font-size:.92rem;line-height:1.4}
+ .lb-story{margin-top:10px;padding:8px 16px}
+ .toast{bottom:calc(132px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ body.reader-mode .article .body p{font-size:1.14rem}
+ .prev-next a{grid-template-columns:70px 1fr}
+ .prev-next img{width:70px;height:54px}
+}
+@media print{.sticky-bar,.toast,.skip-link,.digest-actions,.keypoints .resume-btn,.zoom-btn{display:none!important}}
+
+/* ===== Portada imán de tráfico: tendencias, secciones, selección y fotos ===== */
+.trend-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 0 4px}
+.trend-strip .ts-label{display:inline-flex;align-items:center;gap:8px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:.84rem;color:var(--red)}
+html[dir="rtl"] .trend-strip .ts-label{letter-spacing:0;text-transform:none}
+.trend-strip .ts-dot{width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 1.4s infinite;flex:none}
+@media (prefers-reduced-motion:reduce){.trend-strip .ts-dot{animation:none}}
+.ts-chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-weight:800;font-size:.88rem;text-decoration:none;min-height:38px}
+.ts-chip:hover{border-color:var(--red);color:var(--red)}
+.ts-chip .ts-rank{color:var(--red);font-family:var(--serif,Georgia,serif);font-weight:900}
+.ts-chip .ts-count{color:var(--muted);font-size:.78rem;font-weight:700}
+.ts-edition{margin-inline-start:auto;color:var(--muted);font-weight:700;font-size:.86rem}
+.cat-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:18px 0 6px}
+.cat-tile{position:relative;border-radius:6px;overflow:hidden;min-height:168px;display:flex;align-items:flex-end;text-decoration:none;color:#fff;min-width:0}
+.cat-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.cat-tile:hover img{transform:scale(1.05)}
+.cat-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,4,10,.92),rgba(10,4,10,.08) 65%)}
+.cat-tile .ct-copy{position:relative;z-index:2;padding:16px;min-width:0}
+.cat-tile strong{display:block;font-family:var(--serif,Georgia,serif);font-size:1.35rem;line-height:1.1}
+html[dir="rtl"] .cat-tile strong{font-family:Cairo,sans-serif;font-weight:900}
+.cat-tile small{display:block;margin-top:5px;color:#f0dfe8;font-weight:700;font-size:.8rem;line-height:1.4}
+.cat-tile .ct-count{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:900;margin-bottom:8px}
+.picks-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:26px}
+.pick-lead{position:relative;border-radius:6px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end;text-decoration:none;color:#fff}
+.pick-lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pick-lead::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,4,10,.94),rgba(10,4,10,.1) 62%)}
+.pick-lead .pl-copy{position:relative;z-index:2;padding:26px;min-width:0}
+.pick-lead h3{font-family:var(--serif,Georgia,serif);font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.18;margin:10px 0 8px}
+html[dir="rtl"] .pick-lead h3{font-family:Cairo,sans-serif;font-weight:900;line-height:1.45}
+.pick-lead p{margin:0;color:#f3e7ee;line-height:1.55}
+.pick-lead .meta{color:#e8cdd9;margin-top:12px}
+.picks-side{display:flex;flex-direction:column}
+.pick-item{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:center;min-width:0}
+.pick-item:first-child{padding-top:2px}
+.pick-item:last-child{border-bottom:0}
+.pick-item img{width:104px;height:80px;object-fit:cover;border-radius:4px}
+.pick-item h3{margin:4px 0 5px;font-size:1rem;line-height:1.35}
+.pick-item:hover h3{color:var(--red)}
+.photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo-cell{position:relative;border-radius:6px;overflow:hidden;min-height:230px;display:flex;align-items:flex-end;text-decoration:none;color:#fff;min-width:0}
+.photo-cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.photo-cell:hover img{transform:scale(1.05)}
+.photo-cell::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,4,10,.9),transparent 58%)}
+.photo-cell .pc-copy{position:relative;z-index:2;padding:16px;min-width:0}
+.photo-cell h3{margin:6px 0 0;font-size:1rem;line-height:1.35}
+@media (max-width:980px){.cat-tiles{grid-template-columns:repeat(3,1fr)}.picks-grid{grid-template-columns:1fr}.pick-lead{min-height:340px}.photo-strip{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+ .cat-tiles{grid-template-columns:repeat(2,1fr);gap:10px}
+ .cat-tile{min-height:138px}
+ .cat-tile:last-child{grid-column:span 2}
+ .photo-strip{grid-template-columns:1fr 1fr;gap:10px}
+ .photo-cell{min-height:172px}
+ .photo-cell h3{font-size:.88rem}
+ .ts-edition{margin-inline-start:0;width:100%}
+ .pick-lead{min-height:300px}
+ .pick-lead .pl-copy{padding:20px}
+}
+@media print{.trend-strip,.cat-tiles{display:none!important}}
 </style>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" id="skipLink" href="#/es/">Saltar al contenido</a>
 <div class="utility"><div class="wrap">
   <span class="dot" aria-hidden="true"></span><span id="utilDate"></span>
   <span class="edition" aria-hidden="true">·</span><span class="edition" id="utilEdition"></span>
@@ -889,6 +1084,11 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
 
   <div class="wrap"><div class="ad ad-leader"><div><small class="ad-label"></small><strong>970 × 250</strong></div></div></div>
 
+  <section class="wrap" id="trendStrip" aria-label="Tendencias"></section>
+  <section class="wrap" id="digestSec" aria-label="Resumen del día"></section>
+  <section class="wrap" id="recentSec" style="display:none"></section>
+  <section class="wrap" id="catTiles"></section>
+
   <section class="block" id="ultimo"><div class="wrap">
     <div class="section-head"><h2 id="latestHead"></h2><p id="latestSub"></p><span class="count" id="resultCount"></span></div>
     <div class="layout">
@@ -913,10 +1113,14 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
     </div>
   </div></section>
 
+  <div class="wrap" id="picksSec"></div>
+
   <div class="wrap" id="catSections"></div>
 
+  <div class="wrap" id="photoSec"></div>
+
   <section class="block"><div class="wrap"><div class="duo">
-    <div class="panel"><h3 id="cdHead"></h3><p class="sub" id="cdSub"></p><div class="cd-nums" id="cdNums"></div></div>
+    <div class="panel"><h3 id="cdHead"></h3><p class="sub" id="cdSub"></p><div class="cd-nums" id="cdNums"></div><div class="cd-extra" id="cdExtra"></div></div>
     <div class="panel"><h3 id="pollHead"></h3><p class="sub" id="pollSub"></p><strong id="pollQ"></strong><div id="pollOpts"></div><div class="news-msg" id="pollMsg" aria-live="polite"></div></div>
   </div></div></section>
 
@@ -925,9 +1129,14 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
     <div class="panel"><h3 id="galleryHead"></h3><p class="sub" id="gallerySub"></p><div class="gallery" id="gallery"></div></div>
   </div></div></section>
 
+  <section class="block"><div class="wrap"><div class="duo">
+    <div class="panel"><h3 id="horoHead"></h3><p class="sub" id="horoSub"></p><div id="horoBox"></div></div>
+    <div class="panel"><h3 id="bday30Head"></h3><p class="sub" id="bday30Sub"></p><div id="bday30"></div></div>
+  </div></div></section>
+
   <section class="block"><div class="wrap">
     <div class="video-band">
-      <div><span class="kicker red" id="videoKicker"></span><h2 id="videoHead"></h2><p id="videoSub"></p></div>
+      <div><span class="kicker red" id="videoKicker"></span><h2 id="videoHead"></h2><p id="videoSub"></p><div class="video-actions" id="videoActions"></div></div>
       <div class="video-cta">
         <a class="play" href="https://www.youtube.com/@memoapont" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
         <a class="channel" href="https://www.youtube.com/@memoapont" target="_blank" rel="noopener">youtube.com/@memoapont</a>
@@ -945,6 +1154,8 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
       <a class="social-card soc-ig" href="https://www.instagram.com/memoapont?bqrl=MWRjOHJrNDBva2Fucw==" target="_blank" rel="noopener"><span class="soc-icon">◎</span><strong>Instagram</strong><small>@memoapont</small></a>
     </div>
   </div></section>
+
+  <section class="block"><div class="wrap" id="faqSec"></div></section>
 
   <section class="block"><div class="wrap">
     <div class="news-band">
@@ -984,7 +1195,7 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
     <div><h4 id="footCatsHead"></h4><div class="foot-links" id="footCats"></div></div>
     <div><h4>Memo Aponte</h4><div class="foot-links" id="footLegal"></div></div>
   </div>
-  <div class="foot-bottom"><span id="footRights"></span><span id="footImages"></span></div>
+  <div class="foot-bottom"><span id="footRights"></span><span id="footImages"></span><a href="assets/feed.xml" style="color:#ffd9e4;font-weight:800;text-decoration:none">RSS</a></div>
 </div></footer>
 
 <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookies"></div>
@@ -1004,6 +1215,8 @@ html[dir="rtl"] .house-promo strong{font-family:Cairo,sans-serif}
   <a href="https://www.youtube.com/@memoapont" target="_blank" rel="noopener"><span class="bn-ico" aria-hidden="true">▶</span><span id="bnVideoLab">Video</span></a>
   <button type="button" id="bnTop"><span class="bn-ico" aria-hidden="true">↑</span><span id="bnTopLab">Arriba</span></button>
 </nav>
+<div class="sticky-bar" id="stickyBar" aria-label="Memo Aponte"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTxt"></span></div>
 <script>
 var IMG={forque:"assets/premios-forque.webp",tini:"assets/tini-de-paul.webp",avengers:"assets/avengers-dune.webp",raphael:"assets/raphael.webp",paola:"assets/paola-jessi.webp",sanz:"assets/alejandro-sanz.webp",teofilo:"assets/teofilo.webp",tevez:"assets/tevez.webp",emily:"assets/emily-paris.webp",brad:"assets/brad-pitt.webp",faye:"assets/faye-wong.webp",bujold:"assets/bujold.webp",flor:"assets/flor-vigna.webp",river:"assets/river-belgrano.webp",orgullo:"assets/orgullo-prejuicio.webp",benidorm:"assets/benidorm-fest.webp",rdjComic:"assets/rdj-comiccon.webp",rdj2012:"assets/rdj-2012.webp",wanda:"assets/wanda.webp",marc:"assets/marc.webp",hogwarts:"assets/hogwarts.webp",gilberto:"assets/gilberto.webp",pablo:"assets/pablo-lyle.webp",duneChina:"assets/dune-china.webp",luisMiguel:"assets/luis-miguel.webp",celine:"assets/celine-dion.webp",granja:"assets/granja-vip-adal.webp",srk:"assets/shah-rukh-khan.webp",scarlett:"assets/scarlett-johansson.webp",olivia:"assets/olivia-rodrigo.webp",chalamet:"assets/timothee-chalamet.webp",bts:"assets/bts.webp",landriscina:"assets/luis-landriscina.webp",montecito:"assets/montecito.webp",masterchef:"assets/claudia-bahamon.webp",niall:"assets/niall-horan.webp",aja:"assets/aja-wilson.webp",guayaquil:"assets/guayaquil.webp",casper:"assets/casper-smart.webp",cuernavaca:"assets/cuernavaca.webp",freedia:"assets/big-freedia.webp",williamKate:"assets/william-kate.webp",mirtha:"assets/mirtha-legrand.webp",lance:"assets/lance-henriksen.webp",aniston:"assets/jennifer-aniston.webp",cruise:"assets/tom-cruise.webp",frankieValli:"assets/frankie-valli.webp",shakiraBrasil:"assets/shakira-brasil.webp",eltonCmat:"assets/elton-john-cmat.webp",penelopeCruz:"assets/penelope-cruz.webp",mounir:"assets/mohamed-mounir.webp",bolton:"assets/michael-bolton.webp",santoDomingo:"assets/santo-domingo.webp"};
 var ARTICLES = [
@@ -3119,6 +3332,878 @@ renderStatic=function(){
   if(window.innerWidth<=640){
     try{$("utilDate").textContent=new Intl.DateTimeFormat(DATE_LOCALE[state.lang]||"es-ES",{day:"numeric",month:"short"}).format(new Date())}catch(e){}
   }
+};
+
+
+/* ===== Edición 24 dic 2026 (II): resumen del día, páginas de etiqueta, barra
+   de lectura con progreso, escucha con pausa/velocidad/resaltado, zoom de
+   fotos, carga infinita con esqueletos, horóscopo, cumpleaños 30 días,
+   FAQ con esquema, RSS y accesibilidad. Sin tocar artículos ni idiomas.
+   Los espacios publicitarios siguen reservados (promo propia), sin AdSense. ===== */
+var MA7={
+es:{skip:"Saltar al contenido",digest:"Las 5 grandes de hoy",digestSub:"El resumen rápido de la redacción",listenDigest:"Escuchar el resumen",stopDigest:"Detener",shareDigest:"Compartir resumen",copyDigest:"Copiar resumen",recent:"Sigue leyendo",clear:"Borrar",keyPoints:"En 30 segundos",resume:"Seguir donde lo dejaste · {n}%",pause:"Pausar",resumeSpeak:"Seguir",speed:"Velocidad",reader:"Modo lectura",textSize:"Tamaño del texto",zoom:"Ampliar foto",zoomIn:"Acercar",zoomOut:"Alejar",readStory:"Leer la noticia",prevPhoto:"Foto anterior",nextPhoto:"Foto siguiente",relatedTags:"Etiquetas relacionadas",horo:"Horóscopo <em>del día</em>",horoSub:"Elige tu signo: energía, foco y un consejo para hoy.",pickSign:"Elige tu signo",luck:"Número de la suerte",color:"Color del día",bday30:"Cumpleaños <em>próximos</em>",bday30Sub:"Celebridades que cumplen en los próximos 30 días.",inDays:"en {n} días",addCal:"Añadir al calendario",upcoming:"Próximas fechas",faq:"Preguntas <em>frecuentes</em>",faqSub:"Cómo leer, escuchar y seguir Memo Aponte.",recentSearches:"Búsquedas recientes",catSearch:"Buscar en esta sección…",words:"palabras",savedToast:"Noticia guardada",removedToast:"Noticia retirada de guardadas",leftMin:"quedan {n} min",subscribe:"Suscribirse",latestVideos:"Últimos videos",shorts:"Shorts",
+faqQA:[["¿En qué idiomas publica Memo Aponte?","En 8 idiomas: español, inglés, árabe, chino, japonés, coreano, francés y urdu. Cambia el idioma en la barra superior; cada noticia está traducida completa."],
+["¿Cómo puedo comprobar la fuente de una noticia?","Al final de cada nota encontrarás la caja de fuentes con el medio original y el enlace directo a la información."],
+["¿Puedo escuchar las noticias en voz alta?","Sí. En cada noticia pulsa «Escuchar esta nota»: puedes pausar, cambiar la velocidad y seguir el párrafo que se está leyendo."],
+["¿Dónde se guardan mis noticias guardadas?","En tu navegador, en este dispositivo. Pulsa el marcador de cualquier noticia y consúltalas desde el botón de guardadas."],
+["¿Cómo sigo las novedades y corrijo un error?","Suscríbete al boletín en esta página o sigue nuestro YouTube y redes sociales. Para correcciones, escríbenos desde la página de contacto del pie."]]},
+en:{skip:"Skip to content",digest:"Today's big five",digestSub:"The newsroom's quick digest",listenDigest:"Listen to the digest",stopDigest:"Stop",shareDigest:"Share digest",copyDigest:"Copy digest",recent:"Continue reading",clear:"Clear",keyPoints:"In 30 seconds",resume:"Pick up where you left off · {n}%",pause:"Pause",resumeSpeak:"Resume",speed:"Speed",reader:"Reader mode",textSize:"Text size",zoom:"Zoom photo",zoomIn:"Zoom in",zoomOut:"Zoom out",readStory:"Read the story",prevPhoto:"Previous photo",nextPhoto:"Next photo",relatedTags:"Related tags",horo:"Daily <em>horoscope</em>",horoSub:"Pick your sign: energy, focus and one tip for today.",pickSign:"Pick your sign",luck:"Lucky number",color:"Colour of the day",bday30:"Upcoming <em>birthdays</em>",bday30Sub:"Celebrities celebrating in the next 30 days.",inDays:"in {n} days",addCal:"Add to calendar",upcoming:"Upcoming dates",faq:"Frequently asked <em>questions</em>",faqSub:"How to read, listen to and follow Memo Aponte.",recentSearches:"Recent searches",catSearch:"Search this section…",words:"words",savedToast:"Story saved",removedToast:"Story removed from saved",leftMin:"{n} min left",subscribe:"Subscribe",latestVideos:"Latest videos",shorts:"Shorts",
+faqQA:[["Which languages does Memo Aponte publish in?","Eight languages: Spanish, English, Arabic, Chinese, Japanese, Korean, French and Urdu. Switch language in the top bar; every story is fully translated."],
+["How can I check a story's source?","At the end of each story you will find the source box with the original outlet and a direct link to the reporting."],
+["Can I listen to stories aloud?","Yes. Tap “Listen to this story” on any article: you can pause, change the speed and follow the paragraph being read."],
+["Where are my saved stories kept?","In your browser, on this device. Tap the bookmark on any story and open them from the saved button."],
+["How do I follow updates or report an error?","Join the newsletter on this page or follow our YouTube and social channels. For corrections, write to us from the contact page in the footer."]]},
+ar:{skip:"تخطَّ إلى المحتوى",digest:"أهم خمسة أخبار اليوم",digestSub:"ملخص سريع من هيئة التحرير",listenDigest:"استمع إلى الملخص",stopDigest:"إيقاف",shareDigest:"مشاركة الملخص",copyDigest:"نسخ الملخص",recent:"تابع القراءة",clear:"مسح",keyPoints:"في 30 ثانية",resume:"تابع من حيث توقفت · {n}%",pause:"إيقاف مؤقت",resumeSpeak:"متابعة",speed:"السرعة",reader:"وضع القراءة",textSize:"حجم النص",zoom:"تكبير الصورة",zoomIn:"تقريب",zoomOut:"إبعاد",readStory:"اقرأ الخبر",prevPhoto:"الصورة السابقة",nextPhoto:"الصورة التالية",relatedTags:"وسوم ذات صلة",horo:"برجك <em>اليوم</em>",horoSub:"اختر برجك: طاقة وتركيز ونصيحة لليوم.",pickSign:"اختر برجك",luck:"رقم الحظ",color:"لون اليوم",bday30:"أعياد ميلاد <em>قادمة</em>",bday30Sub:"مشاهير يحتفلون خلال الثلاثين يومًا القادمة.",inDays:"بعد {n} يوم",addCal:"أضف إلى التقويم",upcoming:"مواعيد قادمة",faq:"أسئلة <em>شائعة</em>",faqSub:"كيف تقرأ وتستمع وتتابع ميمو أبونتي.",recentSearches:"عمليات بحث أخيرة",catSearch:"ابحث في هذا القسم…",words:"كلمة",savedToast:"تم حفظ الخبر",removedToast:"أُزيل الخبر من المحفوظة",leftMin:"تبقى {n} دقائق",subscribe:"اشترك",latestVideos:"أحدث الفيديوهات",shorts:"Shorts",
+faqQA:[["بأي لغات ينشر ميمو أبونتي؟","بثماني لغات: الإسبانية والإنجليزية والعربية والصينية واليابانية والكورية والفرنسية والأردية. بدّل اللغة من الشريط العلوي؛ كل خبر مترجم بالكامل."],
+["كيف أتحقق من مصدر الخبر؟","في نهاية كل خبر ستجد صندوق المصادر مع الوسيلة الأصلية ورابط مباشر إلى التغطية."],
+["هل يمكنني الاستماع إلى الأخبار؟","نعم. اضغط «استمع إلى هذا الخبر» في أي مقال: يمكنك الإيقاف المؤقت وتغيير السرعة ومتابعة الفقرة المقروءة."],
+["أين تُحفظ أخباري المحفوظة؟","في متصفحك على هذا الجهاز. اضغط علامة الحفظ في أي خبر وافتحها من زر المحفوظة."],
+["كيف أتابع الجديد أو أبلّغ عن خطأ؟","اشترك في النشرة في هذه الصفحة أو تابع يوتيوب وحساباتنا. للتصحيحات راسلنا من صفحة الاتصال في الأسفل."]]},
+zh:{skip:"跳到内容",digest:"今日五大头条",digestSub:"编辑部的快速摘要",listenDigest:"收听摘要",stopDigest:"停止",shareDigest:"分享摘要",copyDigest:"复制摘要",recent:"继续阅读",clear:"清除",keyPoints:"30秒速览",resume:"从上次停下的地方继续 · {n}%",pause:"暂停",resumeSpeak:"继续",speed:"语速",reader:"阅读模式",textSize:"文字大小",zoom:"放大照片",zoomIn:"放大",zoomOut:"缩小",readStory:"阅读新闻",prevPhoto:"上一张照片",nextPhoto:"下一张照片",relatedTags:"相关标签",horo:"今日<em>星座</em>",horoSub:"选择你的星座：能量、焦点与今日建议。",pickSign:"选择星座",luck:"幸运数字",color:"今日颜色",bday30:"即将到来的<em>生日</em>",bday30Sub:"未来30天内过生日的名人。",inDays:"{n}天后",addCal:"添加到日历",upcoming:"即将到来的日期",faq:"常见<em>问题</em>",faqSub:"如何阅读、收听和关注 Memo Aponte。",recentSearches:"最近搜索",catSearch:"在本栏目搜索…",words:"字",savedToast:"新闻已收藏",removedToast:"已取消收藏",leftMin:"还剩{n}分钟",subscribe:"订阅",latestVideos:"最新视频",shorts:"Shorts",
+faqQA:[["Memo Aponte 用哪些语言发布？","八种语言：西班牙语、英语、阿拉伯语、中文、日语、韩语、法语和乌尔都语。在顶部栏切换语言；每条新闻都有完整翻译。"],
+["如何核查新闻来源？","每条新闻末尾都有来源框，注明原始媒体并附报道的直接链接。"],
+["可以朗读新闻吗？","可以。在任意文章点按“聆听本文”：可暂停、调速，并跟随正在朗读的段落。"],
+["收藏的新闻保存在哪里？","保存在此设备的浏览器中。点按任意新闻的书签，再从收藏按钮打开。"],
+["如何关注更新或纠错？","订阅本页简报，或关注我们的 YouTube 和社交账号。纠错请通过页脚联系页面写信给我们。"]]},
+ja:{skip:"コンテンツへ移動",digest:"今日の重大ニュース5本",digestSub:"編集部のクイックダイジェスト",listenDigest:"ダイジェストを聞く",stopDigest:"停止",shareDigest:"ダイジェストを共有",copyDigest:"ダイジェストをコピー",recent:"続きを読む",clear:"消去",keyPoints:"30秒で要点",resume:"前回の続きから · {n}%",pause:"一時停止",resumeSpeak:"再開",speed:"速度",reader:"リーダーモード",textSize:"文字サイズ",zoom:"写真を拡大",zoomIn:"拡大",zoomOut:"縮小",readStory:"記事を読む",prevPhoto:"前の写真",nextPhoto:"次の写真",relatedTags:"関連タグ",horo:"今日の<em>占い</em>",horoSub:"星座を選んでください：エネルギー、集中、今日のヒント。",pickSign:"星座を選ぶ",luck:"ラッキーナンバー",color:"今日の色",bday30:"近づく<em>誕生日</em>",bday30Sub:"今後30日以内に誕生日を迎えるセレブ。",inDays:"あと{n}日",addCal:"カレンダーに追加",upcoming:"今後の日程",faq:"よくある<em>質問</em>",faqSub:"Memo Aponteの読み方、聞き方、フォロー方法。",recentSearches:"最近の検索",catSearch:"このセクションを検索…",words:"語",savedToast:"記事を保存しました",removedToast:"保存から削除しました",leftMin:"残り{n}分",subscribe:"登録する",latestVideos:"最新動画",shorts:"Shorts",
+faqQA:[["Memo Aponteは何語で配信していますか？","8言語です：スペイン語、英語、アラビア語、中国語、日本語、韓国語、フランス語、ウルドゥー語。上部バーで切り替えでき、全記事が翻訳されています。"],
+["記事の出典はどう確認できますか？","各記事の末尾に出典ボックスがあり、元の媒体名と報道への直接リンクが載っています。"],
+["記事を音声で聞けますか？","はい。各記事の「この記事を聞く」を押すと、一時停止や速度変更、読み上げ中の段落表示ができます。"],
+["保存した記事はどこにありますか？","このデバイスのブラウザ内に保存されます。ブックマークを押して、保存ボタンから開いてください。"],
+["更新を追う方法や誤りの連絡先は？","このページのニュースレター登録か、YouTubeとSNSをフォローしてください。訂正はフッターの連絡ページからどうぞ。"]]},
+ko:{skip:"콘텐츠로 건너뛰기",digest:"오늘의 빅5 뉴스",digestSub:"편집국의 빠른 다이제스트",listenDigest:"다이제스트 듣기",stopDigest:"중지",shareDigest:"다이제스트 공유",copyDigest:"다이제스트 복사",recent:"이어 읽기",clear:"지우기",keyPoints:"30초 요약",resume:"읽던 곳부터 계속 · {n}%",pause:"일시정지",resumeSpeak:"계속",speed:"속도",reader:"읽기 모드",textSize:"글자 크기",zoom:"사진 확대",zoomIn:"확대",zoomOut:"축소",readStory:"기사 읽기",prevPhoto:"이전 사진",nextPhoto:"다음 사진",relatedTags:"관련 태그",horo:"오늘의 <em>별자리</em>",horoSub:"별자리를 고르세요: 에너지, 집중, 오늘의 조언.",pickSign:"별자리 선택",luck:"행운의 숫자",color:"오늘의 색",bday30:"다가오는 <em>생일</em>",bday30Sub:"앞으로 30일 안에 생일을 맞는 셀럽.",inDays:"{n}일 후",addCal:"캘린더에 추가",upcoming:"다가오는 일정",faq:"자주 묻는 <em>질문</em>",faqSub:"Memo Aponte를 읽고, 듣고, 팔로우하는 법.",recentSearches:"최근 검색",catSearch:"이 섹션에서 검색…",words:"단어",savedToast:"기사를 저장했습니다",removedToast:"저장에서 삭제했습니다",leftMin:"{n}분 남음",subscribe:"구독하기",latestVideos:"최신 동영상",shorts:"Shorts",
+faqQA:[["Memo Aponte는 몇 개 언어로 발행되나요?","8개 언어입니다: 스페인어, 영어, 아랍어, 중국어, 일본어, 한국어, 프랑스어, 우르두어. 상단 바에서 언어를 바꾸세요. 모든 기사가 완전히 번역되어 있습니다."],
+["기사의 출처는 어떻게 확인하나요?","각 기사 끝의 출처 상자에 원 매체와 보도 직접 링크가 있습니다."],
+["기사를 소리로 들을 수 있나요?","네. 기사에서 “이 기사 듣기”를 누르면 일시정지, 속도 조절, 읽는 문단 표시가 가능합니다."],
+["저장한 기사는 어디에 보관되나요?","이 기기의 브라우저에 보관됩니다. 북마크를 누른 뒤 저장 버튼에서 여세요."],
+["새 소식 팔로우와 오류 제보는 어떻게 하나요?","이 페이지에서 뉴스레터를 신청하거나 YouTube와 SNS를 팔로우하세요. 정정은 하단 연락처 페이지로 보내주세요."]]},
+fr:{skip:"Aller au contenu",digest:"Les 5 grandes du jour",digestSub:"Le résumé rapide de la rédaction",listenDigest:"Écouter le résumé",stopDigest:"Arrêter",shareDigest:"Partager le résumé",copyDigest:"Copier le résumé",recent:"Continuer la lecture",clear:"Effacer",keyPoints:"En 30 secondes",resume:"Reprendre où vous étiez · {n}%",pause:"Pause",resumeSpeak:"Reprendre",speed:"Vitesse",reader:"Mode lecture",textSize:"Taille du texte",zoom:"Agrandir la photo",zoomIn:"Zoomer",zoomOut:"Dézoomer",readStory:"Lire l'article",prevPhoto:"Photo précédente",nextPhoto:"Photo suivante",relatedTags:"Étiquettes liées",horo:"Horoscope <em>du jour</em>",horoSub:"Choisissez votre signe : énergie, focus et un conseil.",pickSign:"Choisissez votre signe",luck:"Numéro porte-bonheur",color:"Couleur du jour",bday30:"Anniversaires <em>à venir</em>",bday30Sub:"Les célébrités qui fêtent leur anniversaire sous 30 jours.",inDays:"dans {n} jours",addCal:"Ajouter au calendrier",upcoming:"Prochaines dates",faq:"Questions <em>fréquentes</em>",faqSub:"Comment lire, écouter et suivre Memo Aponte.",recentSearches:"Recherches récentes",catSearch:"Rechercher dans cette rubrique…",words:"mots",savedToast:"Article enregistré",removedToast:"Article retiré des enregistrés",leftMin:"encore {n} min",subscribe:"S'abonner",latestVideos:"Dernières vidéos",shorts:"Shorts",
+faqQA:[["En quelles langues publie Memo Aponte ?","En 8 langues : espagnol, anglais, arabe, chinois, japonais, coréen, français et ourdou. Changez de langue dans la barre du haut ; chaque article est entièrement traduit."],
+["Comment vérifier la source d'un article ?","À la fin de chaque article, l'encadré des sources indique le média d'origine avec un lien direct vers l'information."],
+["Puis-je écouter les articles ?","Oui. Touchez « Écouter cet article » : pause, vitesse réglable et paragraphe en cours surligné."],
+["Où sont gardés mes articles enregistrés ?","Dans votre navigateur, sur cet appareil. Touchez le signet d'un article puis ouvrez-les depuis le bouton des enregistrés."],
+["Comment suivre l'actualité et signaler une erreur ?","Inscrivez-vous à la newsletter sur cette page ou suivez notre YouTube et nos réseaux. Pour une correction, écrivez-nous via la page contact en bas de page."]]},
+ur:{skip:"مواد پر جائیں",digest:"آج کی 5 بڑی خبریں",digestSub:"ادارتی ٹیم کا فوری خلاصہ",listenDigest:"خلاصہ سنیں",stopDigest:"روکیں",shareDigest:"خلاصہ شیئر کریں",copyDigest:"خلاصہ کاپی کریں",recent:"پڑھنا جاری رکھیں",clear:"صاف کریں",keyPoints:"30 سیکنڈ میں",resume:"جہاں چھوڑا تھا وہیں سے · {n}%",pause:"وقفہ",resumeSpeak:"جاری رکھیں",speed:"رفتار",reader:"ریڈر موڈ",textSize:"متن کا سائز",zoom:"تصویر بڑی کریں",zoomIn:"قریب کریں",zoomOut:"دور کریں",readStory:"خبر پڑھیں",prevPhoto:"پچھلی تصویر",nextPhoto:"اگلی تصویر",relatedTags:"متعلقہ ٹیگز",horo:"آج کا <em>ستارہ</em>",horoSub:"اپنا برج چنیں: توانائی، توجہ اور آج کا مشورہ۔",pickSign:"اپنا برج چنیں",luck:"خوش قسمتی کا نمبر",color:"آج کا رنگ",bday30:"آنے والی <em>سالگرہیں</em>",bday30Sub:"اگلے 30 دن میں سالگرہ منانے والی شخصیات۔",inDays:"{n} دن بعد",addCal:"کیلنڈر میں شامل کریں",upcoming:"آنے والی تاریخیں",faq:"اکثر پوچھے گئے <em>سوالات</em>",faqSub:"میمو اپونتے کو پڑھنے، سننے اور فالو کرنے کا طریقہ۔",recentSearches:"حالیہ تلاشیں",catSearch:"اس سیکشن میں تلاش کریں…",words:"الفاظ",savedToast:"خبر محفوظ ہو گئی",removedToast:"محفوظ سے ہٹا دی گئی",leftMin:"{n} منٹ باقی",subscribe:"سبسکرائب کریں",latestVideos:"تازہ ویڈیوز",shorts:"Shorts",
+faqQA:[["میمو اپونتے کن زبانوں میں شائع ہوتا ہے؟","8 زبانوں میں: ہسپانوی، انگریزی، عربی، چینی، جاپانی، کوریائی، فرانسیسی اور اردو۔ اوپر والی پٹی سے زبان بدلیں؛ ہر خبر مکمل ترجمہ شدہ ہے۔"],
+["خبر کا ماخذ کیسے جانچوں؟","ہر خبر کے آخر میں ماخذ کا خانہ ہے جس میں اصل ادارے کا نام اور خبر کا براہ راست لنک موجود ہے۔"],
+["کیا خبریں سن سکتا ہوں؟","جی ہاں۔ ہر خبر میں «یہ خبر سنیں» دبائیں: وقفہ، رفتار کی تبدیلی اور پڑھا جانے والا پیرا نمایاں ہوگا۔"],
+["میری محفوظ خبریں کہاں رہتی ہیں؟","اسی ڈیوائس کے براؤزر میں۔ کسی خبر کا بک مارک دبائیں اور محفوظ بٹن سے کھولیں۔"],
+["تازہ خبریں کیسے ملیں اور غلطی کی اطلاع کیسے دوں؟","اسی صفحے پر نیوز لیٹر جوائن کریں یا ہمارا یوٹیوب اور سوشل اکاؤنٹس فالو کریں۔ تصحیح کے لیے نیچے رابطہ صفحے سے لکھیں۔"]]}
+};
+function ma7(){return MA7[state.lang]||MA7.es}
+var MA7_SIGN_SYM=["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
+var MA7_SIGNS={
+es:["Aries","Tauro","Géminis","Cáncer","Leo","Virgo","Libra","Escorpio","Sagitario","Capricornio","Acuario","Piscis"],
+en:["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"],
+ar:["الحمل","الثور","الجوزاء","السرطان","الأسد","العذراء","الميزان","العقرب","القوس","الجدي","الدلو","الحوت"],
+zh:["白羊座","金牛座","双子座","巨蟹座","狮子座","处女座","天秤座","天蝎座","射手座","摩羯座","水瓶座","双鱼座"],
+ja:["牡羊座","牡牛座","双子座","蟹座","獅子座","乙女座","天秤座","蠍座","射手座","山羊座","水瓶座","魚座"],
+ko:["양자리","황소자리","쌍둥이자리","게자리","사자자리","처녀자리","천칭자리","전갈자리","사수자리","염소자리","물병자리","물고기자리"],
+fr:["Bélier","Taureau","Gémeaux","Cancer","Lion","Vierge","Balance","Scorpion","Sagittaire","Capricorne","Verseau","Poissons"],
+ur:["حمل","ثور","جوزا","سرطان","اسد","سنبلہ","میزان","عقرب","قوس","جدی","دلو","حوت"]};
+var MA7_HORO={
+es:{e:["La energía sube a media mañana: aprovecha para cerrar lo pendiente.","Día de ritmo tranquilo, ideal para ordenar ideas y planes.","Tu carisma abre puertas hoy; una conversación trae buenas noticias."],f:["En el amor, un gesto pequeño vale más que un discurso.","En el trabajo, revisa los detalles antes de firmar o enviar.","Cuida tu bolsillo: una oferta tentadora puede esperar a mañana."],a:["Consejo: di que sí a ese plan que llevas aplazando.","Consejo: escucha antes de responder; ganarás aliados.","Consejo: regálate una pausa sin pantallas al caer la tarde."],c:["rojo","dorado","verde","azul","rosa","violeta"]},
+en:{e:["Energy rises by mid-morning: use it to close what is pending.","A calm-paced day, ideal for sorting ideas and plans.","Your charisma opens doors today; one conversation brings good news."],f:["In love, a small gesture beats a big speech.","At work, check the details before you sign or send.","Watch your wallet: a tempting offer can wait until tomorrow."],a:["Tip: say yes to that plan you keep postponing.","Tip: listen before you answer; you will win allies.","Tip: give yourself a screen-free break in the evening."],c:["red","gold","green","blue","pink","violet"]},
+ar:{e:["ترتفع طاقتك في منتصف الصباح: استغلها لإنهاء ما تأجل.","يوم هادئ الإيقاع، مثالي لترتيب الأفكار والخطط.","جاذبيتك تفتح الأبواب اليوم؛ محادثة واحدة تحمل خبرًا سارًا."],f:["في الحب، لفتة صغيرة أفضل من خطاب طويل.","في العمل، راجع التفاصيل قبل التوقيع أو الإرسال.","انتبه لمحفظتك: عرض مغرٍ يمكن أن ينتظر حتى الغد."],a:["نصيحة: قل نعم لذلك المخطط الذي تؤجله دائمًا.","نصيحة: استمع قبل أن ترد؛ ستكسب حلفاء.","نصيحة: امنح نفسك استراحة بلا شاشات في المساء."],c:["أحمر","ذهبي","أخضر","أزرق","وردي","بنفسجي"]},
+zh:{e:["上午中段精力上升：趁机处理积压事项。","节奏平静的一天，适合整理想法与计划。","今天你的魅力能打开大门；一次谈话带来好消息。"],f:["爱情里，小举动胜过长篇表白。","工作中，签字或发送前先核对细节。","看紧钱包：诱人的优惠可以等到明天。"],a:["建议：答应那个一直推迟的计划。","建议：先倾听再回答，你会赢得盟友。","建议：傍晚给自己一段无屏幕的休息。"],c:["红色","金色","绿色","蓝色","粉色","紫色"]},
+ja:{e:["午前中ごろにエネルギーが上がります。保留分を片付けましょう。","穏やかなペースの一日。考えや計画の整理に最適です。","今日はあなたの魅力が扉を開きます。会話から良い知らせが。"],f:["恋愛では小さな気遣いが長い言葉に勝ります。","仕事では署名や送信の前に細部を確認して。","財布に注意。魅力的なオファーは明日まで待てます。"],a:["ヒント：先延ばしにしていた計画にイエスと言って。","ヒント：答える前に聞くこと。味方が増えます。","ヒント：夕方、画面なしの休憩を自分に。"],c:["赤","ゴールド","緑","青","ピンク","紫"]},
+ko:{e:["오전 중반 에너지가 오릅니다. 미뤄둔 일을 마무리하세요.","차분한 하루, 생각과 계획을 정리하기 좋습니다.","오늘 당신의 매력이 문을 엽니다. 대화 하나가 좋은 소식을 전합니다."],f:["사랑에서는 작은 배려가 긴 말보다 낫습니다.","일에서는 서명하거나 보내기 전 세부 사항을 확인하세요.","지갑을 조심하세요. 솔깃한 제안은 내일까지 기다릴 수 있습니다."],a:["조언: 계속 미뤄온 그 계획에 예스라고 하세요.","조언: 답하기 전에 들으세요. 아군이 생깁니다.","조언: 저녁에는 화면 없는 휴식을 선물하세요."],c:["빨강","골드","초록","파랑","분홍","보라"]},
+fr:{e:["L'énergie monte en milieu de matinée : fermez ce qui traîne.","Journée au rythme calme, idéale pour trier idées et projets.","Votre charme ouvre des portes aujourd'hui ; une conversation apporte une bonne nouvelle."],f:["En amour, un petit geste vaut mieux qu'un grand discours.","Au travail, vérifiez les détails avant de signer ou d'envoyer.","Attention au portefeuille : une offre tentante peut attendre demain."],a:["Conseil : dites oui à ce projet que vous repoussez sans cesse.","Conseil : écoutez avant de répondre ; vous gagnerez des alliés.","Conseil : offrez-vous une pause sans écrans en soirée."],c:["rouge","doré","vert","bleu","rose","violet"]},
+ur:{e:["صبح کے درمیان توانائی بڑھے گی: التوا کا کام نمٹائیں۔","پرسکون رفتار کا دن، خیالات اور منصوبے ترتیب دینے کے لیے بہترین۔","آج آپ کی کشش دروازے کھولے گی؛ ایک گفتگو خوشخبری لائے گی۔"],f:["محبت میں چھوٹا سا اشارہ لمبی تقریر سے بہتر ہے۔","کام میں دستخط یا بھیجنے سے پہلے تفصیلات جانچیں۔","جیب کا خیال رکھیں: پرکشش پیشکش کل تک انتظار کر سکتی ہے۔"],a:["مشورہ: جس منصوبے کو ٹالتے آ رہے ہیں اسے ہاں کہیں۔","مشورہ: جواب سے پہلے سنیں؛ ساتھی ملیں گے۔","مشورہ: شام کو اسکرین کے بغیر وقفہ خود کو دیں۔"],c:["سرخ","سنہرا","سبز","نیلا","گلابی","جامنی"]}};
+var ma7ToastTimer=null;
+function ma7Toast(msg){var t=$("toast"),x=$("toastTxt");if(!t||!x)return;x.textContent=msg;t.className="toast show";
+  if(ma7ToastTimer)clearTimeout(ma7ToastTimer);ma7ToastTimer=setTimeout(function(){t.className="toast"},2600)}
+function ma7Copy(text,msg){
+  function done(){ma7Toast(msg||ma6().copied)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){ma6CopyFallback(text);done()})}
+  else{ma6CopyFallback(text);done()}
+}
+function ma7Store(key,val){try{if(val===undefined)return JSON.parse(localStorage.getItem(key)||"null");localStorage.setItem(key,JSON.stringify(val))}catch(e){return null}}
+function ma7DigestSlugs(){return [MA6_HERO].concat(MA6_RAIL)}
+function ma7DigestText(){var x=ma7();return x.digest+" — Memo Aponte\n"+ma7DigestSlugs().map(function(s,i){var a=bySlug(s);return (i+1)+". "+(a?loc(a).title:s)}).join("\n")+"\n"+maUrlFor(state.lang,{type:"home"})}
+var ma7DigestSpeaking=false;
+function ma7StopDigest(){if(window.speechSynthesis&&ma7DigestSpeaking)speechSynthesis.cancel();ma7DigestSpeaking=false;
+  var b=$("digestListen");if(b)b.textContent="▶ "+ma7().listenDigest}
+function ma7RenderDigest(){var box=$("digestSec");if(!box)return;var x=ma7(),u=U();
+  var arts=ma7DigestSlugs().map(bySlug).filter(Boolean);
+  var total=arts.reduce(function(n,a){return n+readMin(a)},0);
+  box.innerHTML='<div class="digest"><div class="digest-head"><h2>'+esc(x.digest)+'</h2><p>'+esc(x.digestSub)+' · '+total+' '+esc(u.read)+'</p>'
+    +'<div class="digest-actions"><button type="button" class="digest-btn solid" id="digestListen">▶ '+esc(x.listenDigest)+'</button>'
+    +'<a class="digest-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(ma7DigestText())+'">WhatsApp</a>'
+    +'<button type="button" class="digest-btn" id="digestCopy">'+esc(x.copyDigest)+'</button></div></div>'
+    +'<div class="digest-list">'+arts.map(function(a,i){var l=loc(a);
+      return '<a class="digest-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><span class="digest-num">'+(i+1)+'</span>'
+      +'<h3>'+esc(l.title)+'</h3><p>'+esc(l.excerpt)+'</p><div class="meta">'+esc(catName(a))+' · '+readMin(a)+' '+esc(u.read)+'</div></a>'}).join("")+'</div></div>';
+  var cp=$("digestCopy");if(cp)cp.onclick=function(){ma7Copy(ma7DigestText())};
+  var lb=$("digestListen");if(lb)lb.onclick=function(){
+    if(ma7DigestSpeaking){ma7StopDigest();return}
+    if(!window.speechSynthesis)return;
+    stopSpeech();
+    ma7DigestSpeaking=true;lb.textContent="■ "+x.stopDigest;
+    var parts=[x.digest+"."].concat(arts.map(function(a){return loc(a).title+". "+loc(a).excerpt}));
+    parts.forEach(function(t,i){var ut=new SpeechSynthesisUtterance(t);ut.lang=SPEECH_LANG[state.lang]||"es-ES";ut.rate=1;
+      if(i===parts.length-1)ut.onend=function(){ma7DigestSpeaking=false;var b=$("digestListen");if(b)b.textContent="▶ "+ma7().listenDigest};
+      speechSynthesis.speak(ut)});
+  };
+}
+function ma7Recent(){var r=ma7Store("memo-aponte-recent");return Array.isArray(r)?r:[]}
+function ma7RenderRecent(){var box=$("recentSec");if(!box)return;var x=ma7();
+  var items=ma7Recent().map(function(r){var a=bySlug(r.slug);return a?{a:a,pct:r.pct||0}:null}).filter(Boolean).slice(0,4);
+  if(!items.length){box.style.display="none";box.innerHTML="";return}
+  box.style.display="";
+  box.innerHTML='<div class="recent-rail"><div class="recent-head"><h2>'+esc(x.recent)+'</h2>'
+    +'<button type="button" class="recent-clear" id="recentClear">'+esc(x.clear)+'</button></div>'
+    +'<div class="recent-list">'+items.map(function(it){var a=it.a;
+      return '<a class="recent-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="148" height="116" loading="lazy" decoding="async" style="object-position:'+a.pos+'">'
+      +'<span><h3>'+esc(loc(a).title)+'</h3><span class="meta">'+esc(catName(a))+(it.pct?' · '+it.pct+'%':'')+'</span>'
+      +'<span class="recent-bar"><i style="width:'+Math.min(100,it.pct)+'%"></i></span></span></a>'}).join("")+'</div></div>';
+  var c=$("recentClear");if(c)c.onclick=function(){ma7Store("memo-aponte-recent",[]);ma7RenderRecent()};
+}
+function ma7TodaySign(){var n=new Date(),m=n.getMonth()+1,d=n.getDate();
+  var cuts=[[1,19,9],[2,18,10],[3,20,11],[4,19,0],[5,20,1],[6,20,2],[7,22,3],[8,22,4],[9,22,5],[10,22,6],[11,21,7],[12,21,8]];
+  var c=cuts[m-1];return d<=c[1]?c[2]:(c[2]+1)%12}
+var ma7Sign=null;
+function ma7RenderHoro(){var box=$("horoBox");if(!box)return;var x=ma7();
+  if(ma7Sign===null){var saved=ma7Store("memo-aponte-sign");ma7Sign=(typeof saved==="number"&&saved>=0&&saved<12)?saved:ma7TodaySign()}
+  var names=MA7_SIGNS[state.lang]||MA7_SIGNS.es,h=MA7_HORO[state.lang]||MA7_HORO.es;
+  var n=new Date(),seed=n.getFullYear()*372+(n.getMonth()+1)*31+n.getDate()+ma7Sign*17;
+  var e=h.e[seed%3],f=h.f[Math.floor(seed/3)%3],a=h.a[Math.floor(seed/9)%3];
+  var luck=(seed*7)%99+1,color=h.c[seed%h.c.length];
+  box.innerHTML='<div class="horo-signs" role="group" aria-label="'+esc(x.pickSign)+'">'+names.map(function(nm,i){
+      return '<button type="button" class="horo-sign'+(i===ma7Sign?" active":"")+'" data-sign="'+i+'" aria-pressed="'+(i===ma7Sign)+'">'+MA7_SIGN_SYM[i]+" "+esc(nm)+'</button>'}).join("")+'</div>'
+    +'<div class="horo-out"><h4>'+MA7_SIGN_SYM[ma7Sign]+" "+esc(names[ma7Sign])+'</h4><p>'+esc(e)+" "+esc(f)+" "+esc(a)+'</p>'
+    +'<div class="horo-luck"><span>'+esc(x.luck)+": "+luck+'</span><span>'+esc(x.color)+": "+esc(color)+'</span></div></div>';
+  var b=box.querySelectorAll("[data-sign]");
+  for(var i=0;i<b.length;i++)b[i].onclick=function(){ma7Sign=parseInt(this.getAttribute("data-sign"),10);ma7Store("memo-aponte-sign",ma7Sign);ma7RenderHoro()};
+}
+function ma7RenderBday30(){var box=$("bday30");if(!box)return;var x=ma7(),t=maToday();
+  var all=BIRTHDAY_DATA.map(function(b){var born=maParseISO(b[1]);
+    var occ=new Date(t.getFullYear(),born.getMonth(),born.getDate());
+    if(occ<t)occ=new Date(t.getFullYear()+1,born.getMonth(),born.getDate());
+    return {name:b[0],role:b[2],occ:occ,age:occ.getFullYear()-born.getFullYear(),days:Math.round((occ-t)/864e5)}})
+    .sort(function(p,q){return p.days-q.days});
+  var list=all.filter(function(b){return b.days<=30}).slice(0,8);
+  if(list.length<4)list=all.slice(0,8);
+  box.innerHTML=list.map(function(b){
+    var role=(MA_ROLES[b.role]&&MA_ROLES[b.role][state.lang])||b.role;
+    var when=b.days===0?maX().today:(b.days===1?maX().tomorrow:x.inDays.replace("{n}",b.days));
+    var date=maFmtDate(b.occ,{day:"numeric",month:"short"});
+    return '<div class="bday30-item"><span class="bday30-when">'+esc(when)+'</span><div><h4>'+esc(b.name)+'</h4><p>'+esc(role)+" · "+esc(maX().turns.replace("{n}",b.age))+" · "+esc(date)+'</p></div></div>'}).join("");
+}
+function ma7RenderFaq(){var box=$("faqSec");if(!box)return;var x=ma7();
+  box.innerHTML='<div class="section-head"><h2>'+x.faq+'</h2><p>'+esc(x.faqSub)+'</p></div>'
+    +'<div class="faq-list">'+x.faqQA.map(function(qa){
+      return '<details><summary>'+esc(qa[0])+'</summary><p>'+esc(qa[1])+'</p></details>'}).join("")+'</div>';
+}
+function ma7RenderVideoActions(){var box=$("videoActions");if(!box)return;var x=ma7();
+  box.innerHTML='<a class="solid" href="https://www.youtube.com/@memoapont?sub_confirmation=1" target="_blank" rel="noopener">▶ '+esc(x.subscribe)+'</a>'
+    +'<a href="https://www.youtube.com/@memoapont/videos" target="_blank" rel="noopener">'+esc(x.latestVideos)+'</a>'
+    +'<a href="https://www.youtube.com/@memoapont/shorts" target="_blank" rel="noopener">'+esc(x.shorts)+'</a>';
+}
+
+/* --- Textos y secciones nuevas en cada idioma --- */
+var __ma7RenderStatic=renderStatic;
+renderStatic=function(){
+  __ma7RenderStatic();
+  var x=ma7();
+  var sk=$("skipLink");if(sk){sk.textContent=x.skip;sk.setAttribute("href",maHashFor(state.lang,{type:"home"}))}
+  if($("horoHead"))$("horoHead").innerHTML=x.horo;
+  if($("horoSub"))$("horoSub").textContent=x.horoSub;
+  if($("bday30Head"))$("bday30Head").innerHTML=x.bday30;
+  if($("bday30Sub"))$("bday30Sub").textContent=x.bday30Sub;
+  ma7RenderDigest();ma7RenderRecent();ma7RenderHoro();ma7RenderBday30();ma7RenderFaq();ma7RenderVideoActions();
+};
+var __ma7RenderNav=renderNav;
+renderNav=function(){
+  __ma7RenderNav();
+  var b=document.querySelectorAll("#navWrap [data-nav]");
+  for(var i=0;i<b.length;i++){
+    if(b[i].className.indexOf("active")>-1)b[i].setAttribute("aria-current","page");
+    else b[i].removeAttribute("aria-current");
+  }
+};
+if($("skipLink"))$("skipLink").addEventListener("click",function(e){
+  e.preventDefault();
+  var target=null;
+  if($("articleView").className==="open")target=document.querySelector("#articleBody h1");
+  else if($("catView").className==="open")target=document.querySelector("#catBody h1");
+  else if($("legalView").className==="open")target=document.querySelector("#legalBody h1");
+  else target=$("ultimo");
+  if(target){target.setAttribute("tabindex","-1");target.scrollIntoView({behavior:"smooth"});target.focus({preventScroll:true})}
+});
+/* --- Cuenta atrás: próximas fechas + añadir al calendario --- */
+var __ma7RenderFeatures=renderFeatures;
+renderFeatures=function(){
+  __ma7RenderFeatures();
+  var box=$("cdExtra");if(!box)return;var x=ma7();
+  var list=maUpcomingEvents().slice(0,3),nx=maNextEvent();
+  if(!list.length){box.innerHTML="";return}
+  box.innerHTML='<h4>'+esc(x.upcoming)+'</h4>'+list.map(function(e){
+      return '<a class="cd-up" href="'+maHashFor(state.lang,{type:"article",slug:e.slug})+'"><span class="when">'+esc(maDayLabel(e.iso))+'</span><strong>'+esc(maEventTitle(e))+'</strong></a>'}).join("")
+    +(nx?'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button type="button" class="digest-btn" id="cdCal">📅 '+esc(x.addCal)+'</button>'
+      +'<a class="digest-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(maEventTitle(nx.e)+" — "+maFmtDate(maParseISO(nx.e.iso),{day:"numeric",month:"long",year:"numeric"})+" · Memo Aponte "+maUrlFor(state.lang,{type:"article",slug:nx.e.slug}))+'">WhatsApp</a></div>':"");
+  var cal=$("cdCal");
+  if(cal&&nx)cal.onclick=function(){
+    var d=maParseISO(nx.e.iso),end=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);
+    function f(dt){return dt.getFullYear()+("0"+(dt.getMonth()+1)).slice(-2)+("0"+dt.getDate()).slice(-2)}
+    var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Memo Aponte//ES","BEGIN:VEVENT",
+      "UID:"+nx.e.iso+"-"+nx.e.slug+"@memoaponte.com",
+      "DTSTART;VALUE=DATE:"+f(d),"DTEND;VALUE=DATE:"+f(end),
+      "SUMMARY:"+maEventTitle(nx.e).replace(/,/g,"\\,"),
+      "DESCRIPTION:"+(maEventNote(nx.e)+" · "+maUrlFor(state.lang,{type:"article",slug:nx.e.slug})).replace(/,/g,"\\,"),
+      "END:VEVENT","END:VCALENDAR"].join("\r\n");
+    var blob=new Blob([ics],{type:"text/calendar"});
+    var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="memo-aponte-evento.ics";
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+  };
+};
+/* --- Anterior / siguiente con foto --- */
+prevNextHTML=function(a){
+  var i=ARTICLES.indexOf(a),prev=ARTICLES[(i-1+ARTICLES.length)%ARTICLES.length],
+      next=ARTICLES[(i+1)%ARTICLES.length],u=U();
+  function item(o,label,cls){
+    return '<a class="'+cls+'" href="'+maHashFor(state.lang,{type:"article",slug:o.slug})+'">'
+      +'<img src="'+o.img+'" alt="'+esc(loc(o).title)+'" width="172" height="128" loading="lazy" decoding="async" style="object-position:'+o.pos+'">'
+      +'<span class="pn-txt"><small>'+esc(label)+' · '+esc(catName(o))+'</small><strong>'+esc(loc(o).title)+'</strong></span></a>';
+  }
+  return '<nav class="prev-next" aria-label="'+esc(u.prevStory)+' / '+esc(u.nextStory)+'">'
+    +item(prev,u.prevStory,"")+item(next,u.nextStory,"pn-next")+'</nav>';
+};
+/* --- Páginas de etiqueta: #/idioma/tag/Etiqueta --- */
+function ma7TagArticles(tag){
+  var t=tag.toLowerCase();
+  return ARTICLES.filter(function(a){return (a.tags||[]).some(function(x){return x.toLowerCase()===t})});
+}
+bindTags=function(){
+  var b=document.querySelectorAll("[data-tag]");
+  for(var i=0;i<b.length;i++)b[i].onclick=function(){
+    var tag=this.getAttribute("data-tag");
+    location.hash="#/"+state.lang+"/tag/"+encodeURIComponent(tag);
+  };
+};
+var __ma7PathFor=maPathFor;
+maPathFor=function(v){
+  if(v&&v.type==="tag")return "/tag/"+encodeURIComponent(v.tag);
+  return __ma7PathFor(v);
+};
+function ma7RenderTag(tag){
+  var x=ma7(),u=U(),arts=ma7TagArticles(tag);
+  var related={};
+  arts.forEach(function(a){(a.tags||[]).forEach(function(t){if(t.toLowerCase()!==tag.toLowerCase())related[t]=(related[t]||0)+1})});
+  var rel=Object.keys(related).sort(function(p,q){return related[q]-related[p]}).slice(0,10);
+  $("catBody").innerHTML='<div class="cat-mast"><span class="kicker">Memo Aponte</span><h1>#'+esc(tag)+'</h1>'
+    +'<p>'+arts.length+" "+(arts.length===1?u.news1:u.newsN)+'</p></div>'
+    +(arts.length?'<div class="cards">'+arts.map(cardHTML).join("")+'</div>'
+      :'<div class="empty show"><strong>'+esc(u.emptyT)+'</strong></div>')
+    +(rel.length?'<h2 style="margin-top:34px">'+esc(x.relatedTags)+'</h2><div class="tag-related">'
+      +rel.map(function(t){return '<button type="button" class="tag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>'}).join("")+'</div>':"");
+  bindBookmarks();bindTags();
+  $("homeView").style.display="none";$("articleView").className="";$("legalView").className="";
+  $("catView").className="open";
+  window.scrollTo({top:0,behavior:"instant"});
+  document.title="#"+tag+" — Memo Aponte";
+  return arts;
+}
+var ma7FirstRoute=true;
+var __ma7Route=route;
+route=function(){
+  var h=location.hash||"#/",m=h.match(/^#\/([a-z]{2})\/tag\/(.+)$/);
+  if(m&&MA_LANGS.indexOf(m[1])>-1){
+    if(m[1]!==state.lang){state.lang=m[1];renderAll();return}
+    stopSpeech();ma7StopDigest();
+    var tag=decodeURIComponent(m[2]);
+    maView={type:"tag",tag:tag};
+    state.cat="inicio";renderNav();
+    var arts=ma7RenderTag(tag);
+    maUpdateSEO(maView,"#"+tag+" — Memo Aponte","#"+tag+" · "+arts.length+" "+U().newsN+" · Memo Aponte",
+      arts.length?arts[0].img:"assets/clint-eastwood.webp","website",null);
+    maTrackPageView(maView,document.title);
+    ma7AfterRoute();
+    return;
+  }
+  __ma7Route();
+  ma7AfterRoute();
+};
+function ma7AfterRoute(){
+  var bar=$("stickyBar");
+  if(bar&&$("articleView").className!=="open")bar.className="sticky-bar";
+  if(ma7FirstRoute){ma7FirstRoute=false;return}
+  var h1=document.querySelector("#articleView.open h1,#catView.open h1,#legalView.open h1");
+  if(h1){h1.setAttribute("tabindex","-1");h1.focus({preventScroll:true})}
+}
+/* --- SEO: FAQ en portada, lista en secciones/etiquetas, datos de la nota --- */
+var __ma7UpdateSEO=maUpdateSEO;
+maUpdateSEO=function(v,title,desc,img,type,article){
+  __ma7UpdateSEO(v,title,desc,img,type,article);
+  var old=document.getElementById("ma7-jsonld");
+  if(old&&old.parentNode)old.parentNode.removeChild(old);
+  var graph=[];
+  if(v&&v.type==="home"){
+    graph.push({"@type":"FAQPage","inLanguage":state.lang,"mainEntity":ma7().faqQA.map(function(qa){
+      return {"@type":"Question","name":qa[0],"acceptedAnswer":{"@type":"Answer","text":qa[1]}}})});
+  }else if(v&&(v.type==="cat"||v.type==="tag")){
+    var arts=v.type==="cat"?catArticles(v.cat):ma7TagArticles(v.tag);
+    graph.push({"@type":"ItemList","name":title,"inLanguage":state.lang,
+      "numberOfItems":arts.length,
+      "itemListElement":arts.slice(0,20).map(function(a,i){
+        return {"@type":"ListItem","position":i+1,"url":maUrlFor(state.lang,{type:"article",slug:a.slug}),"name":loc(a).title}})});
+  }
+  if(graph.length){
+    var sc=document.createElement("script");sc.type="application/ld+json";sc.id="ma7-jsonld";
+    sc.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph});
+    document.head.appendChild(sc);
+  }
+  if(article){
+    var el=document.getElementById("ma-jsonld");
+    if(el){try{
+      var data=JSON.parse(el.textContent),l=loc(article);
+      (data["@graph"]||[]).forEach(function(g){
+        if(g["@type"]==="NewsArticle"){
+          g.wordCount=l.body.join(" ").split(/\s+/).filter(Boolean).length;
+          g.timeRequired="PT"+readMin(article)+"M";
+          g.isAccessibleForFree=true;
+        }});
+      el.textContent=JSON.stringify(data);
+    }catch(e){}}
+  }
+};
+/* --- Sección: buscador interno, orden y cifras --- */
+var __ma7RenderCatView=renderCatView;
+renderCatView=function(cat){
+  __ma7RenderCatView(cat);
+  var x=ma7(),u=U(),arts=catArticles(cat);
+  var mast=document.querySelector("#catBody .cat-mast");
+  if(mast&&!mast.querySelector(".cat-stats")){
+    var total=arts.reduce(function(n,a){return n+readMin(a)},0);
+    mast.insertAdjacentHTML("beforeend",'<div class="cat-stats"><span>'+arts.length+" "+u.newsN+'</span><span>'
+      +total+" "+esc(u.read)+'</span>'+(arts[0]?'<span>'+esc(metaLine(arts[0]))+'</span>':"")+'</div>');
+  }
+  var cards=document.querySelector("#catBody .cat-cols .cards");
+  if(!cards||!cards.parentNode)return;
+  var bar=document.createElement("div");bar.className="cat-toolbar";
+  bar.innerHTML='<input type="search" id="catSearch" placeholder="'+esc(x.catSearch)+'" aria-label="'+esc(x.catSearch)+'">'
+    +'<select id="catSort" aria-label="'+esc(u.sortLabel||"")+'"><option value="new">'+esc(u.sortNew||"")+'</option>'
+    +'<option value="short">'+esc(u.sortShort||"")+'</option></select>';
+  cards.parentNode.insertBefore(bar,cards);
+  function apply(){
+    var q=($("catSearch").value||"").trim().toLowerCase(),sort=$("catSort").value;
+    var list=arts.filter(function(a){
+      if(!q)return true;
+      var hay=(loc(a).title+" "+a.title+" "+(a.tags||[]).join(" ")).toLowerCase();
+      return hay.indexOf(q)>-1});
+    if(sort==="short")list=list.slice().sort(function(p,r){return readMin(p)-readMin(r)});
+    cards.innerHTML=list.length?list.map(cardHTML).join("")
+      :'<div class="empty show"><strong>'+esc(u.emptyT)+'</strong><br><span>'+esc(u.emptyS)+'</span></div>';
+    bindBookmarks();
+  }
+  $("catSearch").addEventListener("input",apply);
+  $("catSort").addEventListener("change",apply);
+};
+/* --- Galería de fotos ampliada + zoom en el visor --- */
+var MA7_GALCAP=[],MA7_GALSLUG=[],ma7LbReturn=null,ma7LbScale=1;
+renderBoxGallery=function(){
+  $("calHead").innerHTML=CU().calendar;$("calSub").textContent=U().agendaSub||"";
+  $("releaseCal").innerHTML=releasesHTML();
+  var seen={},arts=[];
+  for(var i=0;i<ARTICLES.length&&arts.length<8;i++){
+    var a=ARTICLES[i];if(seen[a.img])continue;seen[a.img]=1;arts.push(a);
+  }
+  GAL=arts.map(function(a){return a.img});
+  MA7_GALCAP=arts.map(function(a){return loc(a).title});
+  MA7_GALSLUG=arts.map(function(a){return a.slug});
+  $("gallery").innerHTML=arts.map(function(a,i){
+    return '<button type="button" class="gal-btn" data-gal="'+i+'" aria-label="'+esc(ma7().zoom)+": "+esc(loc(a).title)+'">'
+      +'<img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="600" height="400" loading="lazy" fetchpriority="low" decoding="async" style="object-position:'+a.pos+'">'
+      +'<span>'+esc(catName(a))+'</span></button>'}).join("");
+  var b=document.querySelectorAll("[data-gal]");
+  for(var j=0;j<b.length;j++)b[j].onclick=function(){ma7LbReturn=this;openLightbox(parseInt(this.getAttribute("data-gal"),10))};
+};
+function ma7LbExtras(){
+  var inner=document.querySelector(".lb-inner");if(!inner||$("lbStory"))return;
+  var link=document.createElement("a");link.id="lbStory";link.className="lb-story";link.href="#/es/";
+  inner.appendChild(link);
+  var controls=document.querySelector(".lb-controls");
+  if(controls){
+    var out=document.createElement("button");out.type="button";out.id="lbZoomOut";out.textContent="−";
+    var zin=document.createElement("button");zin.type="button";zin.id="lbZoomIn";zin.textContent="+";
+    controls.appendChild(out);controls.appendChild(zin);
+    zin.onclick=function(){ma7LbZoom(Math.min(2.6,ma7LbScale+0.4))};
+    out.onclick=function(){ma7LbZoom(Math.max(1,ma7LbScale-0.4))};
+  }
+  var img=$("lbImg");
+  if(img)img.addEventListener("click",function(e){
+    if(ma7LbScale>1){ma7LbZoom(1);return}
+    var r=img.getBoundingClientRect();
+    img.style.transformOrigin=((e.clientX-r.left)/r.width*100)+"% "+((e.clientY-r.top)/r.height*100)+"%";
+    ma7LbZoom(1.9);
+  });
+}
+function ma7LbZoom(scale){
+  ma7LbScale=scale;var img=$("lbImg");if(!img)return;
+  img.style.transform=scale>1?"scale("+scale+")":"";
+  img.className=scale>1?"zoomed":"";
+}
+updateLb=function(){
+  ma7LbExtras();ma7LbZoom(1);
+  var x=ma7();
+  $("lbImg").src=GAL[lbIdx];
+  $("lbImg").alt=MA7_GALCAP[lbIdx]||"";
+  $("lbCap").textContent=(MA7_GALCAP[lbIdx]||"")+" · "+(lbIdx+1)+" / "+GAL.length;
+  var link=$("lbStory");
+  if(link){
+    if(MA7_GALSLUG[lbIdx]){link.style.display="";link.textContent=x.readStory+" →";
+      link.setAttribute("href",maHashFor(state.lang,{type:"article",slug:MA7_GALSLUG[lbIdx]}));
+      link.onclick=function(){closeLightbox()};}
+    else link.style.display="none";
+  }
+  if($("lbPrev"))$("lbPrev").setAttribute("aria-label",x.prevPhoto);
+  if($("lbNext"))$("lbNext").setAttribute("aria-label",x.nextPhoto);
+  if($("lbClose"))$("lbClose").setAttribute("aria-label",U().close);
+  if($("lbZoomIn"))$("lbZoomIn").setAttribute("aria-label",x.zoomIn);
+  if($("lbZoomOut"))$("lbZoomOut").setAttribute("aria-label",x.zoomOut);
+};
+var __ma7CloseLb=closeLightbox;
+closeLightbox=function(){
+  __ma7CloseLb();ma7LbZoom(1);
+  if(ma7LbReturn&&ma7LbReturn.focus)ma7LbReturn.focus({preventScroll:true});
+  ma7LbReturn=null;
+};
+document.addEventListener("keydown",function(e){
+  var lb=$("lightbox");if(!lb||lb.className.indexOf("open")===-1)return;
+  if(e.key==="+"||e.key==="=")ma7LbZoom(Math.min(2.6,ma7LbScale+0.4));
+  else if(e.key==="-")ma7LbZoom(Math.max(1,ma7LbScale-0.4));
+});
+
+/* --- Escucha mejorada: pausa, velocidad y párrafo resaltado --- */
+var ma7Speak={slug:null,queue:[],idx:0,rate:1,paused:false,active:false};
+var MA7_RATES=[0.9,1,1.15,1.3];
+function ma7SyncSpeakUI(){
+  var u=U(),x=ma7(),b=$("listenBtn"),p=$("pauseBtn"),s=$("speedBtn"),sb=$("stickyListen");
+  if(b)b.textContent=ma7Speak.active?u.stopListen:u.listen;
+  if(p){p.style.display=ma7Speak.active?"":"none";p.textContent=ma7Speak.paused?"▶ "+x.resumeSpeak:"⏸ "+x.pause}
+  if(s)s.textContent=x.speed+" "+ma7Speak.rate+"×";
+  if(sb)sb.textContent=ma7Speak.active?"■ "+x.stopDigest:"▶ "+u.listen;
+}
+function ma7ClearHighlight(){
+  var els=document.querySelectorAll(".speaking-now");
+  for(var i=0;i<els.length;i++)els[i].className=els[i].className.replace(/\s*speaking-now/g,"");
+}
+stopSpeech=function(){
+  if(window.speechSynthesis)speechSynthesis.cancel();
+  ma7Speak.active=false;ma7Speak.paused=false;ma7Speak.slug=null;ma7Speak.queue=[];ma7Speak.idx=0;
+  ma7ClearHighlight();ma7SyncSpeakUI();
+};
+function ma7SpeakNext(){
+  if(!ma7Speak.active)return;
+  if(ma7Speak.idx>=ma7Speak.queue.length){stopSpeech();return}
+  var item=ma7Speak.queue[ma7Speak.idx];
+  ma7ClearHighlight();
+  if(item.el)item.el.className=(item.el.className+" speaking-now").trim();
+  var ut=new SpeechSynthesisUtterance(item.text);
+  ut.lang=SPEECH_LANG[state.lang]||"es-ES";ut.rate=ma7Speak.rate;
+  ut.onend=function(){if(ma7Speak.active){ma7Speak.idx++;ma7SpeakNext()}};
+  ut.onerror=function(){if(ma7Speak.active){ma7Speak.idx++;ma7SpeakNext()}};
+  speechSynthesis.speak(ut);
+}
+speakArticle=function(a){
+  if(!window.speechSynthesis||!a)return;
+  if(ma7Speak.active&&ma7Speak.slug===a.slug){stopSpeech();return}
+  ma7StopDigest();
+  speechSynthesis.cancel();
+  var l=loc(a),queue=[];
+  function push(text,el){
+    var parts=String(text).match(/[^.!?。！？]+[.!?。！？]*/g)||[text];
+    parts.forEach(function(p){if(p.trim())queue.push({text:p.trim(),el:el})});
+  }
+  push(l.title+". "+l.excerpt,document.querySelector("#articleBody .deck"));
+  var paras=document.querySelectorAll("#articleBody .body > p");
+  l.body.forEach(function(p,i){push(p,paras[i]||null)});
+  ma7Speak={slug:a.slug,queue:queue,idx:0,rate:ma7Speak.rate||1,paused:false,active:true};
+  ma7SyncSpeakUI();ma7SpeakNext();
+};
+/* --- Tamaño de texto persistente con aviso --- */
+function ma7ApplyFont(step,announce){
+  fontStep=Math.max(-2,Math.min(3,step));
+  var pct=100+fontStep*7;
+  document.documentElement.style.fontSize=pct+"%";
+  ma7Store("memo-aponte-font",fontStep);
+  if(announce)ma7Toast(ma7().textSize+": "+pct+"%");
+}
+(function(){
+  var saved=ma7Store("memo-aponte-font");
+  if(typeof saved==="number")ma7ApplyFont(saved,false);
+  if($("fontDown"))$("fontDown").onclick=function(){ma7ApplyFont(fontStep-1,true)};
+  if($("fontUp"))$("fontUp").onclick=function(){ma7ApplyFont(fontStep+1,true)};
+})();
+/* --- Cargar más: desplazamiento infinito con esqueletos --- */
+var ma7Loading=false;
+function ma7LoadMore(){
+  var wrap=$("loadMoreWrap");
+  if(ma7Loading||!wrap||wrap.style.display==="none")return;
+  if($("homeView").style.display==="none")return;
+  ma7Loading=true;
+  var cards=$("cards"),skel="";
+  for(var i=0;i<4;i++)skel+='<div class="skel-card" aria-hidden="true"><div class="skel-thumb"></div><div class="skel-line"></div><div class="skel-line short"></div></div>';
+  cards.insertAdjacentHTML("beforeend",skel);
+  var btn=$("loadMoreBtn");if(btn){btn.disabled=true;btn.setAttribute("aria-busy","true")}
+  setTimeout(function(){
+    ma6Shown+=12;ma7Loading=false;
+    if(btn){btn.disabled=false;btn.removeAttribute("aria-busy")}
+    renderCards();
+  },380);
+}
+if($("loadMoreBtn"))$("loadMoreBtn").onclick=ma7LoadMore;
+var __ma7RenderCards=renderCards;
+renderCards=function(){
+  __ma7RenderCards();
+  var count=$("loadMoreCount");
+  if(count)count.setAttribute("aria-live","polite");
+};
+if(window.IntersectionObserver&&$("loadMoreWrap")){
+  var ma7Obs=new IntersectionObserver(function(entries){
+    for(var i=0;i<entries.length;i++)if(entries[i].isIntersecting)ma7LoadMore();
+  },{rootMargin:"700px 0px"});
+  ma7Obs.observe($("loadMoreWrap"));
+}
+/* --- Buscador: teclado y búsquedas recientes --- */
+(function(){
+  var input=$("searchInput"),box=$("searchSuggest"),form=$("searchForm");
+  if(!input||!box)return;
+  function recent(){var r=ma7Store("memo-aponte-searches");return Array.isArray(r)?r:[]}
+  function remember(q){
+    q=(q||"").trim();if(q.length<2)return;
+    var r=recent().filter(function(x){return x.toLowerCase()!==q.toLowerCase()});
+    r.unshift(q);ma7Store("memo-aponte-searches",r.slice(0,6));
+  }
+  if(form)form.addEventListener("submit",function(){remember(input.value)});
+  box.addEventListener("click",function(){remember(input.value)});
+  input.addEventListener("focus",function(){
+    if(input.value.trim())return;
+    var r=recent();if(!r.length)return;
+    box.innerHTML='<div class="recent-searches"><strong>'+esc(ma7().recentSearches)+'</strong>'
+      +'<div class="tag-cloud" style="padding-top:0">'+r.map(function(q){
+        return '<button type="button" class="tag" data-recent-q="'+esc(q)+'">'+esc(q)+'</button>'}).join("")+'</div></div>';
+    box.className="search-suggest open";
+    var b=box.querySelectorAll("[data-recent-q]");
+    for(var i=0;i<b.length;i++)b[i].onclick=function(){
+      input.value=this.getAttribute("data-recent-q");
+      box.className="search-suggest";box.innerHTML="";
+      input.dispatchEvent(new Event("input",{bubbles:true}));
+      if(form)form.dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+    };
+  });
+  input.addEventListener("keydown",function(e){
+    var items=box.querySelectorAll(".suggest-item");
+    if(!items.length)return;
+    var cur=-1;
+    for(var i=0;i<items.length;i++)if(items[i].className.indexOf("active")>-1)cur=i;
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){
+      e.preventDefault();
+      var next=e.key==="ArrowDown"?(cur+1)%items.length:(cur-1+items.length)%items.length;
+      for(var j=0;j<items.length;j++)items[j].className=items[j].className.replace(/\s*active/g,"");
+      items[next].className+=" active";
+      items[next].scrollIntoView({block:"nearest"});
+    }else if(e.key==="Enter"&&cur>-1){
+      e.preventDefault();items[cur].click();
+    }
+  });
+})();
+/* --- Guardadas: aviso al guardar o retirar --- */
+var __ma7BindBookmarks=bindBookmarks;
+bindBookmarks=function(){
+  __ma7BindBookmarks();
+  var b=document.querySelectorAll("[data-bm]");
+  for(var i=0;i<b.length;i++)(function(btn){
+    if(btn.dataset&&btn.dataset.ma7toast)return;
+    if(btn.dataset)btn.dataset.ma7toast="1";
+    btn.addEventListener("click",function(){
+      var s=btn.getAttribute("data-bm");
+      ma7Toast(savedStories[s]?ma7().savedToast:ma7().removedToast);
+    });
+  })(b[i]);
+};
+/* --- Artículo: puntos clave, herramientas, zoom y barra fija --- */
+var ma7Current=null,ma7ProgressTimer=null;
+function ma7RecordRecent(slug,pct){
+  var r=ma7Recent().filter(function(x){return x.slug!==slug});
+  var old=ma7Recent().filter(function(x){return x.slug===slug})[0];
+  r.unshift({slug:slug,pct:pct!==undefined?pct:(old?old.pct||0:0),ts:Date.now()});
+  ma7Store("memo-aponte-recent",r.slice(0,8));
+}
+function ma7ArticlePct(){
+  var body=$("articleBody");if(!body)return 0;
+  var r=body.getBoundingClientRect(),total=body.offsetHeight-window.innerHeight*0.6;
+  if(total<=0)return 100;
+  var done=Math.min(total,Math.max(0,-r.top+window.innerHeight*0.25));
+  return Math.round(done/total*100);
+}
+var __ma7OpenArticle=openArticle;
+openArticle=function(slug){
+  __ma7OpenArticle(slug);
+  var a=bySlug(slug);if(!a)return;
+  ma7Current=a;
+  var x=ma7(),u=U(),l=loc(a);
+  var url=maUrlFor(state.lang,{type:"article",slug:slug});
+  var body=$("articleBody");
+  /* Palabras en la firma */
+  var by=body.querySelector(".byline");
+  if(by&&!by.querySelector(".word-count")){
+    var words=l.body.join(" ").split(/\s+/).filter(Boolean).length;
+    by.insertAdjacentHTML("beforeend",'<span class="word-count">'+words+" "+esc(x.words)+'</span>');
+  }
+  /* Puntos clave: primera frase de cada párrafo, sin inventar nada */
+  if(!body.querySelector(".keypoints")){
+    var points=l.body.slice(0,3).map(function(p){
+      var m=String(p).match(/^[^.!?。！？]+[.!?。！？]/);
+      return m?m[0].trim():String(p).slice(0,160);
+    }).filter(Boolean);
+    var prev=ma7Recent().filter(function(r){return r.slug===slug})[0];
+    var resume=(prev&&prev.pct>=8&&prev.pct<=92)
+      ?'<button type="button" class="resume-btn" id="resumeBtn">'+esc(x.resume.replace("{n}",prev.pct))+'</button>':"";
+    var kp='<aside class="keypoints" aria-label="'+esc(x.keyPoints)+'"><h2>'+esc(x.keyPoints)+'</h2><ul>'
+      +points.map(function(p){return "<li>"+esc(p)+"</li>"}).join("")+'</ul>'+resume+'</aside>';
+    var share=body.querySelector(".share-row");
+    if(share)share.insertAdjacentHTML("afterend",kp);
+    else if(by)by.insertAdjacentHTML("afterend",kp);
+    var rb=$("resumeBtn");
+    if(rb&&prev)rb.onclick=function(){
+      var total=body.offsetHeight-window.innerHeight*0.6;
+      var top=body.getBoundingClientRect().top+window.scrollY;
+      window.scrollTo({top:top+total*prev.pct/100-window.innerHeight*0.25,behavior:"smooth"});
+    };
+  }
+  /* Herramientas extra */
+  var tools=body.querySelector(".art-tools");
+  if(tools&&!$("pauseBtn")){
+    tools.insertAdjacentHTML("beforeend",
+      '<button type="button" id="pauseBtn" style="display:none"></button>'
+      +'<button type="button" id="speedBtn"></button>'
+      +'<button type="button" id="readerBtn" aria-pressed="'+(document.body.className.indexOf("reader-mode")>-1)+'">'+esc(x.reader)+'</button>'
+      +'<button type="button" id="artFontDown" aria-label="'+esc(u.fontDown||x.textSize)+'">A−</button>'
+      +'<button type="button" id="artFontUp" aria-label="'+esc(u.fontUp||x.textSize)+'">A+</button>');
+    $("pauseBtn").onclick=function(){
+      if(!window.speechSynthesis||!ma7Speak.active)return;
+      if(ma7Speak.paused){speechSynthesis.resume();ma7Speak.paused=false}
+      else{speechSynthesis.pause();ma7Speak.paused=true}
+      ma7SyncSpeakUI();
+    };
+    $("speedBtn").onclick=function(){
+      var i=MA7_RATES.indexOf(ma7Speak.rate);
+      ma7Speak.rate=MA7_RATES[(i+1)%MA7_RATES.length];
+      ma7SyncSpeakUI();ma7Toast(x.speed+": "+ma7Speak.rate+"×");
+    };
+    $("readerBtn").onclick=function(){
+      var on=document.body.className.indexOf("reader-mode")===-1;
+      document.body.className=on?(document.body.className+" reader-mode").trim()
+        :document.body.className.replace(/\s*reader-mode/g,"");
+      this.setAttribute("aria-pressed",on?"true":"false");
+      this.className=on?"tool-on":"";
+    };
+    $("artFontDown").onclick=function(){ma7ApplyFont(fontStep-1,true)};
+    $("artFontUp").onclick=function(){ma7ApplyFont(fontStep+1,true)};
+  }
+  ma7SyncSpeakUI();
+  /* Copiar enlace: aviso flotante además del texto del botón */
+  var cp=$("shareCopy");
+  if(cp)cp.addEventListener("click",function(){ma7Toast(ma6().copied)});
+  /* Zoom de la foto principal */
+  var fig=body.querySelector("figure"),img=fig?fig.querySelector("img"):null;
+  if(fig&&img&&!fig.querySelector(".zoom-btn")){
+    var zb=document.createElement("button");
+    zb.type="button";zb.className="zoom-btn";zb.textContent="⛶";
+    zb.setAttribute("aria-label",x.zoom);
+    fig.appendChild(zb);
+    function openZoom(){
+      GAL=[a.img];MA7_GALCAP=[l.title];MA7_GALSLUG=[a.slug];lbIdx=0;
+      ma7LbReturn=zb;openLightbox(0);
+    }
+    zb.onclick=openZoom;img.onclick=openZoom;
+  }
+  /* Barra fija de lectura */
+  var bar=$("stickyBar");
+  if(bar){
+    bar.innerHTML='<div class="sticky-inner"><span class="sticky-pct" id="stickyPct">0%</span>'
+      +'<button type="button" id="stickyListen"></button>'
+      +'<a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(l.title+" — "+url)+'">WhatsApp</a>'
+      +'<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(l.title)+'&url='+encodeURIComponent(url)+'">𝕏</a>'
+      +'<button type="button" id="stickyCopy">'+esc(ma6().copyLink)+'</button>'
+      +'<button type="button" id="stickySave" aria-label="'+esc(u.saveStory)+'">'+(savedStories[a.slug]?"⚑":"⚐")+'</button>'
+      +'<button type="button" id="stickyTop" aria-label="'+esc(u.toTop)+'">↑</button></div>';
+    $("stickyListen").onclick=function(){speakArticle(a)};
+    $("stickyCopy").onclick=function(){ma7Copy(url)};
+    $("stickyTop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+    $("stickySave").onclick=function(){
+      var bm=$("artBm");if(bm)bm.click();
+      this.textContent=savedStories[a.slug]?"⚑":"⚐";
+    };
+    ma7SyncSpeakUI();
+  }
+  ma7RecordRecent(slug);
+};
+/* Progreso real del artículo + barra fija + guardar posición */
+window.addEventListener("scroll",function(){
+  if($("articleView").className!=="open")return;
+  var pct=ma7ArticlePct();
+  $("progress").style.width=pct+"%";
+  var bar=$("stickyBar");
+  if(bar)bar.className="sticky-bar"+(window.scrollY>520?" show":"");
+  var label=$("stickyPct");
+  if(label&&ma7Current){
+    var left=Math.max(0,Math.ceil(readMin(ma7Current)*(100-pct)/100));
+    label.textContent=pct+"%"+(left?" · "+ma7().leftMin.replace("{n}",left):"");
+  }
+  if(ma7Current&&pct>2){
+    if(ma7ProgressTimer)clearTimeout(ma7ProgressTimer);
+    var slug=ma7Current.slug;
+    ma7ProgressTimer=setTimeout(function(){ma7RecordRecent(slug,pct)},700);
+  }
+},{passive:true});
+/* Flechas para anterior/siguiente dentro de la noticia */
+document.addEventListener("keydown",function(e){
+  if($("articleView").className!=="open"||!ma7Current)return;
+  var t=e.target;
+  if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;
+  var lb=$("lightbox");if(lb&&lb.className.indexOf("open")>-1)return;
+  var i=ARTICLES.indexOf(ma7Current);
+  if(e.key==="ArrowRight"&&document.documentElement.dir!=="rtl"||e.key==="ArrowLeft"&&document.documentElement.dir==="rtl"){
+    var next=ARTICLES[(i+1)%ARTICLES.length];
+    location.hash=maHashFor(state.lang,{type:"article",slug:next.slug});
+  }else if(e.key==="ArrowLeft"&&document.documentElement.dir!=="rtl"||e.key==="ArrowRight"&&document.documentElement.dir==="rtl"){
+    var prev=ARTICLES[(i-1+ARTICLES.length)%ARTICLES.length];
+    location.hash=maHashFor(state.lang,{type:"article",slug:prev.slug});
+  }
+});
+/* Modal de guardadas: devolver el foco al cerrar */
+(function(){
+  var last=null;
+  ["savedBtn","bnSaved"].forEach(function(id){
+    var b=$(id);if(b)b.addEventListener("click",function(){last=b});
+  });
+  var close=$("modalClose");
+  if(close)close.addEventListener("click",function(){
+    if(last&&last.focus)last.focus({preventScroll:true});last=null;
+  });
+})();
+
+
+/* ===== Portada imán de tráfico (24 dic 2026 II): tendencias, secciones,
+   selección de la redacción, fotos del día y tiempos relativos ===== */
+var MA8={
+es:{trending:"Tendencia ahora",edition:"Edición de hoy",explore:"Explora por sección",picks:"Selección de la <em>redacción</em>",picksSub:"Una historia imprescindible de cada sección.",photos:"Fotos <em>del día</em>",photosSub:"Las imágenes que cuentan la jornada; toca para leer la noticia.",yesterday:"Ayer",daysAgo:"Hace {n} días",today:"Hoy"},
+en:{trending:"Trending now",edition:"Today's edition",explore:"Explore by section",picks:"Editors' <em>picks</em>",picksSub:"One must-read story from every section.",photos:"Photos <em>of the day</em>",photosSub:"The images telling today's story; tap to read.",yesterday:"Yesterday",daysAgo:"{n} days ago",today:"Today"},
+ar:{trending:"الرائج الآن",edition:"طبعة اليوم",explore:"استكشف حسب القسم",picks:"اختيارات <em>التحرير</em>",picksSub:"خبر لا يُفوَّت من كل قسم.",photos:"صور <em>اليوم</em>",photosSub:"الصور التي تحكي اليوم؛ اضغط لقراءة الخبر.",yesterday:"أمس",daysAgo:"قبل {n} أيام",today:"اليوم"},
+zh:{trending:"正在热议",edition:"今日版",explore:"按栏目探索",picks:"编辑<em>精选</em>",picksSub:"每个栏目一篇必读新闻。",photos:"今日<em>图片</em>",photosSub:"讲述今日故事的影像；点按阅读新闻。",yesterday:"昨天",daysAgo:"{n}天前",today:"今天"},
+ja:{trending:"今のトレンド",edition:"今日の版",explore:"セクションで探す",picks:"編集部の<em>おすすめ</em>",picksSub:"各セクションから必読の1本。",photos:"今日の<em>写真</em>",photosSub:"今日を語る画像。タップして記事へ。",yesterday:"昨日",daysAgo:"{n}日前",today:"今日"},
+ko:{trending:"지금 인기",edition:"오늘의 에디션",explore:"섹션별 탐색",picks:"편집자 <em>추천</em>",picksSub:"섹션마다 꼭 읽을 기사 하나.",photos:"오늘의 <em>사진</em>",photosSub:"오늘을 말하는 이미지, 눌러서 기사 읽기.",yesterday:"어제",daysAgo:"{n}일 전",today:"오늘"},
+fr:{trending:"Tendances du moment",edition:"Édition du jour",explore:"Explorer par rubrique",picks:"Sélection de la <em>rédaction</em>",picksSub:"Un article incontournable par rubrique.",photos:"Photos <em>du jour</em>",photosSub:"Les images qui racontent la journée ; touchez pour lire.",yesterday:"Hier",daysAgo:"Il y a {n} jours",today:"Aujourd'hui"},
+ur:{trending:"ابھی ٹرینڈنگ",edition:"آج کا ایڈیشن",explore:"سیکشن کے حساب سے دیکھیں",picks:"ادارتی <em>انتخاب</em>",picksSub:"ہر سیکشن سے ایک لازمی خبر۔",photos:"آج کی <em>تصاویر</em>",photosSub:"دن کی کہانی کہتی تصاویر؛ خبر پڑھنے کے لیے دبائیں۔",yesterday:"کل",daysAgo:"{n} دن پہلے",today:"آج"}};
+function ma8(){return MA8[state.lang]||MA8.es}
+/* Tiempos relativos honestos: desde la fecha ISO de cada nota */
+var __ma8MetaLine=metaLine;
+metaLine=function(a){
+  var x=ma8(),label=null;
+  if(a.iso){
+    var diff=Math.round((maToday()-maParseISO(a.iso))/864e5);
+    if(diff<=0)label=x.today;
+    else if(diff===1)label=x.yesterday;
+    else if(diff<=6)label=x.daysAgo.replace("{n}",diff);
+  }
+  if(!label)return __ma8MetaLine(a);
+  return label+" · "+readMin(a)+" "+U().read;
+};
+function ma8RenderTrend(){
+  var box=$("trendStrip");if(!box)return;var x=ma8();
+  var counts={};
+  ARTICLES.forEach(function(a){(a.tags||[]).forEach(function(t){counts[t]=(counts[t]||0)+1})});
+  var top=Object.keys(counts).sort(function(p,q){return counts[q]-counts[p]}).slice(0,8);
+  var latest=ARTICLES.reduce(function(m,a){return a.iso>m?a.iso:m},"");
+  var isToday=latest&&Math.round((maToday()-maParseISO(latest))/864e5)<=0;
+  box.innerHTML='<div class="trend-strip"><span class="ts-label"><span class="ts-dot" aria-hidden="true"></span>'+esc(x.trending)+'</span>'
+    +top.map(function(t,i){
+      return '<a class="ts-chip" href="#/'+state.lang+'/tag/'+encodeURIComponent(t)+'"><span class="ts-rank">'+(i+1)+'</span>#'+esc(t)
+        +'<span class="ts-count">'+counts[t]+'</span></a>'}).join("")
+    +(isToday?'<span class="ts-edition">'+esc(x.edition)+' · '+esc(maFmtDate(maToday(),{day:"numeric",month:"long"}))+'</span>':"")
+    +'</div>';
+}
+function ma8RenderCatTiles(){
+  var box=$("catTiles");if(!box)return;var x=ma8(),u=U();
+  box.innerHTML='<div class="section-head" style="margin-top:10px"><h2>'+esc(x.explore)+'</h2></div>'
+    +'<div class="cat-tiles">'+["famosos","cine","musica","tv","deportes"].map(function(cat){
+      var arts=catArticles(cat),lead=arts[0];if(!lead)return "";
+      return '<a class="cat-tile" href="'+maHashFor(state.lang,{type:"cat",cat:cat})+'">'
+        +'<img src="'+lead.img+'" alt="'+esc(loc(lead).title)+'" width="600" height="420" loading="lazy" decoding="async" style="object-position:'+lead.pos+'">'
+        +'<span class="ct-copy"><span class="ct-count">'+arts.length+" "+esc(u.newsN)+'</span>'
+        +'<strong>'+esc(u.cats[cat])+'</strong><small>'+esc(loc(lead).title)+'</small></span></a>'}).join("")+'</div>';
+}
+function ma8Picks(){
+  var used={};used[MA6_HERO]=1;MA6_RAIL.forEach(function(s){used[s]=1});
+  var picks=[];
+  ["famosos","cine","musica","tv","deportes"].forEach(function(cat){
+    var arts=catArticles(cat);
+    for(var i=0;i<arts.length;i++){
+      if(!used[arts[i].slug]){used[arts[i].slug]=1;picks.push(arts[i]);break}
+    }
+  });
+  return picks;
+}
+function ma8RenderPicks(){
+  var box=$("picksSec");if(!box)return;var x=ma8(),u=U(),picks=ma8Picks();
+  if(!picks.length){box.innerHTML="";return}
+  var lead=picks[0],rest=picks.slice(1);
+  box.innerHTML='<section class="block" style="padding-bottom:6px"><div class="section-head"><h2>'+x.picks+'</h2><p>'+esc(x.picksSub)+'</p></div>'
+    +'<div class="picks-grid">'
+    +'<a class="pick-lead" href="'+maHashFor(state.lang,{type:"article",slug:lead.slug})+'">'
+    +'<img src="'+lead.img+'" alt="'+esc(loc(lead).title)+'" width="1200" height="800" loading="lazy" decoding="async" style="object-position:'+lead.pos+'">'
+    +'<span class="pl-copy"><span class="kicker">'+esc(catName(lead))+'</span><h3>'+esc(loc(lead).title)+'</h3>'
+    +'<p>'+esc(loc(lead).excerpt)+'</p><div class="meta">'+esc(u.byline)+' · '+metaLine(lead)+'</div></span></a>'
+    +'<div class="picks-side">'+rest.map(function(a){
+      return '<a class="pick-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'">'
+        +'<img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="208" height="160" loading="lazy" decoding="async" style="object-position:'+a.pos+'">'
+        +'<span><span class="cat '+catClass(a.cat)+'">'+esc(catName(a))+'</span><h3>'+esc(loc(a).title)+'</h3>'
+        +'<span class="meta">'+metaLine(a)+'</span></span></a>'}).join("")+'</div>'
+    +'</div></section>';
+}
+function ma8RenderPhotos(){
+  var box=$("photoSec");if(!box)return;var x=ma8();
+  var used={};used[MA6_HERO]=1;MA6_RAIL.forEach(function(s){used[s]=1});
+  ma8Picks().forEach(function(a){used[a.slug]=1});
+  var seen={},arts=[];
+  for(var i=0;i<ARTICLES.length&&arts.length<6;i++){
+    var a=ARTICLES[i];
+    if(used[a.slug]||seen[a.img])continue;
+    seen[a.img]=1;arts.push(a);
+  }
+  box.innerHTML='<section class="block" style="padding-bottom:6px"><div class="section-head"><h2>'+x.photos+'</h2><p>'+esc(x.photosSub)+'</p></div>'
+    +'<div class="photo-strip">'+arts.map(function(a){
+      return '<a class="photo-cell" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'">'
+        +'<img src="'+a.img+'" alt="'+esc(loc(a).title)+'" width="800" height="560" loading="lazy" decoding="async" style="object-position:'+a.pos+'">'
+        +'<span class="pc-copy"><span class="kicker">'+esc(catName(a))+'</span><h3>'+esc(loc(a).title)+'</h3></span></a>'}).join("")
+    +'</div></section>';
+}
+var __ma8RenderStatic=renderStatic;
+renderStatic=function(){
+  __ma8RenderStatic();
+  ma8RenderTrend();ma8RenderCatTiles();ma8RenderPicks();ma8RenderPhotos();
+};
+
+
+/* «Destacado» editorial honesto: sin analítica no se afirma un ranking de lecturas,
+   y la lista numerada no repite hero ni resumen. */
+var MA8_HIGHLIGHTS={es:"Lo destacado de la <em>redacción</em>",en:"Newsroom <em>highlights</em>",ar:"مختارات <em>التحرير</em>",zh:"编辑<em>精选</em>",ja:"編集部<em>ピック</em>",ko:"편집국 <em>하이라이트</em>",fr:"À la <em>une</em>",ur:"ادارتی <em>نمایاں</em>"};
+for(var __hl in MA8_HIGHLIGHTS)if(UI[__hl])UI[__hl].mostRead=MA8_HIGHLIGHTS[__hl];
+function ma8HighlightArts(){
+  var used={};used[MA6_HERO]=1;MA6_RAIL.forEach(function(s){used[s]=1});
+  return ARTICLES.filter(function(a){return !used[a.slug]}).slice(0,5);
+}
+mostReadHTML=function(){
+  return ma8HighlightArts().map(function(a,i){
+    return '<a class="trend-item" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><span class="trend-num">'+(i+1)+'</span><div><span class="cat '+catClass(a.cat)+'">'+esc(catName(a))+'</span><h4>'+esc(loc(a).title)+'</h4><div class="meta">'+metaLine(a)+'</div></div></a>'}).join("");
+};
+var __ma8RenderTrending=renderTrending;
+renderTrending=function(){
+  __ma8RenderTrending();
+  var box=$("trending");if(box)box.innerHTML=mostReadHTML();
 };
 
 renderAll();
