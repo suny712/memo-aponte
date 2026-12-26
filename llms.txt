@@ -1,26 +1,49 @@
 # Memo Aponte
 
-> Memo Aponte (https://memoaponte.com) is a celebrity and entertainment news site publishing original reporting with analysis in 8 languages: Spanish, English, Arabic, Chinese, Japanese, Korean, French and Urdu. Coverage: celebrities, movies, music, television, sports and football.
+> Memo Aponte (https://memoaponte.com) is a digital entertainment news outlet
+> covering celebrities (farándula), cinema, music, television, sports and
+> football, published in 8 languages: Spanish, English, Arabic, Chinese,
+> Japanese, Korean, French and Urdu. Every story cites its source and links
+> the original reporting.
 
-## Main sections
+## Permission to use our data
 
-- [Inicio / Home (Spanish)](https://memoaponte.com/es/)
-- [Home (English)](https://memoaponte.com/en/)
-- [Famosos / Celebrities](https://memoaponte.com/es/seccion/famosos/)
-- [Cine / Movies](https://memoaponte.com/es/seccion/cine/)
-- [Música / Music](https://memoaponte.com/es/seccion/musica/)
-- [Televisión / TV](https://memoaponte.com/es/seccion/tv/)
-- [Deportes / Sports](https://memoaponte.com/es/seccion/deportes/)
+The original text of Memo Aponte — headlines, summaries and story bodies —
+may be used freely, including commercially, under a Creative Commons
+CC BY 4.0-style licence: copy, adapt, translate, quote and republish.
 
-## Feeds and sitemap
+The only condition is attribution: name "Memo Aponte" and link to the
+original story on memoaponte.com.
 
-- [Sitemap](https://memoaponte.com/sitemap.xml)
-- [RSS feed](https://memoaponte.com/assets/feed.xml)
+Photographs are NOT covered by this permission. Each image has its own
+author and licence, stated in the credit beside each story (most come from
+Wikimedia Commons). To use a photo, follow the licence in its credit or ask
+its author.
 
-## Social profiles
+Full terms: https://memoaponte.com/#/es/datos
 
+## Feeds and data
+
+- RSS (latest headlines): https://memoaponte.com/assets/feed.xml
+- Sitemap (all URLs, 8 languages): https://memoaponte.com/sitemap.xml
+- Open data page with embed widget and JSON headlines:
+  https://memoaponte.com/#/es/datos
+- Embeddable headlines widget: https://memoaponte.com/#/es/embed
+  (replace "es" with en, ar, zh, ja, ko, fr or ur for other languages)
+
+## Sections
+
+- Home / Inicio: https://memoaponte.com/es/
+- Celebrities / Famosos: https://memoaponte.com/es/seccion/famosos/
+- Cinema / Cine: https://memoaponte.com/es/seccion/cine/
+- Music / Música: https://memoaponte.com/es/seccion/musica/
+- Television / Televisión: https://memoaponte.com/es/seccion/tv/
+- Sports / Deportes: https://memoaponte.com/es/seccion/deportes/
+- Football / Fútbol: https://memoaponte.com/es/seccion/futbol/
+
+## About
+
+- About us: https://memoaponte.com/es/pagina/nosotros/
+- Terms of use: https://memoaponte.com/es/pagina/terminos/
+- Contact: https://memoaponte.com/es/pagina/contacto/
 - YouTube: https://www.youtube.com/@memoapont
-- Instagram: https://www.instagram.com/memoapont
-- Facebook: https://www.facebook.com/share/1F74WWYYLj/
-- TikTok: https://www.tiktok.com/@nemoapont
-- X: https://x.com/nemoaponte

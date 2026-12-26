@@ -1189,6 +1189,109 @@ a.tag{text-decoration:none;display:inline-block}a.kicker{text-decoration:none}
 .adm-err{color:var(--red);font-weight:800;margin-top:12px;min-height:1.4em}
 .adm-back{display:inline-block;margin-bottom:18px;color:var(--red);font-weight:800;text-decoration:none}
 .adm-back:hover{text-decoration:underline}
+
+/* ===== MA38 (27 dic 2026): Pulso Memo, Mi edición, Hilo, datos abiertos ===== */
+#pulsoRail{border-top:3px solid var(--red);padding-top:12px;min-width:0}
+.pulso-head{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+.pulso-head .pulse{width:9px;height:9px;border-radius:50%;background:var(--red);flex:none;animation:ma38pulse 1.6s infinite}
+@keyframes ma38pulse{0%{box-shadow:0 0 0 0 rgba(200,16,46,.45)}70%{box-shadow:0 0 0 8px rgba(200,16,46,0)}100%{box-shadow:0 0 0 0 rgba(200,16,46,0)}}
+@media (prefers-reduced-motion:reduce){.pulso-head .pulse{animation:none}}
+.pulso-clocks{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:0 0 14px}
+.pulso-clock{min-width:0}
+.pulso-clock small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pulso-clock strong{font-size:1.06rem;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.pulso-meter{margin:0 0 14px}
+.pulso-meter-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.82rem;color:var(--muted)}
+.pulso-meter-top strong{color:var(--ink);font-size:.92rem}
+.pulso-bar{height:8px;background:var(--bg2);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:6px 0}
+.pulso-bar i{display:block;height:100%;background:var(--red);border-radius:99px;transition:width .6s ease}
+.pulso-stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;color:var(--muted)}
+.pulso-stats b{color:var(--ink)}
+.pulso-heat h3{font-size:.78rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px;color:var(--muted)}
+.heat-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}
+.heat-row:last-child{border-bottom:0}
+.heat-name{flex:1;min-width:0;font-weight:700;font-size:.92rem;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.heat-name:hover{color:var(--red)}
+.heat-bar{flex:none;width:74px;height:6px;background:var(--bg2);border-radius:99px;overflow:hidden}
+.heat-bar i{display:block;height:100%;background:linear-gradient(90deg,#f2b705,var(--red))}
+.heat-n{flex:none;font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.4em;text-align:end}
+.follow-btn{flex:none;border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:3px 10px;font:inherit;font-size:.76rem;font-weight:800;cursor:pointer}
+.follow-btn:hover{border-color:var(--red);color:var(--red)}
+.follow-btn.on{background:var(--red);border-color:var(--red);color:#fff}
+@media (min-width:1180px){.hero-grid{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr) 300px;gap:32px}}
+@media (min-width:981px) and (max-width:1179px){
+  #pulsoRail{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.2fr 1.4fr;gap:8px 30px;align-items:start}
+  .pulso-head{grid-column:1/-1}
+  .pulso-clocks{margin:0}.pulso-meter{margin:0}
+}
+@media (max-width:980px){.hero-grid>div{order:3}#pulsoRail{order:2}}
+@media (max-width:640px){.hero{padding-top:12px}.hero-grid{gap:18px}.hero-main{min-height:318px}.hero-copy{padding:18px}.pulso-clocks{grid-template-columns:repeat(4,1fr);gap:8px}.pulso-clock small{font-size:.62rem}.pulso-clock strong{font-size:.86rem}.pulso-meter{margin-bottom:8px}.heat-bar{width:56px}.hero-main{min-height:280px}.hero-copy{padding:14px 16px}.hero-copy h1{font-size:1.38rem;line-height:1.15}.hero-copy p{font-size:.9rem;-webkit-line-clamp:2}.hero-copy .meta{margin-top:8px}.heat-row{padding:3px 0}.follow-btn{padding:2px 8px}.pulso-head{margin-bottom:6px}.pulso-clocks{margin-bottom:8px}.pulso-heat h3{margin-bottom:4px}.heat-row{padding:4px 0}}
+/* Mi edición / Para ti */
+#paraTiSec{padding-top:26px}
+.edicion{border-top:4px solid var(--ink);padding-top:16px}
+.edicion-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.edicion-head h2{font-family:var(--serif,Georgia,serif);font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.12;margin:0}
+.edicion-head p{color:var(--muted);margin:0;font-size:.95rem}
+.edicion-actions{display:flex;flex-wrap:wrap;gap:8px;margin-inline-start:auto}
+.edicion-btn{border:1px solid var(--ink);background:none;color:var(--ink);border-radius:4px;padding:8px 14px;font:inherit;font-weight:800;font-size:.86rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.edicion-btn:hover{border-color:var(--red);color:var(--red)}
+.edicion-btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.edicion-btn.solid:hover{background:var(--red-dark);color:#fff}
+.follow-picker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+.follow-picker .fp-label{font-size:.78rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-inline-end:2px}
+.follow-chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
+.follow-chip:hover{border-color:var(--red);color:var(--red)}
+.follow-chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.para-ti-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:18px}
+.para-ti-empty{color:var(--muted);margin:14px 0 2px;font-size:.98rem;max-width:62ch}
+@media (max-width:980px){.para-ti-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.para-ti-grid{grid-template-columns:1fr}.edicion-actions{margin-inline-start:0}}
+/* Hilo de la historia */
+.hilo{border-top:3px solid var(--ink);margin:30px 0 6px;padding-top:16px}
+.hilo h2{font-family:var(--serif,Georgia,serif);font-size:1.5rem;margin:0 0 4px}
+html[dir="rtl"] .hilo h2{font-family:Cairo,sans-serif;font-weight:900}
+.hilo-sub{color:var(--muted);margin:0 0 16px;font-size:.94rem}
+.hilo-list{list-style:none;margin:0;padding:0;position:relative}
+.hilo-list::before{content:"";position:absolute;top:6px;bottom:6px;inset-inline-start:5px;width:2px;background:var(--line)}
+.hilo-item{position:relative;padding:0 0 16px 26px}
+[dir="rtl"] .hilo-item{padding:0 26px 16px 0}
+.hilo-item::before{content:"";position:absolute;top:5px;inset-inline-start:0;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--muted);box-sizing:border-box}
+.hilo-item.now::before{background:var(--red);border-color:var(--red)}
+.hilo-item time{display:block;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hilo-item a{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.02rem;line-height:1.35}
+.hilo-item a:hover{color:var(--red)}
+.hilo-item.now a{color:var(--red)}
+.hilo-here{display:inline-block;background:var(--red);color:#fff;font-size:.7rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;padding:2px 7px;margin-inline-start:8px;vertical-align:2px}
+.hilo-follow{margin-top:2px}
+/* Datos abiertos */
+#datosView,#embedView{display:none}
+#datosView.open,#embedView.open{display:block}
+.datos-tools{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:22px 0}
+.datos-tool{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--surface)}
+.datos-tool h3{margin:0 0 6px;font-size:1.08rem}
+.datos-tool p{color:var(--muted);margin:0 0 12px;font-size:.94rem;line-height:1.55}
+.datos-tool code,.datos-code{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:.82rem;overflow-wrap:anywhere;white-space:pre-wrap;margin:0 0 12px}
+.datos-tool a.datos-link{font-weight:800;color:var(--red);overflow-wrap:anywhere}
+.datos-copy{border:1px solid var(--ink);background:none;color:var(--ink);border-radius:4px;padding:8px 14px;font:inherit;font-weight:800;font-size:.86rem;cursor:pointer}
+.datos-copy:hover{border-color:var(--red);color:var(--red)}
+@media (max-width:760px){.datos-tools{grid-template-columns:1fr}}
+.foot-permission{flex-basis:100%;color:#c8cede}
+.foot-permission a{color:#ffd9e4;font-weight:800;text-decoration:none}
+/* Embed: solo titulares */
+body.embed-mode .utility,body.embed-mode .masthead,body.embed-mode .mainnav,body.embed-mode .ticker,body.embed-mode footer,body.embed-mode .bottom-nav,body.embed-mode .cookie-banner,body.embed-mode #toTop,body.embed-mode .sticky-bar,body.embed-mode .progress{display:none!important}
+body.embed-mode{padding-bottom:0!important}
+.embed-box{max-width:640px;margin:0 auto;padding:18px 18px 14px}
+.embed-brand{display:flex;align-items:baseline;gap:10px;border-bottom:3px solid var(--red);padding-bottom:10px;margin-bottom:6px}
+.embed-brand strong{font-family:var(--serif,Georgia,serif);font-size:1.35rem}
+.embed-brand strong em{color:var(--red);font-style:normal}
+.embed-brand span{color:var(--muted);font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.embed-item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:center}
+.embed-item img{width:96px;height:72px;object-fit:cover;border-radius:4px;flex:none}
+.embed-item h3{margin:3px 0 4px;font-size:1rem;line-height:1.32;color:var(--ink)}
+.embed-item:hover h3{color:var(--red)}
+.embed-foot{padding:12px 0 4px;font-size:.85rem;color:var(--muted)}
+.embed-foot a{color:var(--red);font-weight:800;text-decoration:none}
+@media print{#pulsoRail,#paraTiSec,.hilo-follow{display:none!important}}
 </style>
 </head>
 <body>
@@ -1257,7 +1360,10 @@ a.tag{text-decoration:none;display:inline-block}a.kicker{text-decoration:none}
       </div>
     </a>
     <div><h2 class="rail-head" id="heroSideHead"></h2><div class="hero-side" id="heroSide"></div></div>
+    <aside id="pulsoRail" aria-label="Pulso Memo"></aside>
   </div></div>
+
+  <section class="wrap" id="paraTiSec" aria-label="Mi edición"></section>
 
   <div class="wrap" id="picksSec"></div>
 
@@ -1368,6 +1474,10 @@ a.tag{text-decoration:none;display:inline-block}a.kicker{text-decoration:none}
   <div class="related"><div class="section-head"><h2 id="relatedHead"></h2></div><div class="cards" id="relatedCards"></div></div>
 </div></main>
 
+<main id="datosView"><div class="wrap" id="datosBody"></div></main>
+
+<main id="embedView"><div id="embedBody"></div></main>
+
 <main id="adminView" aria-label="Admin"><div class="wrap"><div class="adm-box">
   <a class="adm-back" href="#/es/">&#8592; Website par wapas</a>
   <span class="kicker red">Memo Aponte &middot; Admin</span>
@@ -1439,7 +1549,7 @@ a.tag{text-decoration:none;display:inline-block}a.kicker{text-decoration:none}
     <div><h4 id="footCatsHead"></h4><div class="foot-links" id="footCats"></div></div>
     <div><h4>Memo Aponte</h4><div class="foot-links" id="footLegal"></div></div>
   </div>
-  <div class="foot-bottom"><span id="footRights"></span><span id="footImages"></span><a href="assets/feed.xml" style="color:#ffd9e4;font-weight:800;text-decoration:none">RSS</a></div>
+  <div class="foot-bottom"><span class="foot-permission" id="footPermission"></span><span id="footRights"></span><span id="footImages"></span><a href="assets/feed.xml" style="color:#ffd9e4;font-weight:800;text-decoration:none">RSS</a></div>
 </div></footer>
 
 <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookies"></div>
@@ -5444,6 +5554,450 @@ $("admCopy").addEventListener("click",function(){
   }else fallback();
 });
 })();
+
+
+/* ===== MA38 (27 dic 2026): Pulso Memo en portada, Mi edición (seguir
+   categorías y nombres, Para ti, Mi briefing, pack sin conexión),
+   Hilo de la historia en cada nota, datos abiertos con permiso de uso
+   (CC BY 4.0 para el texto original) + widget embed de titulares.
+   Todo se calcula de los datos reales de ARTICLES; sin cifras inventadas. */
+var MA38={
+es:{total:"notas en total",heatSub:"por notas recientes",pulso:"Ahora mismo · Pulso Memo",editionPulse:"Pulso de la edición",notesToday:"notas en la edición de hoy",catsActive:"secciones activas",heat:"Nombres en caliente",follow:"Seguir",following:"Siguiendo",myEdition:"Mi edición",forYou:"Para ti",editionSub:"Sigue secciones y nombres: sus notas aparecen aquí primero.",pickCats:"Secciones",pickNames:"Nombres",briefing:"Mi briefing",copyBriefing:"Copiar briefing",listenBriefing:"Escuchar briefing",stopBriefing:"Detener",offlinePack:"Pack sin conexión",forYouEmpty:"Todavía no sigues nada. Toca «Seguir» en una sección o un nombre y esta portada se ordena a tu manera; tu briefing y tu pack sin conexión saldrán de ahí y de tus notas guardadas.",thread:"Hilo de la historia",threadSub:"Todas nuestras notas sobre {tag}, en orden, para leer la historia completa.",youAreHere:"Estás aquí",embedShare:"Embed / Compartir datos",copiedEmbed:"Código copiado: pégalo en tu web con el enlace a Memo Aponte.",openData:"Usa nuestros datos",briefingHead:"Mi briefing — Memo Aponte",briefingEmpty:"Sigue una sección o un nombre, o guarda una nota, y tu briefing aparecerá aquí.",poweredBy:"Titulares de",latest:"Últimas noticias",copied:"Copiado",packReady:"Pack descargado: ábrelo sin conexión cuando quieras.",followTag:"Seguir a {tag}",unfollowTag:"Dejar de seguir a {tag}"},
+en:{total:"stories in total",heatSub:"by recent stories",pulso:"Right now · Memo Pulse",editionPulse:"Edition pulse",notesToday:"stories in today's edition",catsActive:"active sections",heat:"Names heating up",follow:"Follow",following:"Following",myEdition:"My edition",forYou:"For you",editionSub:"Follow sections and names: their stories come first here.",pickCats:"Sections",pickNames:"Names",briefing:"My briefing",copyBriefing:"Copy briefing",listenBriefing:"Listen to briefing",stopBriefing:"Stop",offlinePack:"Offline pack",forYouEmpty:"You are not following anything yet. Tap “Follow” on a section or a name and this front page rearranges itself around you; your briefing and offline pack will be built from that and your saved stories.",thread:"Story thread",threadSub:"All our stories about {tag}, in order, so you can read the whole story.",youAreHere:"You are here",embedShare:"Embed / Share data",copiedEmbed:"Code copied: paste it into your site with the link back to Memo Aponte.",openData:"Use our data",briefingHead:"My briefing — Memo Aponte",briefingEmpty:"Follow a section or a name, or save a story, and your briefing will appear here.",poweredBy:"Headlines from",latest:"Latest news",copied:"Copied",packReady:"Pack downloaded: open it offline whenever you like.",followTag:"Follow {tag}",unfollowTag:"Unfollow {tag}"},
+ar:{total:"خبرًا في المجموع",heatSub:"حسب الأخبار الحديثة",pulso:"الآن · نبض ميمو",editionPulse:"نبض العدد",notesToday:"خبرًا في عدد اليوم",catsActive:"أقسام نشطة",heat:"أسماء ساخنة",follow:"متابعة",following:"تتابع",myEdition:"عددِي",forYou:"لك",editionSub:"تابع الأقسام والأسماء: أخبارها تظهر هنا أولًا.",pickCats:"الأقسام",pickNames:"الأسماء",briefing:"موجزي",copyBriefing:"نسخ الموجز",listenBriefing:"الاستماع إلى الموجز",stopBriefing:"إيقاف",offlinePack:"حزمة دون اتصال",forYouEmpty:"لم تتابع شيئًا بعد. اضغط «متابعة» على قسم أو اسم وستُرتَّب هذه الصفحة على ذوقك؛ وسيُبنى موجزك وحزمتك دون اتصال من ذلك ومن أخبارك المحفوظة.",thread:"خيط القصة",threadSub:"كل أخبارنا عن {tag} بالترتيب، لقراءة القصة كاملة.",youAreHere:"أنت هنا",embedShare:"تضمين / مشاركة البيانات",copiedEmbed:"نُسخ الرمز: الصقه في موقعك مع الرابط إلى Memo Aponte.",openData:"استخدم بياناتنا",briefingHead:"موجزي — Memo Aponte",briefingEmpty:"تابع قسمًا أو اسمًا، أو احفظ خبرًا، وسيظهر موجزك هنا.",poweredBy:"عناوين من",latest:"آخر الأخبار",copied:"تم النسخ",packReady:"نُزّلت الحزمة: افتحها دون اتصال متى شئت.",followTag:"متابعة {tag}",unfollowTag:"إلغاء متابعة {tag}"},
+zh:{total:"条新闻总计",heatSub:"按近期新闻",pulso:"此刻 · Memo 脉搏",editionPulse:"本期脉搏",notesToday:"条今日新闻",catsActive:"个活跃栏目",heat:"热度上升的名字",follow:"关注",following:"已关注",myEdition:"我的版面",forYou:"为你推荐",editionSub:"关注栏目和名字：相关新闻会优先出现在这里。",pickCats:"栏目",pickNames:"名字",briefing:"我的简报",copyBriefing:"复制简报",listenBriefing:"收听简报",stopBriefing:"停止",offlinePack:"离线包",forYouEmpty:"你还没有关注任何内容。点按栏目或名字旁的「关注」，首页就会按你的喜好重新排列；你的简报和离线包也会由此和你收藏的新闻生成。",thread:"故事线索",threadSub:"我们关于 {tag} 的全部新闻，按顺序排列，读完整段故事。",youAreHere:"你在这里",embedShare:"嵌入 / 分享数据",copiedEmbed:"代码已复制：粘贴到你的网站，并保留指向 Memo Aponte 的链接。",openData:"使用我们的数据",briefingHead:"我的简报 — Memo Aponte",briefingEmpty:"关注一个栏目或名字，或收藏一条新闻，你的简报就会出现在这里。",poweredBy:"头条来自",latest:"最新新闻",copied:"已复制",packReady:"离线包已下载：随时离线打开。",followTag:"关注 {tag}",unfollowTag:"取消关注 {tag}"},
+ja:{total:"記事の合計",heatSub:"最近の記事順",pulso:"いま · Memoパルス",editionPulse:"本日のパルス",notesToday:"本日の記事",catsActive:"活発なセクション",heat:"熱い名前",follow:"フォロー",following:"フォロー中",myEdition:"私のエディション",forYou:"あなたへ",editionSub:"セクションと名前をフォローすると、その記事がここに先に並びます。",pickCats:"セクション",pickNames:"名前",briefing:"私のブリーフィング",copyBriefing:"ブリーフィングをコピー",listenBriefing:"ブリーフィングを聞く",stopBriefing:"停止",offlinePack:"オフライン用パック",forYouEmpty:"まだ何もフォローしていません。セクションや名前の「フォロー」を押すと、このトップページがあなた好みに並び替わります。ブリーフィングとオフラインパックも、そこからと保存した記事から作られます。",thread:"ストーリーの糸",threadSub:"{tag} に関する私たちの記事すべてを順番に。物語全体を読めます。",youAreHere:"現在地",embedShare:"埋め込み / データ共有",copiedEmbed:"コードをコピーしました。Memo Aponte へのリンク付きであなたのサイトに貼ってください。",openData:"私たちのデータを使う",briefingHead:"私のブリーフィング — Memo Aponte",briefingEmpty:"セクションや名前をフォローするか、記事を保存すると、ここにブリーフィングが表示されます。",poweredBy:"見出し提供",latest:"最新ニュース",copied:"コピーしました",packReady:"パックをダウンロードしました。オフラインでいつでも開けます。",followTag:"{tag} をフォロー",unfollowTag:"{tag} のフォローを解除"},
+ko:{total:"전체 기사",heatSub:"최근 기사 순",pulso:"지금 · 메모 펄스",editionPulse:"오늘 판의 펄스",notesToday:"오늘 판 기사",catsActive:"활성 섹션",heat:"뜨거워지는 이름",follow:"팔로우",following:"팔로우 중",myEdition:"내 에디션",forYou:"당신을 위해",editionSub:"섹션과 이름을 팔로우하면 그 기사가 여기에 먼저 옵니다.",pickCats:"섹션",pickNames:"이름",briefing:"내 브리핑",copyBriefing:"브리핑 복사",listenBriefing:"브리핑 듣기",stopBriefing:"중지",offlinePack:"오프라인 팩",forYouEmpty:"아직 팔로우한 것이 없습니다. 섹션이나 이름의 ‘팔로우’를 누르면 이 첫 화면이 당신 취향대로 재배열되고, 브리핑과 오프라인 팩도 거기서와 저장한 기사에서 만들어집니다.",thread:"스토리의 실",threadSub:"{tag}에 대한 우리 기사 전체를 순서대로, 이야기 전체를 읽을 수 있게.",youAreHere:"현재 위치",embedShare:"임베드 / 데이터 공유",copiedEmbed:"코드가 복사됐습니다. Memo Aponte 링크와 함께 사이트에 붙여 넣으세요.",openData:"우리 데이터 사용하기",briefingHead:"내 브리핑 — Memo Aponte",briefingEmpty:"섹션이나 이름을 팔로우하거나 기사를 저장하면 여기에 브리핑이 나타납니다.",poweredBy:"헤드라인 제공",latest:"최신 뉴스",copied:"복사됨",packReady:"팩이 다운로드됐습니다. 오프라인에서 언제든 여세요.",followTag:"{tag} 팔로우",unfollowTag:"{tag} 팔로우 취소"},
+fr:{total:"articles au total",heatSub:"par articles récents",pulso:"En ce moment · Pouls Memo",editionPulse:"Pouls de l'édition",notesToday:"articles dans l'édition du jour",catsActive:"rubriques actives",heat:"Noms en surchauffe",follow:"Suivre",following:"Suivi",myEdition:"Mon édition",forYou:"Pour vous",editionSub:"Suivez des rubriques et des noms : leurs articles arrivent ici en premier.",pickCats:"Rubriques",pickNames:"Noms",briefing:"Mon briefing",copyBriefing:"Copier le briefing",listenBriefing:"Écouter le briefing",stopBriefing:"Arrêter",offlinePack:"Pack hors ligne",forYouEmpty:"Vous ne suivez encore rien. Touchez « Suivre » sur une rubrique ou un nom et cette une se réorganise à votre goût ; votre briefing et votre pack hors ligne en sortiront, avec vos articles enregistrés.",thread:"Fil de l'histoire",threadSub:"Tous nos articles sur {tag}, dans l'ordre, pour lire l'histoire entière.",youAreHere:"Vous êtes ici",embedShare:"Intégrer / Partager les données",copiedEmbed:"Code copié : collez-le sur votre site avec le lien vers Memo Aponte.",openData:"Utilisez nos données",briefingHead:"Mon briefing — Memo Aponte",briefingEmpty:"Suivez une rubrique ou un nom, ou enregistrez un article, et votre briefing apparaîtra ici.",poweredBy:"Titres de",latest:"Dernières nouvelles",copied:"Copié",packReady:"Pack téléchargé : ouvrez-le hors ligne quand vous voulez.",followTag:"Suivre {tag}",unfollowTag:"Ne plus suivre {tag}"},
+ur:{total:"کل خبریں",heatSub:"حالیہ خبروں کے مطابق",pulso:"ابھی · میمو پلس",editionPulse:"آج کے ایڈیشن کا پلس",notesToday:"آج کے ایڈیشن کی خبریں",catsActive:"فعال سیکشن",heat:"گرم ہوتے نام",follow:"فالو کریں",following:"فالو کر رہے ہیں",myEdition:"میرا ایڈیشن",forYou:"آپ کے لیے",editionSub:"سیکشن اور نام فالو کریں: ان کی خبریں یہاں پہلے آئیں گی۔",pickCats:"سیکشن",pickNames:"نام",briefing:"میری بریفنگ",copyBriefing:"بریفنگ کاپی کریں",listenBriefing:"بریفنگ سنیں",stopBriefing:"روکیں",offlinePack:"آف لائن پیک",forYouEmpty:"آپ ابھی کچھ فالو نہیں کر رہے۔ کسی سیکشن یا نام پر «فالو کریں» دبائیں اور یہ صفحہ آپ کی پسند کے مطابق ترتیب پائے گا؛ آپ کی بریفنگ اور آف لائن پیک وہیں سے اور آپ کی محفوظ خبروں سے بنے گا۔",thread:"کہانی کا دھاگا",threadSub:"{tag} پر ہماری تمام خبریں ترتیب سے، تاکہ پوری کہانی ایک جگہ پڑھ سکیں۔",youAreHere:"آپ یہاں ہیں",embedShare:"ایمبیڈ / ڈیٹا شیئر کریں",copiedEmbed:"کوڈ کاپی ہو گیا: Memo Aponte کے لنک کے ساتھ اپنی ویب سائٹ پر لگائیں۔",openData:"ہمارا ڈیٹا استعمال کریں",briefingHead:"میری بریفنگ — Memo Aponte",briefingEmpty:"کوئی سیکشن یا نام فالو کریں، یا خبر محفوظ کریں، اور آپ کی بریفنگ یہاں آ جائے گی۔",poweredBy:"سرخیاں از",latest:"تازہ خبریں",copied:"کاپی ہو گیا",packReady:"پیک ڈاؤن لوڈ ہو گیا: آف لائن جب چاہیں کھولیں۔",followTag:"{tag} کو فالو کریں",unfollowTag:"{tag} کو اَن فالو کریں"}
+};
+function ma38(){return MA38[state.lang]||MA38.es}
+var MA38_MONTHS={ene:0,feb:1,mar:2,abr:3,may:4,jun:5,jul:6,ago:7,sep:8,oct:9,nov:10,dic:11};
+function ma38Date(a){
+  if(a.iso){var p=String(a.iso).split("-");if(p.length===3)return new Date(+p[0],+p[1]-1,+p[2])}
+  for(var d=31;d>=1;d--)if(a["d"+d])return new Date(2026,11,d);
+  var m=String(a.date||"").match(/(\d+)\s+([a-záéíóú]{3})\.?\s+(\d{4})/i);
+  if(m&&MA38_MONTHS[m[2].toLowerCase()]!==undefined)return new Date(+m[3],MA38_MONTHS[m[2].toLowerCase()],+m[1]);
+  return new Date(2026,11,19);
+}
+var ma38Latest=null;
+function ma38LatestDate(){
+  if(ma38Latest)return ma38Latest;
+  var max=0;ARTICLES.forEach(function(a){var t=ma38Date(a).getTime();if(t>max)max=t});
+  ma38Latest=new Date(max);return ma38Latest;
+}
+function ma38Sorted(){return ARTICLES.slice().sort(function(x,y){return ma38Date(y)-ma38Date(x)})}
+var MA38_GENERIC={"navidad":1,"obituario":1,"fútbol":1,"cine":1,"música":1,"televisión":1,"deportes":1,"famosos":1,"estreno":1,"gira":1,"concierto":1,"cumpleaños":1,"boda":1,"pareja":1,"salud":1,"hospital":1,"redes sociales":1,"instagram":1,"youtube":1,"tiktok":1,"x":1,"twitter":1,"bollywood":1,"hollywood":1,"king":1,"taquilla":1,"fichajes":1,"buenos aires":1,"durga puja":1,"netflix":1,"premier league":1,"boxing day":1,"champions league":1,"la liga":1,"k-pop":1,"reguetón":1,"salsa":1,"rock":1,"pop":1,"serie":1,"película":1,"final":1,"premio":1,"premios":1};
+function ma38Heat(n){
+  var latest=ma38LatestDate().getTime(),scores={},counts={};
+  ARTICLES.forEach(function(a){
+    var days=Math.max(0,Math.round((latest-ma38Date(a).getTime())/864e5));
+    if(days>2)return;
+    var w=1/(1+days*0.55);
+    (a.tags||[]).forEach(function(t){
+      if(MA38_GENERIC[String(t).toLowerCase()])return;
+      scores[t]=(scores[t]||0)+w;counts[t]=(counts[t]||0)+1;
+    });
+  });
+  return Object.keys(scores).map(function(t){return{tag:t,score:scores[t],n:counts[t]}})
+    .sort(function(x,y){return y.n-x.n||y.score-x.score}).slice(0,n||6);
+}
+function ma38Follows(){
+  var f=ma7Store("memo-aponte-follows");
+  if(!f||typeof f!=="object")f={cats:[],tags:[]};
+  if(!Array.isArray(f.cats))f.cats=[];if(!Array.isArray(f.tags))f.tags=[];
+  return f;
+}
+function ma38SaveFollows(f){ma7Store("memo-aponte-follows",f)}
+function ma38ToggleFollow(kind,val){
+  var f=ma38Follows(),list=kind==="cat"?f.cats:f.tags,i=list.indexOf(val);
+  if(i>-1)list.splice(i,1);else list.push(val);
+  ma38SaveFollows(f);return i===-1;
+}
+function ma38IsFollowing(kind,val){var f=ma38Follows();return (kind==="cat"?f.cats:f.tags).indexOf(val)>-1}
+function ma38ForYou(limit){
+  var f=ma38Follows(),seen={},out=[];
+  ma38Sorted().forEach(function(a){
+    if(seen[a.slug])return;
+    var hit=f.cats.indexOf(CATKEY[a.cat])>-1||(a.tags||[]).some(function(t){return f.tags.indexOf(t)>-1});
+    if(hit){seen[a.slug]=1;out.push(a)}
+  });
+  return out.slice(0,limit||8);
+}
+function ma38BriefingArts(){
+  var seen={},out=[];
+  ma38ForYou(20).concat(ma38Sorted().filter(function(a){return savedStories[a.slug]}))
+    .forEach(function(a){if(!seen[a.slug]){seen[a.slug]=1;out.push(a)}});
+  return out.slice(0,8);
+}
+function ma38BriefingText(){
+  var x=ma38(),arts=ma38BriefingArts();
+  if(!arts.length)return x.briefingHead+"\n"+x.briefingEmpty+"\n"+maShareUrlFor(state.lang,{type:"home"});
+  return x.briefingHead+"\n"+arts.map(function(a,i){
+    return (i+1)+". "+loc(a).title+"\n"+maShareUrlFor(state.lang,{type:"article",slug:a.slug});
+  }).join("\n")+"\n— Memo Aponte · memoaponte.com";
+}
+/* --- Pulso Memo: relojes en vivo + pulso de la edición + calor de nombres --- */
+var MA38_CITIES=[["Madrid","Europe/Madrid"],["Ciudad de México","America/Mexico_City"],["Bogotá","America/Bogota"],["Buenos Aires","America/Argentina/Buenos_Aires"]];
+function ma38TickClocks(){
+  var els=document.querySelectorAll("[data-ma38-clock]");
+  if(!els.length)return;
+  var now=new Date();
+  for(var i=0;i<els.length;i++){
+    try{
+      els[i].textContent=new Intl.DateTimeFormat(DATE_LOCALE[state.lang]||"es-ES",
+        {hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone:els[i].getAttribute("data-ma38-clock")}).format(now);
+    }catch(e){els[i].textContent="—"}
+  }
+}
+function ma38RenderPulso(){
+  var box=$("pulsoRail");if(!box)return;
+  var x=ma38(),latest=ma38LatestDate(),lt=latest.getTime();
+  var today=ARTICLES.filter(function(a){return ma38Date(a).getTime()===lt});
+  var byDay={};ARTICLES.forEach(function(a){var k=ma38Date(a).getTime();byDay[k]=(byDay[k]||0)+1});
+  var maxDay=1;Object.keys(byDay).forEach(function(k){if(byDay[k]>maxDay)maxDay=byDay[k]});
+  var pct=Math.round(today.length/maxDay*100);
+  var cats={};today.forEach(function(a){cats[a.cat]=1});
+  var heat=ma38Heat(6),topScore=heat.length?heat[0].n:1;
+  box.innerHTML='<h2 class="pulso-head"><span class="pulse" aria-hidden="true"></span>'+esc(x.pulso)+'</h2>'
+    +'<div class="pulso-clocks">'+MA38_CITIES.map(function(c){
+      return '<div class="pulso-clock"><small>'+esc(c[0])+'</small><strong data-ma38-clock="'+c[1]+'">--:--:--</strong></div>';
+    }).join("")+'</div>'
+    +'<div class="pulso-meter"><div class="pulso-meter-top"><strong>'+esc(x.editionPulse)+'</strong><span>'+today.length+' '+esc(x.notesToday)+'</span></div>'
+    +'<div class="pulso-bar" role="img" aria-label="'+esc(x.editionPulse)+': '+pct+'%"><i style="width:'+pct+'%"></i></div>'
+    +'<div class="pulso-stats"><span><b>'+Object.keys(cats).length+'</b> '+esc(x.catsActive)+'</span>'
+    +'<span><b>'+ARTICLES.length+'</b> '+esc(x.total)+'</span></div></div>'
+    +'<div class="pulso-heat"><h3>'+esc(x.heat)+' <span style="font-weight:700;letter-spacing:0;text-transform:none">· '+esc(x.heatSub)+'</span></h3>'+heat.map(function(h){
+      var on=ma38IsFollowing("tag",h.tag);
+      return '<div class="heat-row"><a class="heat-name" href="'+maHashFor(state.lang,{type:"tag",tag:h.tag})+'">'+esc(h.tag)+'</a>'
+        +'<span class="heat-bar" aria-hidden="true"><i style="width:'+Math.max(8,Math.round(h.n/topScore*100))+'%"></i></span>'
+        +'<span class="heat-n">'+h.n+'</span>'
+        +'<button type="button" class="follow-btn'+(on?" on":"")+'" data-ma38-follow-tag="'+esc(h.tag)+'" aria-pressed="'+on+'">'+esc(on?x.following:x.follow)+'</button></div>';
+    }).join("")+'</div>';
+  ma38TickClocks();ma38BindFollows(box);
+}
+function ma38BindFollows(root){
+  var scope=root||document;
+  var tags=scope.querySelectorAll("[data-ma38-follow-tag]");
+  for(var i=0;i<tags.length;i++)tags[i].onclick=function(){
+    ma38ToggleFollow("tag",this.getAttribute("data-ma38-follow-tag"));ma38RefreshPersonal();
+  };
+  var cats=scope.querySelectorAll("[data-ma38-follow-cat]");
+  for(var j=0;j<cats.length;j++)cats[j].onclick=function(){
+    ma38ToggleFollow("cat",this.getAttribute("data-ma38-follow-cat"));ma38RefreshPersonal();
+  };
+}
+function ma38RefreshPersonal(){ma38RenderPulso();ma38RenderParaTi()}
+/* --- Mi edición / Para ti / Mi briefing / pack sin conexión --- */
+var ma38Speaking=false;
+function ma38StopBriefing(){
+  if(window.speechSynthesis&&ma38Speaking)speechSynthesis.cancel();
+  ma38Speaking=false;
+  var b=$("briefingListen");if(b)b.textContent="▶ "+ma38().listenBriefing;
+}
+function ma38RenderParaTi(){
+  var box=$("paraTiSec");if(!box)return;
+  var x=ma38(),u=U(),f=ma38Follows();
+  var catChips=CATS.slice(1).map(function(c){
+    var on=f.cats.indexOf(c)>-1;
+    return '<button type="button" class="follow-chip'+(on?" on":"")+'" data-ma38-follow-cat="'+c+'" aria-pressed="'+on+'">'+esc(u.cats[c])+'</button>';
+  }).join("");
+  var nameChips=ma38Heat(10).map(function(h){
+    var on=f.tags.indexOf(h.tag)>-1;
+    return '<button type="button" class="follow-chip'+(on?" on":"")+'" data-ma38-follow-tag="'+esc(h.tag)+'" aria-pressed="'+on+'">'+esc(h.tag)+'</button>';
+  }).join("");
+  var arts=ma38ForYou(4);
+  var hasBriefing=ma38BriefingArts().length>0;
+  box.innerHTML='<div class="edicion"><div class="edicion-head"><h2>'+esc(x.myEdition)+' · '+esc(x.forYou)+'</h2>'
+    +'<p>'+esc(x.editionSub)+'</p>'
+    +'<div class="edicion-actions">'
+    +'<button type="button" class="edicion-btn solid" id="briefingCopy">⧉ '+esc(x.copyBriefing)+'</button>'
+    +'<a class="edicion-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(ma38BriefingText())+'">WhatsApp</a>'
+    +'<button type="button" class="edicion-btn" id="briefingListen">▶ '+esc(x.listenBriefing)+'</button>'
+    +'<button type="button" class="edicion-btn" id="offlinePack">⬇ '+esc(x.offlinePack)+'</button>'
+    +'</div></div>'
+    +'<div class="follow-picker"><span class="fp-label">'+esc(x.pickCats)+'</span>'+catChips+'</div>'
+    +'<div class="follow-picker"><span class="fp-label">'+esc(x.pickNames)+'</span>'+nameChips+'</div>'
+    +(arts.length?'<div class="para-ti-grid">'+arts.map(cardHTML).join("")+'</div>'
+      :'<p class="para-ti-empty">'+esc(x.forYouEmpty)+'</p>')
+    +'</div>';
+  ma38BindFollows(box);bindBookmarks();
+  var cp=$("briefingCopy");
+  if(cp)cp.onclick=function(){ma7Copy(ma38BriefingText(),hasBriefing?x.copied:x.briefingEmpty)};
+  var lb=$("briefingListen");
+  if(lb)lb.onclick=function(){
+    if(ma38Speaking){ma38StopBriefing();return}
+    if(!window.speechSynthesis)return;
+    var list=ma38BriefingArts();
+    if(!list.length){ma7Toast(x.briefingEmpty);return}
+    stopSpeech();if(typeof ma7StopDigest==="function")ma7StopDigest();
+    ma38Speaking=true;lb.textContent="■ "+x.stopBriefing;
+    var parts=[x.briefingHead+"."].concat(list.map(function(a){return loc(a).title+". "+loc(a).excerpt}));
+    parts.forEach(function(t,i){
+      var ut=new SpeechSynthesisUtterance(t);
+      ut.lang=SPEECH_LANG[state.lang]||"es-ES";ut.rate=1;
+      if(i===parts.length-1)ut.onend=function(){ma38Speaking=false;var b=$("briefingListen");if(b)b.textContent="▶ "+ma38().listenBriefing};
+      speechSynthesis.speak(ut);
+    });
+  };
+  var pk=$("offlinePack");
+  if(pk)pk.onclick=function(){ma38DownloadPack()};
+}
+function ma38DownloadPack(){
+  var x=ma38(),seen={},arts=[];
+  ma38BriefingArts().concat(ma38Sorted().slice(0,12)).forEach(function(a){
+    if(!seen[a.slug]&&arts.length<12){seen[a.slug]=1;arts.push(a)}
+  });
+  var dir=(U().dir==="rtl")?"rtl":"ltr";
+  var html='<!doctype html>\n<html lang="'+state.lang+'" dir="'+dir+'"><head><meta charset="utf-8">'
+    +'<meta name="viewport" content="width=device-width, initial-scale=1">'
+    +'<title>'+esc(x.offlinePack)+' — Memo Aponte</title>'
+    +'<style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:28px 20px;line-height:1.65;color:#171017}'
+    +'h1{font-size:1.9rem}h2{font-size:1.45rem;line-height:1.25;margin:34px 0 6px}h2 a{color:#171017;text-decoration:none}'
+    +'.meta{color:#6d6069;font-size:.88rem}.credit{color:#6d6069;font-size:.82rem}hr{border:0;border-top:3px solid #c8102e}'
+    +'footer{margin-top:40px;color:#6d6069;font-size:.9rem}</style></head><body>'
+    +'<h1>Memo Aponte · '+esc(x.offlinePack)+'</h1><hr>'
+    +arts.map(function(a){
+      var l=loc(a),url=maShareUrlFor(state.lang,{type:"article",slug:a.slug});
+      return '<article><h2><a href="'+url+'">'+esc(l.title)+'</a></h2>'
+        +'<p class="meta">'+esc(catName(a))+' · '+esc(metaLine(a))+'</p>'
+        +l.body.map(function(p){return "<p>"+esc(p)+"</p>"}).join("")
+        +'<p class="credit">'+esc(maCreditText(a))+'</p>'
+        +'<p><a href="'+url+'">'+url+'</a></p></article>';
+    }).join("")
+    +'<footer>Memo Aponte · <a href="https://memoaponte.com">memoaponte.com</a></footer></body></html>';
+  var blob=new Blob([html],{type:"text/html;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="memo-aponte-pack-"+state.lang+".html";
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+  ma7Toast(x.packReady);
+}
+/* --- Hilo de la historia + embed en cada nota --- */
+function ma38ThreadHTML(a){
+  var x=ma38(),tags=a.tags||[];
+  if(!tags.length)return "";
+  var primary=tags[0];
+  var items=ARTICLES.filter(function(o){
+    return (o.tags||[]).some(function(t){return t.toLowerCase()===String(primary).toLowerCase()});
+  }).sort(function(p,q){return ma38Date(p)-ma38Date(q)});
+  if(items.length<2)return "";
+  if(items.length>9){
+    var idx=items.indexOf(a);
+    var start=Math.max(0,Math.min(idx-4,items.length-9));
+    items=items.slice(start,start+9);
+  }
+  var on=ma38IsFollowing("tag",primary);
+  return '<section class="hilo" aria-label="'+esc(x.thread)+'"><h2>'+esc(x.thread)+'</h2>'
+    +'<p class="hilo-sub">'+esc(x.threadSub.replace("{tag}",primary))+'</p>'
+    +'<ol class="hilo-list">'+items.map(function(o){
+      var now=o.slug===a.slug;
+      var when="";
+      try{when=new Intl.DateTimeFormat(DATE_LOCALE[state.lang]||"es-ES",{day:"numeric",month:"long",year:"numeric"}).format(ma38Date(o))}catch(e){when=o.date||""}
+      return '<li class="hilo-item'+(now?" now":"")+'"><time datetime="'+ma38Date(o).toISOString().slice(0,10)+'">'+esc(when)+'</time>'
+        +'<a href="'+maHashFor(state.lang,{type:"article",slug:o.slug})+'"'+(now?' aria-current="page"':"")+'>'+esc(loc(o).title)+'</a>'
+        +(now?'<span class="hilo-here">'+esc(x.youAreHere)+'</span>':"")+'</li>';
+    }).join("")+'</ol>'
+    +'<div class="hilo-follow"><button type="button" class="follow-btn'+(on?" on":"")+'" data-ma38-follow-tag="'+esc(primary)+'" aria-pressed="'+on+'">'
+    +esc((on?x.unfollowTag:x.followTag).replace("{tag}",primary))+'</button></div></section>';
+}
+function ma38EmbedSnippet(a){
+  var l=loc(a),url=maShareUrlFor(state.lang,{type:"article",slug:a.slug});
+  return '<blockquote cite="'+url+'"><p><strong><a href="'+url+'">'+esc(l.title)+'</a></strong></p>'
+    +'<p>'+esc(l.excerpt)+'</p>'
+    +'<p>— <a href="'+url+'">Memo Aponte</a> · memoaponte.com</p></blockquote>';
+}
+var __ma38OpenArticle=openArticle;
+openArticle=function(slug){
+  __ma38OpenArticle(slug);
+  var a=bySlug(slug);if(!a)return;
+  var x=ma38(),body=$("articleBody");if(!body)return;
+  if(!body.querySelector(".hilo")){
+    var html=ma38ThreadHTML(a);
+    if(html){
+      var pn=body.querySelector(".prev-next");
+      if(pn)pn.insertAdjacentHTML("beforebegin",html);
+      else body.insertAdjacentHTML("beforeend",html);
+      ma38BindFollows(body);
+      var fb=body.querySelector(".hilo-follow [data-ma38-follow-tag]");
+      if(fb)fb.onclick=function(){
+        ma38ToggleFollow("tag",this.getAttribute("data-ma38-follow-tag"));
+        var on=ma38IsFollowing("tag",this.getAttribute("data-ma38-follow-tag"));
+        this.className="follow-btn"+(on?" on":"");this.setAttribute("aria-pressed",on);
+        this.textContent=(on?ma38().unfollowTag:ma38().followTag).replace("{tag}",this.getAttribute("data-ma38-follow-tag"));
+        ma38RenderPulso();ma38RenderParaTi();
+      };
+    }
+  }
+  if(!$("embedShareBtn")){
+    var host=body.querySelector(".share-row")||body.querySelector(".art-tools");
+    if(host){
+      host.insertAdjacentHTML("beforeend",'<button type="button" class="share-btn" id="embedShareBtn">&lt;/&gt; '+esc(x.embedShare)+'</button>');
+      $("embedShareBtn").onclick=function(){ma7Copy(ma38EmbedSnippet(a),x.copiedEmbed)};
+    }
+  }
+};
+/* --- Datos abiertos: permiso de uso + herramientas --- */
+var MA38_DATOS={
+es:{title:"Usa nuestros datos",sub:"Datos abiertos de Memo Aponte",h1:"Permiso para usar nuestro texto",p1:"El texto original de Memo Aponte —titulares, resúmenes y cuerpo de nuestras notas— puede usarse libremente, también con fines comerciales, bajo una licencia estilo Creative Commons CC BY 4.0: copia, adapta, traduce, cita y republica lo que necesites.",p2:"La única condición es la atribución: nombra a «Memo Aponte» y enlaza la nota original en memoaponte.com. Así tus lectores pueden llegar a la fuente y nosotros seguimos creciendo.",h2:"Lo que no incluye el permiso: las fotografías",p3:"Las fotos no forman parte de esta licencia. Cada imagen tiene su propio autor y su propia licencia, indicados en el crédito que acompaña a cada nota (la mayoría procede de Wikimedia Commons). Si quieres usar una foto, respeta la licencia de su crédito o pide permiso a su autor; no podemos ceder derechos que no son nuestros.",h3:"Herramientas para usar los datos",rss:"RSS de titulares",rssP:"El canal RSS con nuestras notas más recientes, listo para tu lector o tu web.",sitemap:"Mapa del sitio (sitemap)",sitemapP:"Todas nuestras URLs en los 8 idiomas, para buscadores y agregadores.",llms:"llms.txt para asistentes de IA",llmsP:"Resumen del sitio y de este permiso en texto plano, pensado para modelos de lenguaje y agentes.",widget:"Widget de titulares para tu web",widgetP:"Pega este código donde quieras y mostrarás nuestras últimas noticias con enlace a cada nota. Se actualiza solo.",json:"Titulares en JSON",jsonP:"Copia los titulares más recientes en formato JSON, con enlace y fecha, para tu app o tu análisis.",copy:"Copiar código",copyJson:"Copiar JSON",example:"Ejemplo de atribución",exampleP:"Así de simple: «Fuente: Memo Aponte» enlazando la nota original."},
+en:{title:"Use our data",sub:"Memo Aponte open data",h1:"Permission to use our text",p1:"Memo Aponte's original text — headlines, summaries and the body of our stories — may be used freely, including commercially, under a Creative Commons CC BY 4.0-style licence: copy, adapt, translate, quote and republish what you need.",p2:"The only condition is attribution: name “Memo Aponte” and link to the original story on memoaponte.com. That way your readers can reach the source and we keep growing.",h2:"What the permission does not cover: photographs",p3:"Photos are not part of this licence. Every image has its own author and licence, stated in the credit beside each story (most come from Wikimedia Commons). To use a photo, follow the licence in its credit or ask its author; we cannot grant rights that are not ours.",h3:"Tools to use the data",rss:"Headlines RSS",rssP:"The RSS feed with our latest stories, ready for your reader or your site.",sitemap:"Sitemap",sitemapP:"All our URLs in the 8 languages, for search engines and aggregators.",llms:"llms.txt for AI assistants",llmsP:"A plain-text summary of the site and this permission, made for language models and agents.",widget:"Headlines widget for your site",widgetP:"Paste this code anywhere and you will show our latest news with a link to each story. It updates itself.",json:"Headlines as JSON",jsonP:"Copy the latest headlines in JSON format, with link and date, for your app or analysis.",copy:"Copy code",copyJson:"Copy JSON",example:"Attribution example",exampleP:"As simple as this: “Source: Memo Aponte” linking to the original story."},
+ar:{title:"استخدم بياناتنا",sub:"بيانات Memo Aponte المفتوحة",h1:"إذن استخدام نصوصنا",p1:"يمكن استخدام نصوص Memo Aponte الأصلية — العناوين والملخصات ونص الأخبار — بحرية، حتى تجاريًا، بترخيص على نمط CC BY 4.0: انسخ وكيّف وترجم واقتبس وأعد النشر.",p2:"الشرط الوحيد هو النسبة: اذكر «Memo Aponte» وضع رابطًا إلى الخبر الأصلي في memoaponte.com.",h2:"ما لا يشمله الإذن: الصور",p3:"الصور ليست جزءًا من هذا الترخيص؛ لكل صورة مؤلفها وترخيصها المذكوران في نسبتها بجانب الخبر. لاستخدام صورة، التزم بترخيصها أو اطلب إذن مؤلفها.",h3:"أدوات استخدام البيانات",rss:"RSS للعناوين",rssP:"قناة RSS بأحدث أخبارنا، جاهزة لقارئك أو موقعك.",sitemap:"خريطة الموقع",sitemapP:"كل روابطنا باللغات الثماني، لمحركات البحث والمجمّعات.",llms:"llms.txt لمساعدي الذكاء الاصطناعي",llmsP:"ملخص نصي للموقع ولهذا الإذن، مصمم لنماذج اللغة والوكلاء.",widget:"ودجت العناوين لموقعك",widgetP:"الصق هذا الرمز أينما تريد لعرض أحدث أخبارنا مع رابط لكل خبر. يتحدث تلقائيًا.",json:"العناوين بصيغة JSON",jsonP:"انسخ أحدث العناوين بصيغة JSON مع الرابط والتاريخ، لتطبيقك أو تحليلك.",copy:"نسخ الرمز",copyJson:"نسخ JSON",example:"مثال على النسبة",exampleP:"بهذه البساطة: «المصدر: Memo Aponte» مع رابط إلى الخبر الأصلي."},
+zh:{title:"使用我们的数据",sub:"Memo Aponte 开放数据",h1:"使用我们文本的许可",p1:"Memo Aponte 的原创文本——标题、摘要和新闻正文——可以自由使用，包括商业用途，采用 CC BY 4.0 风格的许可：复制、改编、翻译、引用、转载皆可。",p2:"唯一条件是署名：注明「Memo Aponte」并链接到 memoaponte.com 上的原文。",h2:"许可不包含的内容：照片",p3:"照片不在此许可范围内。每张图片都有自己的作者和许可，标注在新闻旁的图片说明中。如需使用照片，请遵循其许可或向作者申请。",h3:"使用数据的工具",rss:"头条 RSS",rssP:"包含我们最新新闻的 RSS 订阅，可用于你的阅读器或网站。",sitemap:"站点地图",sitemapP:"我们 8 种语言的全部链接，供搜索引擎和聚合器使用。",llms:"面向 AI 助手的 llms.txt",llmsP:"本站及本许可的纯文本摘要，为语言模型和智能体而作。",widget:"为你的网站准备的头条小部件",widgetP:"把这段代码粘贴到任意位置，即可展示我们的最新新闻并链接到每条原文，自动更新。",json:"JSON 格式头条",jsonP:"复制最新头条的 JSON，含链接和日期，用于你的应用或分析。",copy:"复制代码",copyJson:"复制 JSON",example:"署名示例",exampleP:"就这么简单：「来源：Memo Aponte」，并链接到原文。"},
+ja:{title:"私たちのデータを使う",sub:"Memo Aponte オープンデータ",h1:"テキスト利用の許可",p1:"Memo Aponte のオリジナルテキスト（見出し、要約、記事本文）は、CC BY 4.0 スタイルのライセンスで、商用を含め自由に利用できます。コピー、翻案、翻訳、引用、再掲載が可能です。",p2:"条件は帰属表示のみ：「Memo Aponte」と明記し、memoaponte.com の元記事へリンクしてください。",h2:"許可に含まれないもの：写真",p3:"写真はこのライセンスに含まれません。各画像には作者とライセンスがあり、記事のクレジットに示されています。写真を使う場合はそのライセンスに従うか、作者に許可を求めてください。",h3:"データを使うためのツール",rss:"見出しRSS",rssP:"最新記事のRSSフィード。リーダーやあなたのサイトにどうぞ。",sitemap:"サイトマップ",sitemapP:"8言語すべてのURL。検索エンジンやアグリゲーター向け。",llms:"AIアシスタント向け llms.txt",llmsP:"サイトとこの許可のプレーンテキスト要約。言語モデルやエージェント向け。",widget:"あなたのサイト用見出しウィジェット",widgetP:"このコードを貼るだけで、最新ニュースを各記事へのリンク付きで表示できます。自動で更新されます。",json:"JSON形式の見出し",jsonP:"最新見出しをリンクと日付付きJSONでコピー。アプリや分析に。",copy:"コードをコピー",copyJson:"JSONをコピー",example:"帰属表示の例",exampleP:"こんなに簡単：「出典：Memo Aponte」と元記事へのリンク。"},
+ko:{title:"우리 데이터 사용하기",sub:"Memo Aponte 오픈 데이터",h1:"텍스트 사용 허가",p1:"Memo Aponte의 오리지널 텍스트(헤드라인, 요약, 기사 본문)는 CC BY 4.0 스타일 라이선스로 상업적 사용을 포함해 자유롭게 사용할 수 있습니다. 복사, 각색, 번역, 인용, 재게시 모두 가능합니다.",p2:"유일한 조건은 출처 표시입니다. ‘Memo Aponte’를 명시하고 memoaponte.com의 원문 기사로 링크하세요.",h2:"허가에 포함되지 않는 것: 사진",p3:"사진은 이 라이선스에 포함되지 않습니다. 각 이미지에는 저자와 라이선스가 있으며 기사 크레딧에 표시됩니다. 사진을 쓰려면 그 라이선스를 따르거나 저자에게 허가를 구하세요.",h3:"데이터 사용 도구",rss:"헤드라인 RSS",rssP:"최신 기사가 담긴 RSS 피드. 리더나 사이트에 바로 쓰세요.",sitemap:"사이트맵",sitemapP:"8개 언어의 모든 URL. 검색 엔진과 애그리게이터용.",llms:"AI 어시스턴트용 llms.txt",llmsP:"사이트와 이 허가의 일반 텍스트 요약. 언어 모델과 에이전트용.",widget:"사이트용 헤드라인 위젯",widgetP:"이 코드를 붙여 넣으면 최신 뉴스가 각 기사 링크와 함께 표시되고 자동으로 업데이트됩니다.",json:"JSON 헤드라인",jsonP:"최신 헤드라인을 링크와 날짜가 포함된 JSON으로 복사해 앱이나 분석에 쓰세요.",copy:"코드 복사",copyJson:"JSON 복사",example:"출처 표시 예시",exampleP:"이렇게 간단합니다. ‘출처: Memo Aponte’와 원문 링크."},
+fr:{title:"Utilisez nos données",sub:"Données ouvertes de Memo Aponte",h1:"Permission d'utiliser notre texte",p1:"Le texte original de Memo Aponte — titres, résumés et corps de nos articles — peut être utilisé librement, y compris à des fins commerciales, sous une licence de type Creative Commons CC BY 4.0 : copiez, adaptez, traduisez, citez et republiez.",p2:"La seule condition est l'attribution : nommez « Memo Aponte » et liez l'article original sur memoaponte.com.",h2:"Ce que la permission ne couvre pas : les photographies",p3:"Les photos ne font pas partie de cette licence. Chaque image a son auteur et sa licence, indiqués dans le crédit à côté de l'article. Pour utiliser une photo, suivez sa licence ou demandez à son auteur.",h3:"Outils pour utiliser les données",rss:"RSS des titres",rssP:"Le flux RSS de nos derniers articles, prêt pour votre lecteur ou votre site.",sitemap:"Plan du site (sitemap)",sitemapP:"Toutes nos URL dans les 8 langues, pour les moteurs de recherche et les agrégateurs.",llms:"llms.txt pour les assistants IA",llmsP:"Résumé en texte brut du site et de cette permission, pensé pour les modèles de langage et les agents.",widget:"Widget de titres pour votre site",widgetP:"Collez ce code où vous voulez : nos dernières nouvelles s'affichent avec un lien vers chaque article. Il se met à jour tout seul.",json:"Titres en JSON",jsonP:"Copiez les derniers titres en JSON, avec lien et date, pour votre app ou votre analyse.",copy:"Copier le code",copyJson:"Copier le JSON",example:"Exemple d'attribution",exampleP:"Aussi simple que : « Source : Memo Aponte » avec un lien vers l'article original."},
+ur:{title:"ہمارا ڈیٹا استعمال کریں",sub:"Memo Aponte کا کھلا ڈیٹا",h1:"ہمارا متن استعمال کرنے کی اجازت",p1:"Memo Aponte کا اصل متن — سرخیاں، خلاصے اور خبروں کا متن — CC BY 4.0 طرز کے لائسنس کے تحت آزادانہ استعمال کیا جا سکتا ہے، تجارتی مقصد کے لیے بھی: کاپی، تبدیلی، ترجمہ، اقتباس اور دوبارہ اشاعت سب جائز ہے۔",p2:"واحد شرط نسبت ہے: «Memo Aponte» کا نام لکھیں اور memoaponte.com پر اصل خبر کا لنک دیں۔",h2:"جو اجازت میں شامل نہیں: تصاویر",p3:"تصاویر اس لائسنس کا حصہ نہیں۔ ہر تصویر کا اپنا مصنف اور لائسنس ہے جو خبر کے ساتھ کریڈٹ میں لکھا ہے۔ تصویر استعمال کرنی ہو تو اس کے لائسنس کی پابندی کریں یا مصنف سے اجازت لیں۔",h3:"ڈیٹا استعمال کرنے کے اوزار",rss:"سرخیوں کا RSS",rssP:"ہماری تازہ خبروں کا RSS فیڈ، آپ کے ریڈر یا ویب سائٹ کے لیے تیار۔",sitemap:"سائٹ میپ",sitemapP:"8 زubaanoں میں ہمارے تمام لنک، سرچ انجن اور ایگریگیٹرز کے لیے۔",llms:"AI اسسٹنٹس کے لیے llms.txt",llmsP:"سائٹ اور اس اجازت کا سادہ متن خلاصہ، لینگویج ماڈلز اور ایجنٹس کے لیے۔",widget:"آپ کی ویب سائٹ کے لیے سرخیوں کا وِجٹ",widgetP:"یہ کوڈ جہاں چاہیں لگائیں، ہماری تازہ خبریں ہر خبر کے لنک کے ساتھ نظر آئیں گی اور خود بخود اپڈیٹ ہوں گی۔",json:"JSON میں سرخیاں",jsonP:"تازہ سرخیاں لنک اور تاریخ کے ساتھ JSON میں کاپی کریں، اپنی ایپ یا تجزیے کے لیے۔",copy:"کوڈ کاپی کریں",copyJson:"JSON کاپی کریں",example:"نسبت کی مثال",exampleP:"اتنا آسان: «ماخذ: Memo Aponte» اصل خبر کے لنک کے ساتھ۔"}
+};
+function ma38WidgetCode(){
+  return '<iframe src="https://memoaponte.com/#/'+state.lang+'/embed" title="Memo Aponte" width="100%" height="520" style="border:1px solid #e2e2e6;border-radius:6px" loading="lazy"></iframe>';
+}
+function ma38HeadlinesJSON(){
+  return JSON.stringify({
+    source:"Memo Aponte",site:"https://memoaponte.com",
+    license:"CC BY 4.0 (original text only; photos excluded)",
+    attribution:"Memo Aponte + link to the original story",
+    lang:state.lang,
+    headlines:ma38Sorted().slice(0,20).map(function(a){
+      return{title:loc(a).title,excerpt:loc(a).excerpt,category:a.cat,
+        date:ma38Date(a).toISOString().slice(0,10),tags:a.tags||[],
+        url:maShareUrlFor(state.lang,{type:"article",slug:a.slug})};
+    })
+  },null,2);
+}
+function ma38RenderDatos(){
+  var d=MA38_DATOS[state.lang]||MA38_DATOS.es,x=ma38(),u=U();
+  $("datosBody").innerHTML=
+    '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="'+maHashFor(state.lang,{type:"home"})+'">'
+    +esc(u.cats.inicio)+'</a><span aria-hidden="true">›</span><span aria-current="page">'+esc(d.title)+'</span></nav>'
+    +'<article class="article legal-page"><span class="kicker red">'+esc(d.sub)+'</span>'
+    +'<h1>'+esc(d.title)+'</h1>'
+    +'<div class="legal-body"><h2>'+esc(d.h1)+'</h2><p>'+esc(d.p1)+'</p><p>'+esc(d.p2)+'</p>'
+    +'<h2>'+esc(d.h2)+'</h2><p>'+esc(d.p3)+'</p>'
+    +'<h2>'+esc(d.example)+'</h2><p>'+esc(d.exampleP)+'</p>'
+    +'<h2>'+esc(d.h3)+'</h2></div>'
+    +'<div class="datos-tools">'
+    +'<div class="datos-tool"><h3>'+esc(d.rss)+'</h3><p>'+esc(d.rssP)+'</p><a class="datos-link" href="assets/feed.xml">memoaponte.com/assets/feed.xml</a></div>'
+    +'<div class="datos-tool"><h3>'+esc(d.sitemap)+'</h3><p>'+esc(d.sitemapP)+'</p><a class="datos-link" href="assets/sitemap.xml">memoaponte.com/sitemap.xml</a></div>'
+    +'<div class="datos-tool"><h3>'+esc(d.llms)+'</h3><p>'+esc(d.llmsP)+'</p><a class="datos-link" href="assets/llms.txt">memoaponte.com/assets/llms.txt</a></div>'
+    +'<div class="datos-tool"><h3>'+esc(d.json)+'</h3><p>'+esc(d.jsonP)+'</p><button type="button" class="datos-copy" id="datosJsonCopy">'+esc(d.copyJson)+'</button></div>'
+    +'<div class="datos-tool" style="grid-column:1/-1"><h3>'+esc(d.widget)+'</h3><p>'+esc(d.widgetP)+'</p>'
+    +'<code class="datos-code" id="datosWidgetCode">'+esc(ma38WidgetCode())+'</code>'
+    +'<button type="button" class="datos-copy" id="datosWidgetCopy">'+esc(d.copy)+'</button></div>'
+    +'</div></article>';
+  var wc=$("datosWidgetCopy");
+  if(wc)wc.onclick=function(){ma7Copy(ma38WidgetCode(),x.copiedEmbed)};
+  var jc=$("datosJsonCopy");
+  if(jc)jc.onclick=function(){ma7Copy(ma38HeadlinesJSON(),x.copied)};
+}
+function ma38ShowDatos(){
+  maView={type:"datos"};
+  var sb=$("stickyBar");if(sb)sb.className="sticky-bar";
+  document.body.classList.remove("embed-mode");
+  ma38RenderDatos();
+  $("homeView").style.display="none";$("catView").className="";$("articleView").className="";
+  $("legalView").className="";var av=$("adminView");if(av)av.className="";$("embedView").className="";
+  $("datosView").className="open";
+  var d=MA38_DATOS[state.lang]||MA38_DATOS.es;
+  document.title=d.title+" — Memo Aponte";
+  window.scrollTo({top:0,behavior:"instant"});
+}
+/* --- Embed: solo titulares, para webs de terceros --- */
+function ma38ShowEmbed(slug){
+  maView={type:"embed"};
+  var sb=$("stickyBar");if(sb)sb.className="sticky-bar";
+  var x=ma38();
+  var arts=slug&&bySlug(slug)?[bySlug(slug)]:ma38Sorted().slice(0,8);
+  $("embedBody").innerHTML='<div class="embed-box">'
+    +'<div class="embed-brand"><strong>Memo <em>Aponte</em></strong><span>'+esc(x.latest)+'</span></div>'
+    +arts.map(function(a){
+      var url=maShareUrlFor(state.lang,{type:"article",slug:a.slug});
+      return '<a class="embed-item" href="'+url+'" target="_blank" rel="noopener">'
+        +'<img src="'+a.img+'" alt="" width="96" height="72" loading="lazy" decoding="async" style="object-position:'+a.pos+'">'
+        +'<span><span class="cat">'+esc(catName(a))+'</span><h3>'+esc(loc(a).title)+'</h3>'
+        +'<span class="meta">'+esc(metaLine(a))+'</span></span></a>';
+    }).join("")
+    +'<div class="embed-foot">'+esc(x.poweredBy)+' <a href="https://memoaponte.com" target="_blank" rel="noopener">Memo Aponte · memoaponte.com</a></div>'
+    +'</div>';
+  document.body.classList.add("embed-mode");
+  $("homeView").style.display="none";$("catView").className="";$("articleView").className="";
+  $("legalView").className="";var av=$("adminView");if(av)av.className="";$("datosView").className="";
+  $("embedView").className="open";
+  document.title="Memo Aponte — "+x.latest;
+  window.scrollTo({top:0,behavior:"instant"});
+}
+/* --- Rutas #datos / #open-data / #embed y enlaces de pie --- */
+var __ma38PathFor=maPathFor;
+maPathFor=function(v){
+  if(v&&v.type==="datos")return "/datos";
+  if(v&&v.type==="embed")return "/embed";
+  return __ma38PathFor(v);
+};
+function ma38ParseSpecial(){
+  var h=(location.hash||"").replace(/^#/,"");
+  var parts=h.split("/").filter(function(p){return p!==""});
+  var lang=null;
+  if(parts.length&&MA_LANGS.indexOf(parts[0])>-1)lang=parts.shift();
+  if(parts.length===1&&(parts[0]==="datos"||parts[0]==="open-data"))return{lang:lang,type:"datos"};
+  if(parts.length>=1&&parts[0]==="embed")return{lang:lang,type:"embed",slug:parts[1]?decodeURIComponent(parts[1]):null};
+  return null;
+}
+var __ma38Route=route;
+route=function(){
+  var sp=ma38ParseSpecial();
+  if(sp){
+    stopSpeech();ma38StopBriefing();
+    if(sp.lang&&sp.lang!==state.lang&&UI[sp.lang]){
+      state.lang=sp.lang;
+      try{history.replaceState(null,"",maHashFor(sp.lang,sp))}catch(e){}
+      renderAll();return;
+    }
+    if(sp.type==="datos")ma38ShowDatos();else ma38ShowEmbed(sp.slug);
+    return;
+  }
+  document.body.classList.remove("embed-mode");
+  var dv=$("datosView");if(dv)dv.className="";
+  var ev=$("embedView");if(ev)ev.className="";
+  __ma38Route();
+};
+var MA38_FOOT={
+es:"Nuestro texto es libre: úsalo con atribución a Memo Aponte y enlace a la nota original (CC BY 4.0). Las fotos conservan su propio crédito y licencia; los demás derechos se reservan salvo lo aquí permitido.",
+en:"Our text is free to use: credit Memo Aponte and link the original story (CC BY 4.0). Photos keep their own credit and licence; all other rights are reserved except as permitted here.",
+ar:"نصوصنا حرة: استخدمها مع نسبة Memo Aponte ورابط إلى الخبر الأصلي (CC BY 4.0). الصور تحتفظ بنسبتها وترخيصها.",
+zh:"我们的文本可自由使用：注明 Memo Aponte 并链接原文（CC BY 4.0）。照片保留其自身的署名与许可。",
+ja:"私たちのテキストは自由に使えます。Memo Aponte の帰属表示と元記事へのリンクを（CC BY 4.0）。写真には各自のクレジットとライセンスがあります。",
+ko:"우리 텍스트는 자유롭게 사용할 수 있습니다. Memo Aponte 출처 표시와 원문 링크를 남기세요(CC BY 4.0). 사진은 각자의 크레딧과 라이선스를 따릅니다.",
+fr:"Notre texte est libre : créditez Memo Aponte et liez l'article original (CC BY 4.0). Les photos gardent leur crédit et leur licence.",
+ur:"ہمارا متن آزاد ہے: Memo Aponte کی نسبت اور اصل خبر کے لنک کے ساتھ استعمال کریں (CC BY 4.0)۔ تصاویر کا اپنا کریڈٹ اور لائسنس برقرار ہے۔"
+};
+var __ma38RenderNav=renderNav;
+renderNav=function(){
+  __ma38RenderNav();
+  var fl=$("footLegal");
+  if(fl&&!fl.querySelector("[data-ma38-datos]")){
+    fl.insertAdjacentHTML("beforeend",'<a href="'+maHashFor(state.lang,{type:"datos"})+'" data-ma38-datos="1">'+esc(ma38().openData)+'</a>');
+  }
+  var fp=$("footPermission");
+  if(fp)fp.innerHTML=esc(MA38_FOOT[state.lang]||MA38_FOOT.es)
+    +' <a href="'+maHashFor(state.lang,{type:"datos"})+'">'+esc(ma38().openData)+' →</a>';
+};
+var __ma38RenderStatic=renderStatic;
+renderStatic=function(){
+  __ma38RenderStatic();
+  ma38RenderPulso();ma38RenderParaTi();
+  if(maView&&maView.type==="datos")ma38RenderDatos();
+  if(maView&&maView.type==="embed")ma38ShowEmbed(null);
+};
+/* Permiso también en los Términos de uso (una línea, 8 idiomas) */
+(function(){
+  MA_LANGS.forEach(function(l){
+    var t=LEGAL[l]&&LEGAL[l].terminos;
+    if(t&&t.b.indexOf("CC BY 4.0")===-1){
+      t.b+="<p>"+esc(MA38_FOOT[l]||MA38_FOOT.es)+"</p>";
+    }
+  });
+})();
+setInterval(ma38TickClocks,1000);
 
 renderAll();
 </script>
