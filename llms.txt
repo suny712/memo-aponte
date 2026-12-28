@@ -54,3 +54,9 @@ Full terms: https://memoaponte.com/#/es/datos
 - Terms of use: https://memoaponte.com/es/pagina/terminos/
 - Contact: https://memoaponte.com/es/pagina/contacto/
 - YouTube: https://www.youtube.com/@memoapont
+
+- Latest-news timeline, topic hubs with follow-topic (device-only), newsroom
+  and editorial-standards page, native share/print and on-device new-story
+  alerts: https://memoaponte.com/#/es/temas and
+  https://memoaponte.com/#/es/redaccion
+- News sitemap (last 48 hours): https://memoaponte.com/news-sitemap.xml
