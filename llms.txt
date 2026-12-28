@@ -31,6 +31,13 @@ Full terms: https://memoaponte.com/#/es/datos
 - Embeddable headlines widget: https://memoaponte.com/#/es/embed
   (replace "es" with en, ar, zh, ja, ko, fr or ur for other languages)
 
+## Interactive features
+
+- Section quiz, archive explorer by publication date, reading-time playlists
+  and personal collections (stored only on the visitor's device), plus
+  article reactions, share-format copy buttons and reading-comfort controls
+  (line spacing, contrast, voice speed): https://memoaponte.com/es/
+
 ## Sections
 
 - Home / Inicio: https://memoaponte.com/es/

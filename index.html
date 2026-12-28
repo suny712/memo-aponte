@@ -1358,6 +1358,62 @@ body.embed-mode{padding-bottom:0!important}
   .mast-actions .saved-btn{width:auto;padding:0 6px}
 }
 @media print{#ma58Sec,.ma58-keys-back{display:none!important}}
+
+/* ===== Memo features batch 2 (28 dic 2026) ===== */
+.ma2-sec{margin:26px auto 6px}
+.ma2-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.ma2-head h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin:0;text-transform:uppercase;letter-spacing:.01em}
+.ma2-head h2 em{font-style:normal;color:var(--red)}
+.ma2-head p{color:var(--muted);margin:0;font-size:.95rem}
+.ma2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ma2-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--surface);min-width:0}
+.ma2-card h3{margin:0 0 4px;font-size:1.25rem;text-transform:uppercase}
+.ma2-card h3 em{font-style:normal;color:var(--red)}
+.ma2-sub{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.ma2-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:999px;padding:7px 13px;margin:0 6px 8px 0;cursor:pointer;font:inherit;font-size:.9rem;font-weight:600}
+.ma2-chip:hover{border-color:var(--red)}
+.ma2-chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.ma2-chip small{opacity:.75;font-weight:500}
+.ma2-btn{display:inline-block;border:0;background:var(--red);color:#fff;border-radius:999px;padding:9px 18px;cursor:pointer;font:inherit;font-weight:700;font-size:.92rem;text-decoration:none}
+.ma2-btn.ghost{background:var(--bg2);color:var(--ink);border:1px solid var(--line)}
+.ma2-q{font-size:1.08rem;font-weight:700;line-height:1.45;margin:0 0 14px}
+.ma2-opt{display:block;width:100%;text-align:start;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:12px;padding:11px 14px;margin:0 0 8px;cursor:pointer;font:inherit;font-weight:600}
+.ma2-opt:hover{border-color:var(--red)}
+.ma2-opt.good{background:#0a7d4f;border-color:#0a7d4f;color:#fff}
+.ma2-opt.bad{background:var(--red);border-color:var(--red);color:#fff}
+.ma2-opt:disabled{cursor:default;opacity:.92}
+.ma2-score{font-size:.9rem;color:var(--muted);margin:0 0 12px}
+.ma2-score strong{color:var(--ink)}
+.ma2-list{list-style:none;margin:10px 0 0;padding:0}
+.ma2-list li{border-top:1px solid var(--line)}
+.ma2-list a{display:flex;gap:12px;align-items:center;padding:10px 2px;text-decoration:none;color:var(--ink)}
+.ma2-list img{width:74px;height:52px;object-fit:cover;border-radius:10px;flex:none}
+.ma2-list .t{font-weight:650;line-height:1.35;font-size:.96rem}
+.ma2-list .m{color:var(--muted);font-size:.82rem;display:block;margin-top:2px}
+.ma2-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem}
+.ma2-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ma2-input,.ma2-select{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:9px 14px;font:inherit;font-size:.92rem;max-width:100%}
+.ma2-input{flex:1;min-width:140px}
+.ma2-folder{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px;background:var(--bg2)}
+.ma2-folder-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ma2-folder-head strong{font-size:1rem}
+.ma2-folder-head .sp{flex:1}
+.ma2-mini{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600}
+.ma2-empty{color:var(--muted);font-size:.92rem;margin:6px 0 0}
+.ma2-art{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:20px;margin:28px 0 8px}
+.ma2-art h3{margin:0 0 4px;text-transform:uppercase;font-size:1.15rem}
+.ma2-art h3 em{font-style:normal;color:var(--red)}
+.ma2-react{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.ma2-react button{border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;font-size:.92rem;font-weight:600}
+.ma2-react button.on{background:var(--red);border-color:var(--red);color:#fff}
+.ma2-status{font-size:.9rem;color:var(--teal);min-height:1.3em;margin:8px 0 0;font-weight:600}
+.ma2-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.ma2-tools label{font-size:.9rem;color:var(--muted);font-weight:600}
+html.ma-hc{--bg:#fff;--bg2:#fff;--surface:#fff;--ink:#000;--muted:#222;--line:#555;--ad-bg:#fff}
+html.ma-hc[data-theme="dark"]{--bg:#000;--bg2:#000;--surface:#0a0a0a;--ink:#fff;--muted:#eee;--line:#999;--ad-bg:#000}
+@media (prefers-color-scheme:dark){html.ma-hc:not([data-theme="light"]){--bg:#000;--bg2:#000;--surface:#0a0a0a;--ink:#fff;--muted:#eee;--line:#999;--ad-bg:#000}}
+html.ma-lh .article .body p,html.ma-lh .article .deck{line-height:2.05}
+@media(max-width:760px){.ma2-grid{grid-template-columns:minmax(0,1fr)}.ma2-card{padding:16px}.ma2-list img{width:62px;height:46px}}
 </style>
 </head>
 <body>
@@ -1428,6 +1484,8 @@ body.embed-mode{padding-bottom:0!important}
     <div><h2 class="rail-head" id="heroSideHead"></h2><div class="hero-side" id="heroSide"></div></div>
     <aside id="pulsoRail" aria-label="Pulso Memo"></aside>
   </div></div>
+
+  <section class="wrap ma2-sec" id="maF2Sec" aria-label="Memo Aponte"></section>
 
   <section class="wrap" id="ma58Sec" aria-label="Memo Aponte"></section>
 
@@ -4829,7 +4887,7 @@ maUpdateSEO=function(v,title,desc,img,type,article){
         "caption":article.credit||loc(article).title}];
       g.author={"@type":"Organization","name":"Redacción Memo Aponte","url":maOrigin()+"/"+state.lang+"/"};
       g.publisher={"@type":"NewsMediaOrganization","name":"Memo Aponte","url":maOrigin()+"/"+state.lang+"/",
-        "logo":{"@type":"ImageObject","url":maAbsImg("assets/extra-cabf379f0a74.png"),"width":512,"height":512}};
+        "logo":{"@type":"ImageObject","url":maAbsImg("assets/icon-512.png"),"width":512,"height":512}};
       g.isPartOf={"@type":"WebSite","name":"Memo Aponte","url":maOrigin()+"/"+state.lang+"/"};
       changed=true;
     }
@@ -8194,6 +8252,251 @@ renderAll();
   }
  ]
 }
+</script>
+<script>
+
+/* ===== Memo features batch 2 (28 dic 2026): quiz, archivo por fecha, playlists de lectura,
+   colecciones, reacciones+copia para compartir, confort de lectura/TTS. Datos reales del sitio
+   o del dispositivo del visitante (etiquetado); sin cifras de audiencia inventadas. ===== */
+(function(){
+"use strict";
+var L={
+es:{head:"Juega, explora <em>y lee a tu ritmo</em>",headSub:"Seis herramientas nuevas con las historias reales de Memo Aponte.",quiz:"¿De qué <em>sección</em> es?",quizSub:"Lee el titular y adivina su sección. Tu marcador se guarda solo en tu dispositivo.",score:"Aciertos",of:"de",streak:"Racha",next:"Siguiente titular",correct:"¡Correcto!",wrong:"No: era",readIt:"Leer la historia",arch:"En este <em>día</em>",archSub:"Explora el archivo real por fecha de publicación.",stories:"historias",more:"Ver todas",less:"Ver menos",play:"Playlist de <em>lectura</em>",playSub:"Una cola de historias reales que suma el tiempo que elijas, según su tiempo de lectura.",min:"min",total:"Total real",start:"Empezar a leer",deep:"Lecturas a fondo (4 min)",coll:"Mis <em>colecciones</em>",collSub:"Carpetas guardadas solo en tu dispositivo. Añade historias desde cada artículo.",collPh:"Nombre de la carpeta…",create:"Crear",collEmpty:"Todavía no tienes colecciones. Crea la primera arriba.",open:"Abrir",close:"Cerrar",del:"Borrar",emptyFolder:"Carpeta vacía: abre una historia y añádela aquí.",artHead:"Tu <em>reacción</em> y compartir",artSub:"Tu reacción se guarda solo en tu dispositivo; no es un contador público.",react:["Me encanta","Impactante","Sorpresa","Triste","Aplauso"],reactSaved:"Guardado en tu dispositivo.",copyFor:"Copiar para",copied:"Copiado. Pégalo donde quieras.",addTo:"Añadir a colección",added:"Añadida a",choose:"Elige carpeta…",comfort:"Confort de <em>lectura</em>",spacing:"Interlineado amplio",contrast:"Contraste alto",speed:"Velocidad de voz",voice:"Voz",listenSpeed:"Escuchar a esta velocidad",stop:"Detener",futbol:"Fútbol",device:"Solo en tu dispositivo"},
+en:{head:"Play, explore <em>and read your way</em>",headSub:"Six new tools built on Memo Aponte's real stories.",quiz:"Which <em>section</em> is it?",quizSub:"Read the headline and guess its section. Your score is stored only on your device.",score:"Correct",of:"of",streak:"Streak",next:"Next headline",correct:"Correct!",wrong:"No: it was",readIt:"Read the story",arch:"On this <em>day</em>",archSub:"Explore the real archive by publication date.",stories:"stories",more:"Show all",less:"Show less",play:"Reading <em>playlist</em>",playSub:"A queue of real stories adding up to the time you choose, by their reading time.",min:"min",total:"Real total",start:"Start reading",deep:"Deep reads (4 min)",coll:"My <em>collections</em>",collSub:"Folders stored only on your device. Add stories from each article.",collPh:"Folder name…",create:"Create",collEmpty:"No collections yet. Create your first above.",open:"Open",close:"Close",del:"Delete",emptyFolder:"Empty folder: open a story and add it here.",artHead:"Your <em>reaction</em> and sharing",artSub:"Your reaction is stored only on your device; it is not a public counter.",react:["Love it","Wow","Surprise","Sad","Applause"],reactSaved:"Saved on your device.",copyFor:"Copy for",copied:"Copied. Paste it anywhere.",addTo:"Add to collection",added:"Added to",choose:"Choose folder…",comfort:"Reading <em>comfort</em>",spacing:"Wide line spacing",contrast:"High contrast",speed:"Voice speed",voice:"Voice",listenSpeed:"Listen at this speed",stop:"Stop",futbol:"Football",device:"Only on your device"},
+ar:{head:"العب واستكشف <em>واقرأ على إيقاعك</em>",headSub:"ست أدوات جديدة مبنية على قصص ميمو أبونتي الحقيقية.",quiz:"في أي <em>قسم</em>؟",quizSub:"اقرأ العنوان وخمّن قسمه. تُحفظ نتيجتك على جهازك فقط.",score:"إجابات صحيحة",of:"من",streak:"سلسلة",next:"العنوان التالي",correct:"صحيح!",wrong:"لا: كان",readIt:"اقرأ القصة",arch:"في هذا <em>اليوم</em>",archSub:"استكشف الأرشيف الحقيقي حسب تاريخ النشر.",stories:"قصة",more:"عرض الكل",less:"عرض أقل",play:"قائمة <em>قراءة</em>",playSub:"قائمة قصص حقيقية مجموعها الوقت الذي تختاره حسب وقت قراءتها.",min:"دقيقة",total:"المجموع الحقيقي",start:"ابدأ القراءة",deep:"قراءات معمّقة (4 دقائق)",coll:"<em>مجموعاتي</em>",collSub:"مجلدات محفوظة على جهازك فقط. أضف القصص من كل مقال.",collPh:"اسم المجلد…",create:"إنشاء",collEmpty:"لا مجموعات بعد. أنشئ الأولى أعلاه.",open:"فتح",close:"إغلاق",del:"حذف",emptyFolder:"مجلد فارغ: افتح قصة وأضفها هنا.",artHead:"<em>تفاعلك</em> والمشاركة",artSub:"يُحفظ تفاعلك على جهازك فقط؛ ليس عدّادًا عامًا.",react:["أحبّه","مذهل","مفاجأة","حزين","تصفيق"],reactSaved:"حُفظ على جهازك.",copyFor:"نسخ لـ",copied:"تم النسخ. الصقه أينما تريد.",addTo:"إضافة إلى مجموعة",added:"أُضيفت إلى",choose:"اختر مجلدًا…",comfort:"راحة <em>القراءة</em>",spacing:"تباعد أسطر واسع",contrast:"تباين عالٍ",speed:"سرعة الصوت",voice:"الصوت",listenSpeed:"استمع بهذه السرعة",stop:"إيقاف",futbol:"كرة القدم",device:"على جهازك فقط"},
+zh:{head:"玩一玩、探索，<em>按你的节奏读</em>",headSub:"六个新工具，基于 Memo Aponte 的真实故事。",quiz:"它属于哪个<em>栏目</em>？",quizSub:"读标题，猜它的栏目。分数只保存在你的设备上。",score:"答对",of:"/",streak:"连对",next:"下一条标题",correct:"答对了！",wrong:"不对：是",readIt:"阅读故事",arch:"<em>这一天</em>",archSub:"按发布日期探索真实档案。",stories:"篇故事",more:"查看全部",less:"收起",play:"阅读<em>播放列表</em>",playSub:"按阅读时长拼成的真实故事队列，总时长由你选。",min:"分钟",total:"实际总时长",start:"开始阅读",deep:"深度阅读（4 分钟）",coll:"我的<em>收藏夹</em>",collSub:"文件夹只保存在你的设备上。在每篇文章中添加故事。",collPh:"文件夹名称…",create:"创建",collEmpty:"还没有收藏夹。在上方创建第一个。",open:"打开",close:"关闭",del:"删除",emptyFolder:"空文件夹：打开一篇故事并添加到这里。",artHead:"你的<em>反应</em>与分享",artSub:"你的反应只保存在你的设备上，不是公开计数。",react:["喜欢","震撼","惊讶","难过","鼓掌"],reactSaved:"已保存在你的设备上。",copyFor:"复制到",copied:"已复制。粘贴到任何地方。",addTo:"添加到收藏夹",added:"已添加到",choose:"选择文件夹…",comfort:"阅读<em>舒适度</em>",spacing:"宽行距",contrast:"高对比度",speed:"语音速度",voice:"声音",listenSpeed:"以此速度收听",stop:"停止",futbol:"足球",device:"仅在你的设备上"},
+ja:{head:"遊んで、探して、<em>自分のペースで読む</em>",headSub:"Memo Aponte の実際の記事で作った6つの新ツール。",quiz:"どの<em>セクション</em>？",quizSub:"見出しを読んでセクションを当てよう。スコアはあなたの端末だけに保存されます。",score:"正解",of:"/",streak:"連続正解",next:"次の見出し",correct:"正解！",wrong:"不正解：正しくは",readIt:"記事を読む",arch:"<em>この日</em>の記事",archSub:"公開日ごとに実際のアーカイブを探そう。",stories:"件の記事",more:"すべて表示",less:"閉じる",play:"読書<em>プレイリスト</em>",playSub:"読了時間で合計が選んだ時間になる実際の記事キュー。",min:"分",total:"実際の合計",start:"読み始める",deep:"じっくり読む（4分）",coll:"マイ<em>コレクション</em>",collSub:"フォルダはあなたの端末だけに保存。各記事から追加できます。",collPh:"フォルダ名…",create:"作成",collEmpty:"まだコレクションがありません。上で作成しましょう。",open:"開く",close:"閉じる",del:"削除",emptyFolder:"空のフォルダ：記事を開いてここに追加しましょう。",artHead:"あなたの<em>リアクション</em>とシェア",artSub:"リアクションはあなたの端末だけに保存され、公開カウンターではありません。",react:["大好き","すごい","驚き","悲しい","拍手"],reactSaved:"端末に保存しました。",copyFor:"コピー先",copied:"コピーしました。どこにでも貼り付けられます。",addTo:"コレクションに追加",added:"追加先：",choose:"フォルダを選択…",comfort:"読みやすさ<em>設定</em>",spacing:"行間を広く",contrast:"高コントラスト",speed:"音声速度",voice:"音声",listenSpeed:"この速度で聴く",stop:"停止",futbol:"サッカー",device:"あなたの端末だけ"},
+ko:{head:"놀고, 탐색하고, <em>내 속도로 읽기</em>",headSub:"Memo Aponte의 실제 기사로 만든 여섯 가지 새 도구.",quiz:"어느 <em>섹션</em>일까요?",quizSub:"헤드라인을 읽고 섹션을 맞혀 보세요. 점수는 기기에만 저장됩니다.",score:"정답",of:"/",streak:"연속 정답",next:"다음 헤드라인",correct:"정답!",wrong:"아니요: 정답은",readIt:"기사 읽기",arch:"<em>이날</em>의 기사",archSub:"게시 날짜별로 실제 아카이브를 탐색하세요.",stories:"개 기사",more:"모두 보기",less:"접기",play:"읽기 <em>플레이리스트</em>",playSub:"읽기 시간 합계가 선택한 시간이 되는 실제 기사 대기열.",min:"분",total:"실제 합계",start:"읽기 시작",deep:"깊이 읽기 (4분)",coll:"내 <em>컬렉션</em>",collSub:"폴더는 기기에만 저장됩니다. 각 기사에서 추가하세요.",collPh:"폴더 이름…",create:"만들기",collEmpty:"아직 컬렉션이 없습니다. 위에서 첫 폴더를 만드세요.",open:"열기",close:"닫기",del:"삭제",emptyFolder:"빈 폴더: 기사를 열어 여기에 추가하세요.",artHead:"내 <em>반응</em>과 공유",artSub:"반응은 기기에만 저장되며 공개 카운터가 아닙니다.",react:["좋아요","대박","놀람","슬픔","박수"],reactSaved:"기기에 저장됐습니다.",copyFor:"복사 대상",copied:"복사됐습니다. 어디든 붙여넣으세요.",addTo:"컬렉션에 추가",added:"추가됨:",choose:"폴더 선택…",comfort:"읽기 <em>편안함</em>",spacing:"넓은 줄 간격",contrast:"고대비",speed:"음성 속도",voice:"음성",listenSpeed:"이 속도로 듣기",stop:"중지",futbol:"축구",device:"내 기기에만"},
+fr:{head:"Jouez, explorez <em>et lisez à votre rythme</em>",headSub:"Six nouveaux outils bâtis sur les vraies histoires de Memo Aponte.",quiz:"Dans quelle <em>rubrique</em> ?",quizSub:"Lisez le titre et devinez sa rubrique. Votre score reste sur votre appareil.",score:"Bonnes réponses",of:"sur",streak:"Série",next:"Titre suivant",correct:"Correct !",wrong:"Non : c'était",readIt:"Lire l'histoire",arch:"<em>Ce jour-là</em>",archSub:"Explorez les vraies archives par date de publication.",stories:"histoires",more:"Tout afficher",less:"Réduire",play:"Playlist de <em>lecture</em>",playSub:"Une file d'histoires réelles totalisant le temps choisi, selon leur temps de lecture.",min:"min",total:"Total réel",start:"Commencer à lire",deep:"Lectures approfondies (4 min)",coll:"Mes <em>collections</em>",collSub:"Dossiers gardés sur votre appareil uniquement. Ajoutez des histoires depuis chaque article.",collPh:"Nom du dossier…",create:"Créer",collEmpty:"Pas encore de collection. Créez la première ci-dessus.",open:"Ouvrir",close:"Fermer",del:"Supprimer",emptyFolder:"Dossier vide : ouvrez une histoire et ajoutez-la ici.",artHead:"Votre <em>réaction</em> et partage",artSub:"Votre réaction reste sur votre appareil ; ce n'est pas un compteur public.",react:["J'adore","Impressionnant","Surprise","Triste","Applaudissements"],reactSaved:"Enregistré sur votre appareil.",copyFor:"Copier pour",copied:"Copié. Collez-le où vous voulez.",addTo:"Ajouter à une collection",added:"Ajoutée à",choose:"Choisissez un dossier…",comfort:"Confort de <em>lecture</em>",spacing:"Interligne large",contrast:"Contraste élevé",speed:"Vitesse de la voix",voice:"Voix",listenSpeed:"Écouter à cette vitesse",stop:"Arrêter",futbol:"Football",device:"Sur votre appareil uniquement"},
+ur:{head:"کھیلیں، دیکھیں <em>اور اپنی رفتار سے پڑھیں</em>",headSub:"میمو اپونتے کی اصل کہانیوں پر بنے چھ نئے ٹولز۔",quiz:"یہ کس <em>حصے</em> میں ہے؟",quizSub:"سرخی پڑھیں اور اس کا حصہ بوجھیں۔ آپ کا اسکور صرف آپ کے آلے پر محفوظ ہوتا ہے۔",score:"درست جواب",of:"میں سے",streak:"مسلسل درست",next:"اگلی سرخی",correct:"درست!",wrong:"نہیں: یہ تھا",readIt:"کہانی پڑھیں",arch:"<em>اس دن</em>",archSub:"اشاعت کی تاریخ کے مطابق اصل آرکائیو دیکھیں۔",stories:"کہانیاں",more:"سب دیکھیں",less:"کم دیکھیں",play:"مطالعہ <em>پلے لسٹ</em>",playSub:"اصل کہانیوں کی قطار جن کا مجموعہ آپ کے منتخب وقت کے برابر ہو، پڑھنے کے وقت کے مطابق۔",min:"منٹ",total:"اصل مجموعہ",start:"پڑھنا شروع کریں",deep:"گہرے مطالعے (4 منٹ)",coll:"میری <em>کلیکشنز</em>",collSub:"فولڈر صرف آپ کے آلے پر محفوظ ہوتے ہیں۔ ہر مضمون سے کہانیاں شامل کریں۔",collPh:"فولڈر کا نام…",create:"بنائیں",collEmpty:"ابھی کوئی کلیکشن نہیں۔ اوپر پہلی بنائیں۔",open:"کھولیں",close:"بند کریں",del:"حذف کریں",emptyFolder:"خالی فولڈر: کوئی کہانی کھول کر یہاں شامل کریں۔",artHead:"آپ کا <em>ردعمل</em> اور شیئر",artSub:"آپ کا ردعمل صرف آپ کے آلے پر محفوظ ہوتا ہے؛ یہ عوامی گنتی نہیں۔",react:["پسند آیا","زبردست","حیرت","اداس","تالیاں"],reactSaved:"آپ کے آلے پر محفوظ ہو گیا۔",copyFor:"کاپی برائے",copied:"کاپی ہو گیا۔ کہیں بھی چسپاں کریں۔",addTo:"کلیکشن میں شامل کریں",added:"شامل ہو گئی:",choose:"فولڈر منتخب کریں…",comfort:"مطالعہ <em>آرام</em>",spacing:"وسیع سطر فاصلہ",contrast:"زیادہ تضاد",speed:"آواز کی رفتار",voice:"آواز",listenSpeed:"اس رفتار سے سنیں",stop:"روکیں",futbol:"فٹ بال",device:"صرف آپ کے آلے پر"}
+};
+function t(){return L[state.lang]||L.es}
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var CATMAP={"Famosos":"famosos","Cine":"cine","Música":"musica","Televisión":"tv","Deportes":"deportes","Fútbol":"futbol","Football":"futbol","كرة القدم":"futbol","足球":"futbol","サッカー":"futbol","축구":"futbol","فٹ بال":"futbol"};
+function catKey(a){return CATMAP[a.cat]||"famosos"}
+function catLabel(k){return k==="futbol"?t().futbol:(U().cats[k]||k)}
+function dayOf(a){var m=/^(\d{1,2})/.exec(a.date||"");return m?parseInt(m[1],10):0}
+function shuffle(x){x=x.slice();for(var i=x.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),tmp=x[i];x[i]=x[j];x[j]=tmp}return x}
+function artLink(a){return maHashFor(state.lang,{type:"article",slug:a.slug})}
+function listHTML(arts,numbered){
+ return '<ul class="ma2-list">'+arts.map(function(a,i){
+  return '<li><a href="'+artLink(a)+'">'+(numbered?'<span class="ma2-num">'+(i+1)+'</span>':'<img src="'+a.img+'" alt="" loading="lazy" decoding="async">')
+   +'<span><span class="t">'+esc(loc(a).title)+'</span><span class="m">'+esc(catLabel(catKey(a)))+' · '+readMin(a)+' '+t().min+' · '+esc(a.date||"")+'</span></span></a></li>'}).join("")+"</ul>"}
+/* state */
+var quiz=null,archDay=null,archAll=false,playTarget=12,playDeep=false,openFolder=null;
+function newQuiz(){
+ var pool=ARTICLES.filter(function(a){return loc(a).title});
+ var a=pool[Math.floor(Math.random()*pool.length)],correct=catKey(a);
+ var others=shuffle(["famosos","cine","musica","tv","deportes","futbol"].filter(function(k){return k!==correct})).slice(0,3);
+ quiz={a:a,correct:correct,opts:shuffle([correct].concat(others)),picked:null};
+}
+function quizHTML(){
+ if(!quiz)newQuiz();
+ var s=lsGet("ma2_quiz",{ok:0,n:0,streak:0}),u=t();
+ var h='<div class="ma2-card"><h3>'+u.quiz+'</h3><p class="ma2-sub">'+u.quizSub+'</p>'
+  +'<p class="ma2-score"><strong>'+u.score+": "+s.ok+" "+u.of+" "+s.n+"</strong> · "+u.streak+": "+s.streak+" · "+u.device+"</p>"
+  +'<p class="ma2-q">'+esc(loc(quiz.a).title)+"</p>";
+ h+=quiz.opts.map(function(k){
+  var cls="ma2-opt"+(quiz.picked?(k===quiz.correct?" good":(k===quiz.picked?" bad":"")):"");
+  return '<button type="button" class="'+cls+'" data-ma2-quiz="'+k+'"'+(quiz.picked?" disabled":"")+">"+esc(catLabel(k))+"</button>"}).join("");
+ if(quiz.picked){
+  h+='<p class="ma2-status" aria-live="polite">'+(quiz.picked===quiz.correct?u.correct:u.wrong+" "+esc(catLabel(quiz.correct)))+"</p>"
+   +'<div class="ma2-row"><a class="ma2-btn" href="'+artLink(quiz.a)+'">'+u.readIt+'</a><button type="button" class="ma2-btn ghost" id="ma2QuizNext">'+u.next+"</button></div>";
+ }
+ return h+"</div>";
+}
+function archHTML(){
+ var u=t(),days={},order=[];
+ ARTICLES.forEach(function(a){var d=dayOf(a);if(d){if(!days[d]){days[d]=[];order.push(d)}days[d].push(a)}});
+ order.sort(function(x,y){return y-x});
+ if(archDay===null||!days[archDay])archDay=order[0];
+ var arts=days[archDay],shown=archAll?arts:arts.slice(0,6);
+ var h='<div class="ma2-card"><h3>'+u.arch+'</h3><p class="ma2-sub">'+u.archSub+"</p><div>";
+ h+=order.map(function(d){return '<button type="button" class="ma2-chip'+(d===archDay?" on":"")+'" data-ma2-day="'+d+'">'+d+" dic <small>"+days[d].length+" "+u.stories+"</small></button>"}).join("");
+ h+="</div>"+listHTML(shown,false);
+ if(arts.length>6)h+='<button type="button" class="ma2-btn ghost" id="ma2ArchMore">'+(archAll?u.less:u.more+" ("+arts.length+")")+"</button>";
+ return h+"</div>";
+}
+function playlist(){
+ if(playDeep)return ARTICLES.filter(function(a){return readMin(a)>=4}).slice(0,5);
+ var out=[],sum=0,seenCat={};
+ var sorted=ARTICLES.slice().sort(function(x,y){return dayOf(y)-dayOf(x)});
+ for(var pass=0;pass<2&&sum<playTarget;pass++){
+  for(var i=0;i<sorted.length&&sum<playTarget;i++){
+   var a=sorted[i];if(out.indexOf(a)>-1)continue;
+   if(pass===0&&seenCat[catKey(a)])continue;
+   out.push(a);seenCat[catKey(a)]=1;sum+=readMin(a);
+  }
+ }
+ return out;
+}
+function playHTML(){
+ var u=t(),arts=playlist(),sum=arts.reduce(function(s,a){return s+readMin(a)},0);
+ var deepN=ARTICLES.filter(function(a){return readMin(a)>=4}).length;
+ var h='<div class="ma2-card"><h3>'+u.play+'</h3><p class="ma2-sub">'+u.playSub+"</p><div>";
+ [9,12,15].forEach(function(n){h+='<button type="button" class="ma2-chip'+(!playDeep&&playTarget===n?" on":"")+'" data-ma2-play="'+n+'">'+n+" "+u.min+"</button>"});
+ h+='<button type="button" class="ma2-chip'+(playDeep?" on":"")+'" data-ma2-play="deep">'+u.deep+" <small>"+deepN+"</small></button></div>"
+  +'<p class="ma2-score"><strong>'+u.total+": "+sum+" "+u.min+"</strong> · "+arts.length+" "+u.stories+"</p>"
+  +listHTML(arts,true)
+  +(arts.length?'<a class="ma2-btn" href="'+artLink(arts[0])+'">'+u.start+"</a>":"");
+ return h+"</div>";
+}
+function collections(){return lsGet("ma2_collections",{})}
+function collHTML(){
+ var u=t(),cols=collections(),names=Object.keys(cols);
+ var h='<div class="ma2-card"><h3>'+u.coll+'</h3><p class="ma2-sub">'+u.collSub+"</p>"
+  +'<form class="ma2-row" id="ma2CollForm"><input class="ma2-input" id="ma2CollName" maxlength="40" placeholder="'+esc(u.collPh)+'" aria-label="'+esc(u.collPh)+'"><button class="ma2-btn" type="submit">'+u.create+"</button></form>";
+ if(!names.length)h+='<p class="ma2-empty">'+u.collEmpty+"</p>";
+ names.forEach(function(name){
+  var slugs=cols[name]||[],arts=slugs.map(bySlug).filter(Boolean),isOpen=openFolder===name;
+  h+='<div class="ma2-folder"><div class="ma2-folder-head"><strong>'+esc(name)+'</strong><span class="ma2-score" style="margin:0">'+arts.length+" "+u.stories+'</span><span class="sp"></span>'
+   +'<button type="button" class="ma2-mini" data-ma2-open="'+esc(name)+'">'+(isOpen?u.close:u.open)+'</button>'
+   +'<button type="button" class="ma2-mini" data-ma2-del="'+esc(name)+'">'+u.del+"</button></div>"
+   +(isOpen?(arts.length?listHTML(arts,false):'<p class="ma2-empty">'+u.emptyFolder+"</p>"):"")+"</div>";
+ });
+ return h+"</div>";
+}
+function renderHome(){
+ var sec=document.getElementById("maF2Sec");if(!sec)return;
+ var u=t();
+ sec.innerHTML='<div class="ma2-head"><h2>'+u.head+"</h2><p>"+u.headSub+"</p></div>"
+  +'<div class="ma2-grid">'+quizHTML()+archHTML()+playHTML()+collHTML()+"</div>";
+ sec.querySelectorAll("[data-ma2-quiz]").forEach(function(b){b.onclick=function(){
+  if(quiz.picked)return;quiz.picked=b.getAttribute("data-ma2-quiz");
+  var s=lsGet("ma2_quiz",{ok:0,n:0,streak:0});s.n++;
+  if(quiz.picked===quiz.correct){s.ok++;s.streak++}else s.streak=0;
+  lsSet("ma2_quiz",s);renderHome();
+ }});
+ var nx=document.getElementById("ma2QuizNext");if(nx)nx.onclick=function(){newQuiz();renderHome()};
+ sec.querySelectorAll("[data-ma2-day]").forEach(function(b){b.onclick=function(){archDay=parseInt(b.getAttribute("data-ma2-day"),10);archAll=false;renderHome()}});
+ var am=document.getElementById("ma2ArchMore");if(am)am.onclick=function(){archAll=!archAll;renderHome()};
+ sec.querySelectorAll("[data-ma2-play]").forEach(function(b){b.onclick=function(){
+  var v=b.getAttribute("data-ma2-play");playDeep=(v==="deep");if(!playDeep)playTarget=parseInt(v,10);renderHome()}});
+ var cf=document.getElementById("ma2CollForm");
+ if(cf)cf.onsubmit=function(e){e.preventDefault();var inp=document.getElementById("ma2CollName"),name=inp.value.trim().slice(0,40);
+  if(!name)return;var cols=collections();if(!cols[name])cols[name]=[];lsSet("ma2_collections",cols);openFolder=name;renderHome()};
+ sec.querySelectorAll("[data-ma2-open]").forEach(function(b){b.onclick=function(){var n=b.getAttribute("data-ma2-open");openFolder=(openFolder===n?null:n);renderHome()}});
+ sec.querySelectorAll("[data-ma2-del]").forEach(function(b){b.onclick=function(){var cols=collections();delete cols[b.getAttribute("data-ma2-del")];lsSet("ma2_collections",cols);renderHome()}});
+}
+/* ---- article tools: reactions, copy formats, collections, comfort/TTS ---- */
+var REACT_ICONS=["❤️","🔥","😮","😢","👏"];
+function copyText(txt,statusEl){
+ function done(){if(statusEl)statusEl.textContent=t().copied}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback()})}else fallback();
+ function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(ta);done()}
+}
+function currentSlug(){
+ var m=/articulo\/([^/?#]+)/.exec(location.hash||"")||/\/articulo\/([^/?#]+)/.exec(location.pathname||"");
+ return m?decodeURIComponent(m[1]):null;
+}
+function applyComfort(){
+ var c=lsGet("ma2_comfort",{lh:false,hc:false,speed:1});
+ document.documentElement.classList.toggle("ma-lh",!!c.lh);
+ document.documentElement.classList.toggle("ma-hc",!!c.hc);
+ return c;
+}
+function injectArticle(){
+ var view=document.getElementById("articleView"),body=document.getElementById("articleBody");
+ if(!view||!body||view.className.indexOf("open")<0)return;
+ var slug=currentSlug();if(!slug)return;
+ var a=bySlug(slug);if(!a)return;
+ var key=slug+"|"+state.lang;
+ if(body.getAttribute("data-ma2")===key&&document.getElementById("ma2Art"))return;
+ var old=document.getElementById("ma2Art");if(old)old.parentNode.removeChild(old);
+ body.setAttribute("data-ma2",key);
+ var u=t(),l=loc(a),url=maShareUrlFor(state.lang,{type:"article",slug:slug});
+ var reacts=lsGet("ma2_react",{}),mine=reacts[slug];
+ var cols=collections(),names=Object.keys(cols),comfort=applyComfort();
+ var box=document.createElement("section");box.className="ma2-art";box.id="ma2Art";
+ box.innerHTML="<h3>"+u.artHead+'</h3><p class="ma2-sub">'+u.artSub+"</p>"
+  +'<div class="ma2-react" role="group" aria-label="'+esc(u.artHead)+'">'
+  +u.react.map(function(r,i){return '<button type="button" data-ma2-react="'+i+'" class="'+(mine===i?"on":"")+'" aria-pressed="'+(mine===i)+'">'+REACT_ICONS[i]+" "+esc(r)+"</button>"}).join("")+"</div>"
+  +'<div class="ma2-tools"><span class="ma2-score" style="margin:0"><strong>'+u.copyFor+':</strong></span>'
+  +["WhatsApp","X","Telegram"].map(function(p){return '<button type="button" class="ma2-mini" data-ma2-copy="'+p+'">'+p+"</button>"}).join("")+"</div>"
+  +'<div class="ma2-tools"><label for="ma2CollSel">'+u.addTo+'</label><select class="ma2-select" id="ma2CollSel"><option value="">'+esc(u.choose)+"</option>"
+  +names.map(function(n){return '<option value="'+esc(n)+'">'+esc(n)+"</option>"}).join("")+'</select>'
+  +'<input class="ma2-input" id="ma2CollNew" maxlength="40" placeholder="'+esc(u.collPh)+'" aria-label="'+esc(u.collPh)+'">'
+  +'<button type="button" class="ma2-mini" id="ma2CollAdd">'+u.addTo+"</button></div>"
+  +"<h3 style=\"margin-top:18px\">"+u.comfort+'</h3><div class="ma2-tools">'
+  +'<button type="button" class="ma2-mini" id="ma2Lh" aria-pressed="'+!!comfort.lh+'">'+u.spacing+"</button>"
+  +'<button type="button" class="ma2-mini" id="ma2Hc" aria-pressed="'+!!comfort.hc+'">'+u.contrast+"</button>"
+  +'<label for="ma2Speed">'+u.speed+'</label><select class="ma2-select" id="ma2Speed">'
+  +[0.8,1,1.25,1.5].map(function(v){return '<option value="'+v+'"'+(comfort.speed===v?" selected":"")+">"+v+"×</option>"}).join("")+"</select>"
+  +'<label for="ma2Voice">'+u.voice+'</label><select class="ma2-select" id="ma2Voice"></select>'
+  +'<button type="button" class="ma2-btn" id="ma2Listen">'+u.listenSpeed+"</button></div>"
+  +'<p class="ma2-status" id="ma2Status" aria-live="polite"></p>';
+ body.appendChild(box);
+ var status=document.getElementById("ma2Status");
+ box.querySelectorAll("[data-ma2-react]").forEach(function(b){b.onclick=function(){
+  var r=lsGet("ma2_react",{}),i=parseInt(b.getAttribute("data-ma2-react"),10);
+  if(r[slug]===i)delete r[slug];else r[slug]=i;
+  lsSet("ma2_react",r);status.textContent=u.reactSaved;
+  box.querySelectorAll("[data-ma2-react]").forEach(function(x){var on=r[slug]===parseInt(x.getAttribute("data-ma2-react"),10);
+   x.className=on?"on":"";x.setAttribute("aria-pressed",on)});
+ }});
+ box.querySelectorAll("[data-ma2-copy]").forEach(function(b){b.onclick=function(){
+  var p=b.getAttribute("data-ma2-copy"),txt;
+  if(p==="WhatsApp")txt="*"+l.title+"*\n"+url;
+  else if(p==="X"){txt=l.title+" "+url+" #MemoAponte";if(txt.length>280)txt=l.title.slice(0,280-url.length-14)+"… "+url+" #MemoAponte"}
+  else txt=l.title+"\n"+url;
+  copyText(txt,status);
+ }});
+ document.getElementById("ma2CollAdd").onclick=function(){
+  var sel=document.getElementById("ma2CollSel"),inp=document.getElementById("ma2CollNew");
+  var name=inp.value.trim().slice(0,40)||sel.value;if(!name)return;
+  var c=collections();if(!c[name])c[name]=[];
+  if(c[name].indexOf(slug)<0)c[name].push(slug);
+  lsSet("ma2_collections",c);status.textContent=u.added+" "+name;renderHome();
+ };
+ function comfortBtn(id,key){
+  document.getElementById(id).onclick=function(){
+   var c=lsGet("ma2_comfort",{lh:false,hc:false,speed:1});c[key]=!c[key];lsSet("ma2_comfort",c);
+   applyComfort();this.setAttribute("aria-pressed",!!c[key]);
+  };
+ }
+ comfortBtn("ma2Lh","lh");comfortBtn("ma2Hc","hc");
+ var speedSel=document.getElementById("ma2Speed"),voiceSel=document.getElementById("ma2Voice");
+ speedSel.onchange=function(){var c=lsGet("ma2_comfort",{lh:false,hc:false,speed:1});
+  c.speed=parseFloat(speedSel.value);lsSet("ma2_comfort",c)};
+ function fillVoices(){
+  if(!window.speechSynthesis)return;
+  var pref=(SPEECH_LANG[state.lang]||"es-ES").slice(0,2);
+  var vs=speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.slice(0,2)===pref});
+  voiceSel.innerHTML=vs.length?vs.map(function(v,i){return '<option value="'+i+'">'+esc(v.name)+"</option>"}).join("")
+   :'<option value="">'+esc(SPEECH_LANG[state.lang]||"es-ES")+"</option>";
+  voiceSel._voices=vs;
+ }
+ fillVoices();if(window.speechSynthesis)speechSynthesis.onvoiceschanged=fillVoices;
+ document.getElementById("ma2Listen").onclick=function(){
+  if(!window.speechSynthesis)return;
+  if(speechSynthesis.speaking){speechSynthesis.cancel();this.textContent=u.listenSpeed;return}
+  var txt=l.title+". "+l.excerpt+" "+(l.body||[]).join(" ");
+  var parts=txt.match(/[^.!?。！؟]+[.!?。！؟]*/g)||[txt],btn=this;
+  parts.forEach(function(p,idx){
+   var ut=new SpeechSynthesisUtterance(p.trim());
+   ut.lang=SPEECH_LANG[state.lang]||"es-ES";ut.rate=parseFloat(speedSel.value)||1;
+   var vs=voiceSel._voices||[];var vi=parseInt(voiceSel.value,10);
+   if(vs[vi])ut.voice=vs[vi];
+   if(idx===parts.length-1)ut.onend=function(){btn.textContent=u.listenSpeed};
+   speechSynthesis.speak(ut);
+  });
+  btn.textContent=u.stop;
+ };
+}
+/* boot + language/route watch (no hooks into existing renderers) */
+var lastLang=null;
+function tick(){
+ if(state.lang!==lastLang){lastLang=state.lang;quiz=null;renderHome();
+  var b=document.getElementById("articleBody");if(b)b.removeAttribute("data-ma2");}
+ injectArticle();
+}
+applyComfort();renderHome();lastLang=state.lang;
+setInterval(tick,600);
+window.__ma2={renderHome:renderHome,injectArticle:injectArticle,playlist:playlist,collections:collections};
+})();
+
 </script>
 </body>
 </html>
