@@ -1294,6 +1294,69 @@ body.embed-mode{padding-bottom:0!important}
 .embed-foot{padding:12px 0 4px;font-size:.85rem;color:var(--muted)}
 .embed-foot a{color:var(--red);font-weight:800;text-decoration:none}
 @media print{#pulsoRail,#paraTiSec,.hilo-follow{display:none!important}}
+
+/* ===== MA58 (28 dic 2026): racha e insignias, encuesta del día,
+   comparador de nombres, tarjeta PNG, atajos de teclado ===== */
+#ma58Sec{margin-top:34px}
+.ma58-grid{display:grid;grid-template-columns:1.05fr 1fr 1.25fr;gap:26px;align-items:start}
+.ma58-panel{border:1px solid var(--line);border-top:3px solid var(--red);background:var(--surface);padding:18px 20px 20px;min-width:0}
+.ma58-panel h2{font-family:Archivo,sans-serif;font-size:1.02rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;margin:0 0 4px}
+.ma58-panel h2 em{font-style:normal;color:var(--red)}
+.ma58-sub{color:var(--muted);font-size:.86rem;margin:0 0 14px}
+.ma58-nums{display:flex;gap:26px;flex-wrap:wrap;margin:0 0 12px}
+.ma58-num strong{display:block;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums}
+.ma58-num span{color:var(--muted);font-size:.82rem;font-weight:700}
+.ma58-badges{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px;padding:0;list-style:none}
+.ma58-badge{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.8rem;font-weight:800;color:var(--muted)}
+.ma58-badge.on{border-color:var(--red);color:var(--red);background:rgba(200,16,46,.07)}
+.ma58-next{color:var(--muted);font-size:.86rem;margin:0}
+.ma58-poll-q{font-weight:900;margin:0 0 10px}
+.ma58-poll-opt{position:relative;display:flex;align-items:center;gap:10px;width:100%;text-align:start;border:1px solid var(--line);background:none;color:var(--ink);border-radius:4px;padding:10px 12px;margin:0 0 8px;font:inherit;font-weight:800;cursor:pointer;overflow:hidden}
+.ma58-poll-opt:hover{border-color:var(--ink)}
+.ma58-poll-opt.chosen{border-color:var(--red);color:var(--red)}
+.ma58-poll-fill{position:absolute;inset-inline-start:0;top:0;bottom:0;background:rgba(200,16,46,.1);pointer-events:none}
+.ma58-poll-lab{position:relative;flex:1;min-width:0}
+.ma58-poll-meta{position:relative;color:var(--muted);font-size:.8rem;font-weight:700;white-space:nowrap}
+.ma58-poll-opt.chosen .ma58-poll-meta{color:var(--red)}
+.ma58-poll-msg{font-size:.88rem;margin:2px 0 0;min-height:1.2em}
+.ma58-comp-pick{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:0 0 14px}
+.ma58-comp-pick select{width:100%;min-width:0;font:inherit;font-weight:700;padding:9px 8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--ink)}
+.ma58-vs{font-weight:900;color:var(--red);font-size:.85rem;letter-spacing:.08em}
+.ma58-comp-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ma58-comp-col{min-width:0}
+.ma58-comp-col h3{font-family:Archivo,sans-serif;font-size:1.05rem;margin:0 0 2px;overflow-wrap:anywhere}
+.ma58-comp-count{font-size:1.7rem;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+.ma58-comp-count span{font-size:.82rem;color:var(--muted);font-weight:700}
+.ma58-comp-lab{color:var(--muted);font-size:.76rem;font-weight:900;letter-spacing:.09em;text-transform:uppercase;margin:12px 0 4px}
+.ma58-comp-latest{display:block;font-weight:700;line-height:1.35;text-decoration:none;color:var(--ink)}
+.ma58-comp-latest:hover{color:var(--red)}
+.ma58-comp-meta{color:var(--muted);font-size:.82rem}
+.ma58-comp-cats{margin:0;padding:0;list-style:none;font-size:.9rem}
+.ma58-comp-cats li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px solid var(--line)}
+.ma58-comp-cats b{font-variant-numeric:tabular-nums}
+#ma58KeysBtn{font-weight:900}
+.ma58-keys-back{position:fixed;inset:0;background:rgba(10,8,12,.62);display:none;align-items:center;justify-content:center;z-index:120;padding:18px}
+.ma58-keys-back.open{display:flex}
+.ma58-keys{background:var(--surface);color:var(--ink);border-top:3px solid var(--red);max-width:440px;width:100%;padding:24px;max-height:86vh;overflow:auto}
+.ma58-keys h2{font-family:Archivo,sans-serif;font-size:1.05rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
+.ma58-keys table{width:100%;border-collapse:collapse;font-size:.95rem}
+.ma58-keys td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ma58-keys td:first-child{width:74px}
+.ma58-kbd{display:inline-block;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:1px 9px;font-weight:900;background:var(--bg2)}
+.ma58-keys-close{margin-top:16px;border:1px solid var(--red);background:var(--red);color:#fff;font:inherit;font-weight:800;border-radius:4px;padding:10px 18px;cursor:pointer}
+@media (max-width:1080px){.ma58-grid{grid-template-columns:1fr 1fr}.ma58-panel-comp{grid-column:1/-1}}
+@media (max-width:680px){
+  .ma58-grid{grid-template-columns:1fr;gap:18px}
+  .ma58-comp-cols{gap:14px}
+  /* Lectura accesible visible también en móvil: A− / A+ en la cabecera */
+  .font-btn{display:inline-flex!important}
+  #ma58KeysBtn{display:none}
+  .masthead .logo .name{font-size:1.04rem;letter-spacing:0}
+  .mast-actions{gap:5px}
+  .mast-actions .icon-btn{width:33px;height:38px;padding:0 4px;font-size:.82rem}
+  .mast-actions .saved-btn{width:auto;padding:0 6px}
+}
+@media print{#ma58Sec,.ma58-keys-back{display:none!important}}
 </style>
 </head>
 <body>
@@ -1364,6 +1427,8 @@ body.embed-mode{padding-bottom:0!important}
     <div><h2 class="rail-head" id="heroSideHead"></h2><div class="hero-side" id="heroSide"></div></div>
     <aside id="pulsoRail" aria-label="Pulso Memo"></aside>
   </div></div>
+
+  <section class="wrap" id="ma58Sec" aria-label="Memo Aponte"></section>
 
   <section class="wrap" id="paraTiSec" aria-label="Mi edición"></section>
 
@@ -6543,6 +6608,359 @@ renderStatic=function(){
   });
 })();
 setInterval(ma38TickClocks,1000);
+
+/* ===== MA58 (28 dic 2026): lectura accesible visible en cabecera,
+   racha lectora e insignias, encuesta honesta del día, comparador de
+   nombres con datos reales, tarjeta PNG para compartir y atajos de
+   teclado. Todo vive en este dispositivo (localStorage) o se calcula
+   de ARTICLES; sin cifras de audiencia inventadas. ===== */
+var MA58={
+es:{streakT:"Tu racha <em>lectora</em>",deviceOnly:"Solo en este dispositivo: nadie más ve estos números.",streakDays:"días seguidos leyendo",readStories:"notas leídas",badgesT:"Insignias",badges:["Primera nota","Cinco notas","Diez notas","Veinticinco notas","Cincuenta notas","Racha de 3 días","Racha de 7 días"],nextGoal:"Te faltan {n} notas para la siguiente insignia.",allBadges:"Todas las insignias conseguidas. ¡A seguir leyendo!",startHint:"Abre una nota y tu racha empieza hoy.",
+pollT:"La encuesta <em>del día</em>",pollQ:"¿De qué sección quieres más notas?",pollSub:"Tu voto se guarda solo en este dispositivo; no recogemos votos de otros lectores, así que no mostramos totales ajenos. Las barras muestran las notas publicadas por sección.",pollVote:"Tu voto de hoy: {x}. Puedes cambiarlo tocando otra sección.",pollStories:"{n} notas",
+compT:"Comparador <em>de nombres</em>",compSub:"Elige dos nombres y compáralos con los datos reales de Memo Aponte: notas publicadas, última nota y secciones.",compNotes:"notas en Memo Aponte",compLatest:"Última nota",compSections:"Secciones",compPickA:"Primer nombre",compPickB:"Segundo nombre",
+cardBtn:"Tarjeta PNG",cardDone:"Tarjeta PNG descargada. ¡Compártela donde quieras!",
+keysT:"Atajos de teclado",keysSearch:"Buscar en Memo Aponte",keysDark:"Modo oscuro / claro",keysFontUp:"Texto más grande",keysFontDown:"Texto más pequeño",keysHelp:"Esta ayuda",keysClose:"Cerrar"},
+en:{streakT:"Your reading <em>streak</em>",deviceOnly:"Only on this device: nobody else sees these numbers.",streakDays:"days reading in a row",readStories:"stories read",badgesT:"Badges",badges:["First story","Five stories","Ten stories","Twenty-five stories","Fifty stories","3-day streak","7-day streak"],nextGoal:"{n} more stories to your next badge.",allBadges:"Every badge earned. Keep reading!",startHint:"Open a story and your streak starts today.",
+pollT:"Poll <em>of the day</em>",pollQ:"Which section do you want more stories from?",pollSub:"Your vote is stored only on this device; we do not collect other readers' votes, so we show no one else's totals. The bars show stories published per section.",pollVote:"Your vote today: {x}. Tap another section to change it.",pollStories:"{n} stories",
+compT:"Name <em>comparer</em>",compSub:"Pick two names and compare them with Memo Aponte's real data: stories published, latest story and sections.",compNotes:"stories on Memo Aponte",compLatest:"Latest story",compSections:"Sections",compPickA:"First name",compPickB:"Second name",
+cardBtn:"PNG card",cardDone:"PNG card downloaded. Share it anywhere!",
+keysT:"Keyboard shortcuts",keysSearch:"Search Memo Aponte",keysDark:"Dark / light mode",keysFontUp:"Larger text",keysFontDown:"Smaller text",keysHelp:"This help",keysClose:"Close"},
+ar:{streakT:"سلسلة <em>قراءتك</em>",deviceOnly:"على هذا الجهاز فقط: لا يرى أحد غيرك هذه الأرقام.",streakDays:"أيام متتالية من القراءة",readStories:"خبرًا قرأته",badgesT:"الأوسمة",badges:["أول خبر","خمسة أخبار","عشرة أخبار","خمسة وعشرون خبرًا","خمسون خبرًا","سلسلة 3 أيام","سلسلة 7 أيام"],nextGoal:"ينقصك {n} خبرًا للوسام التالي.",allBadges:"حصلت على كل الأوسمة. واصل القراءة!",startHint:"افتح خبرًا وتبدأ سلسلتك اليوم.",
+pollT:"استطلاع <em>اليوم</em>",pollQ:"من أي قسم تريد أخبارًا أكثر؟",pollSub:"يُحفظ صوتك على هذا الجهاز فقط؛ لا نجمع أصوات قراء آخرين، لذلك لا نعرض مجموعات غيرك. الأشرطة تُظهر الأخبار المنشورة في كل قسم.",pollVote:"صوتك اليوم: {x}. اضغط قسمًا آخر لتغييره.",pollStories:"{n} خبرًا",
+compT:"مقارنة <em>الأسماء</em>",compSub:"اختر اسمين وقارنهما ببيانات Memo Aponte الحقيقية: الأخبار المنشورة وآخر خبر والأقسام.",compNotes:"خبرًا في Memo Aponte",compLatest:"آخر خبر",compSections:"الأقسام",compPickA:"الاسم الأول",compPickB:"الاسم الثاني",
+cardBtn:"بطاقة PNG",cardDone:"تم تنزيل بطاقة PNG. شاركها أينما تريد!",
+keysT:"اختصارات لوحة المفاتيح",keysSearch:"البحث في Memo Aponte",keysDark:"الوضع الداكن / الفاتح",keysFontUp:"خط أكبر",keysFontDown:"خط أصغر",keysHelp:"هذه المساعدة",keysClose:"إغلاق"},
+zh:{streakT:"你的阅读<em>连读</em>",deviceOnly:"仅在此设备上：别人看不到这些数字。",streakDays:"天连续阅读",readStories:"篇已读新闻",badgesT:"徽章",badges:["第一篇","五篇","十篇","二十五篇","五十篇","连读3天","连读7天"],nextGoal:"再读 {n} 篇即可获得下一枚徽章。",allBadges:"全部徽章已集齐，继续阅读！",startHint:"打开一篇新闻，连读从今天开始。",
+pollT:"今日<em>投票</em>",pollQ:"你希望哪个栏目有更多新闻？",pollSub:"你的投票只保存在此设备上；我们不收集其他读者的投票，因此不显示他人的总数。条形显示各栏目已发布的新闻数。",pollVote:"你今天的投票：{x}。点按其他栏目即可更改。",pollStories:"{n} 篇",
+compT:"名字<em>对比</em>",compSub:"选择两个名字，用 Memo Aponte 的真实数据对比：已发布新闻、最新一篇和所属栏目。",compNotes:"篇 Memo Aponte 新闻",compLatest:"最新新闻",compSections:"栏目",compPickA:"第一个名字",compPickB:"第二个名字",
+cardBtn:"PNG 卡片",cardDone:"PNG 卡片已下载，随处分享吧！",
+keysT:"键盘快捷键",keysSearch:"在 Memo Aponte 搜索",keysDark:"深色 / 浅色模式",keysFontUp:"放大字体",keysFontDown:"缩小字体",keysHelp:"此帮助",keysClose:"关闭"},
+ja:{streakT:"あなたの読書<em>連続記録</em>",deviceOnly:"この端末だけの記録です。他の人には見えません。",streakDays:"日連続で読書中",readStories:"本読んだ記事",badgesT:"バッジ",badges:["最初の1本","5本","10本","25本","50本","3日連続","7日連続"],nextGoal:"次のバッジまであと {n} 本です。",allBadges:"全バッジ獲得。読み続けましょう！",startHint:"記事を開けば、連続記録は今日から始まります。",
+pollT:"今日の<em>投票</em>",pollQ:"どのセクションの記事をもっと読みたいですか？",pollSub:"投票はこの端末にのみ保存されます。他の読者の投票は集めていないため、他人の合計は表示しません。バーはセクション別の掲載記事数です。",pollVote:"今日のあなたの投票：{x}。別のセクションをタップで変更できます。",pollStories:"{n} 本",
+compT:"名前<em>比較</em>",compSub:"2つの名前を選び、Memo Aponte の実データ（掲載記事数・最新記事・セクション）で比較できます。",compNotes:"本の記事（Memo Aponte）",compLatest:"最新記事",compSections:"セクション",compPickA:"1つ目の名前",compPickB:"2つ目の名前",
+cardBtn:"PNGカード",cardDone:"PNGカードをダウンロードしました。どこでも共有できます！",
+keysT:"キーボードショートカット",keysSearch:"Memo Aponte を検索",keysDark:"ダーク／ライトモード",keysFontUp:"文字を大きく",keysFontDown:"文字を小さく",keysHelp:"このヘルプ",keysClose:"閉じる"},
+ko:{streakT:"나의 읽기 <em>연속 기록</em>",deviceOnly:"이 기기에만 저장됩니다. 다른 사람은 이 숫자를 볼 수 없습니다.",streakDays:"일 연속 읽는 중",readStories:"개 기사 읽음",badgesT:"배지",badges:["첫 기사","기사 5개","기사 10개","기사 25개","기사 50개","3일 연속","7일 연속"],nextGoal:"다음 배지까지 {n}개 기사 남았습니다.",allBadges:"모든 배지를 모았습니다. 계속 읽어 보세요!",startHint:"기사를 열면 연속 기록이 오늘부터 시작됩니다.",
+pollT:"오늘의 <em>투표</em>",pollQ:"어느 섹션의 기사를 더 보고 싶으세요?",pollSub:"투표는 이 기기에만 저장됩니다. 다른 독자의 투표를 수집하지 않으므로 남의 합계는 보여주지 않습니다. 막대는 섹션별 게시 기사 수입니다.",pollVote:"오늘 당신의 투표: {x}. 다른 섹션을 누르면 바꿀 수 있습니다.",pollStories:"기사 {n}개",
+compT:"이름 <em>비교</em>",compSub:"두 이름을 골라 Memo Aponte의 실제 데이터(게시 기사 수, 최신 기사, 섹션)로 비교하세요.",compNotes:"개 기사 (Memo Aponte)",compLatest:"최신 기사",compSections:"섹션",compPickA:"첫 번째 이름",compPickB:"두 번째 이름",
+cardBtn:"PNG 카드",cardDone:"PNG 카드를 다운로드했습니다. 어디든 공유하세요!",
+keysT:"키보드 단축키",keysSearch:"Memo Aponte 검색",keysDark:"다크 / 라이트 모드",keysFontUp:"글자 크게",keysFontDown:"글자 작게",keysHelp:"이 도움말",keysClose:"닫기"},
+fr:{streakT:"Votre série <em>de lecture</em>",deviceOnly:"Sur cet appareil uniquement : personne d'autre ne voit ces chiffres.",streakDays:"jours de lecture d'affilée",readStories:"articles lus",badgesT:"Badges",badges:["Premier article","Cinq articles","Dix articles","Vingt-cinq articles","Cinquante articles","Série de 3 jours","Série de 7 jours"],nextGoal:"Plus que {n} articles pour le prochain badge.",allBadges:"Tous les badges obtenus. Continuez à lire !",startHint:"Ouvrez un article et votre série commence aujourd'hui.",
+pollT:"Le sondage <em>du jour</em>",pollQ:"De quelle rubrique voulez-vous plus d'articles ?",pollSub:"Votre vote reste sur cet appareil ; nous ne recueillons pas les votes des autres lecteurs, donc aucun total d'autrui n'est affiché. Les barres montrent les articles publiés par rubrique.",pollVote:"Votre vote du jour : {x}. Touchez une autre rubrique pour le changer.",pollStories:"{n} articles",
+compT:"Comparateur <em>de noms</em>",compSub:"Choisissez deux noms et comparez-les avec les données réelles de Memo Aponte : articles publiés, dernier article et rubriques.",compNotes:"articles sur Memo Aponte",compLatest:"Dernier article",compSections:"Rubriques",compPickA:"Premier nom",compPickB:"Deuxième nom",
+cardBtn:"Carte PNG",cardDone:"Carte PNG téléchargée. Partagez-la partout !",
+keysT:"Raccourcis clavier",keysSearch:"Rechercher dans Memo Aponte",keysDark:"Mode sombre / clair",keysFontUp:"Texte plus grand",keysFontDown:"Texte plus petit",keysHelp:"Cette aide",keysClose:"Fermer"},
+ur:{streakT:"آپ کی مطالعہ <em>لڑی</em>",deviceOnly:"صرف اسی ڈیوائس پر: یہ اعداد کوئی اور نہیں دیکھتا۔",streakDays:"دن مسلسل مطالعہ",readStories:"خبریں پڑھیں",badgesT:"تمغے",badges:["پہلی خبر","پانچ خبریں","دس خبریں","پچیس خبریں","پچاس خبریں","3 دن کی لڑی","7 دن کی لڑی"],nextGoal:"اگلے تمغے کے لیے {n} خبریں باقی ہیں۔",allBadges:"تمام تمغے حاصل کر لیے۔ مطالعہ جاری رکھیں!",startHint:"کوئی خبر کھولیں، آپ کی لڑی آج سے شروع ہوگی۔",
+pollT:"آج کا <em>سروے</em>",pollQ:"کس شعبے کی خبریں زیادہ چاہتے ہیں؟",pollSub:"آپ کا ووٹ صرف اسی ڈیوائس پر محفوظ ہوتا ہے؛ ہم دوسرے قارئین کے ووٹ جمع نہیں کرتے، اس لیے کسی اور کا مجموعہ نہیں دکھاتے۔ سلاخیں ہر شعبے کی شائع شدہ خبریں دکھاتی ہیں۔",pollVote:"آج آپ کا ووٹ: {x}۔ بدلنے کے لیے دوسرا شعبہ چھوئیں۔",pollStories:"{n} خبریں",
+compT:"ناموں کا <em>موازنہ</em>",compSub:"دو نام منتخب کریں اور Memo Aponte کے اصل ڈیٹا سے موازنہ کریں: شائع شدہ خبریں، تازہ ترین خبر اور شعبے۔",compNotes:"خبریں Memo Aponte پر",compLatest:"تازہ ترین خبر",compSections:"شعبے",compPickA:"پہلا نام",compPickB:"دوسرا نام",
+cardBtn:"PNG کارڈ",cardDone:"PNG کارڈ ڈاؤن لوڈ ہو گیا۔ جہاں چاہیں شیئر کریں!",
+keysT:"کی بورڈ شارٹ کٹس",keysSearch:"Memo Aponte میں تلاش",keysDark:"تاریک / روشن موڈ",keysFontUp:"حروف بڑے کریں",keysFontDown:"حروف چھوٹے کریں",keysHelp:"یہ مدد",keysClose:"بند کریں"}
+};
+function ma58(){return MA58[state.lang]||MA58.es}
+function ma58DayStr(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function ma58Today(){return ma58DayStr(new Date())}
+/* --- Racha lectora e insignias (solo este dispositivo) --- */
+var MA58_BADGES=[{type:"read",need:1},{type:"read",need:5},{type:"read",need:10},{type:"read",need:25},{type:"read",need:50},{type:"streak",need:3},{type:"streak",need:7}];
+function ma58Reading(){
+  var r=ma7Store("memo-aponte-reading");
+  if(!r||typeof r!=="object")r={days:[],read:{}};
+  if(!Array.isArray(r.days))r.days=[];
+  if(!r.read||typeof r.read!=="object")r.read={};
+  return r;
+}
+function ma58Streak(days){
+  var set={},i;for(i=0;i<days.length;i++)set[days[i]]=1;
+  var d=new Date();
+  if(!set[ma58DayStr(d)]){d.setDate(d.getDate()-1);if(!set[ma58DayStr(d)])return 0}
+  var n=0;while(set[ma58DayStr(d)]){n++;d.setDate(d.getDate()-1)}
+  return n;
+}
+function ma58RecordRead(slug){
+  var r=ma58Reading(),today=ma58Today(),changed=false;
+  if(r.days.indexOf(today)===-1){r.days.push(today);changed=true}
+  if(!r.read[slug]){r.read[slug]=1;changed=true}
+  if(changed){ma7Store("memo-aponte-reading",r);ma58RenderStrip()}
+}
+function ma58StreakHTML(){
+  var x=ma58(),r=ma58Reading(),streak=ma58Streak(r.days),readN=Object.keys(r.read).length;
+  var chips=MA58_BADGES.map(function(b,i){
+    var on=(b.type==="read"?readN:streak)>=b.need;
+    return '<li class="ma58-badge'+(on?" on":"")+'" aria-label="'+esc(x.badges[i])+'">'+(on?"★ ":"☆ ")+esc(x.badges[i])+"</li>";
+  }).join("");
+  var next=null;
+  for(var i=0;i<MA58_BADGES.length;i++){var b=MA58_BADGES[i];
+    if(b.type==="read"&&readN<b.need){next=b.need-readN;break}}
+  var foot=readN===0?x.startHint:(next!==null?x.nextGoal.replace("{n}",next):x.allBadges);
+  return '<div class="ma58-panel"><h2>'+x.streakT+'</h2><p class="ma58-sub">'+esc(x.deviceOnly)+'</p>'
+    +'<div class="ma58-nums"><div class="ma58-num"><strong>'+streak+'</strong><span>'+esc(x.streakDays)+'</span></div>'
+    +'<div class="ma58-num"><strong>'+readN+'</strong><span>'+esc(x.readStories)+'</span></div></div>'
+    +'<p class="ma58-comp-lab">'+esc(x.badgesT)+'</p><ul class="ma58-badges">'+chips+'</ul>'
+    +'<p class="ma58-next">'+esc(foot)+'</p></div>';
+}
+/* --- Encuesta honesta del día (sustituye la demo con votos inventados) --- */
+var MA58_POLL_CATS=["famosos","cine","musica","futbol"];
+function ma58PollState(){
+  var p=ma7Store("memo-aponte-poll");
+  if(!p||typeof p!=="object"||p.day!==ma58Today()||MA58_POLL_CATS.indexOf(p.choice)===-1)
+    return{day:ma58Today(),choice:null};
+  return p;
+}
+function ma58CatLabel(key){var c=U().cats;return c[key]||c.deportes||key}
+function ma58CatCount(key){
+  var n=0;for(var i=0;i<ARTICLES.length;i++)if(CATKEY[ARTICLES[i].cat]===key)n++;
+  return n;
+}
+function ma58PollOptsHTML(){
+  var x=ma58(),p=ma58PollState(),counts=MA58_POLL_CATS.map(ma58CatCount);
+  var max=Math.max.apply(null,counts.concat([1]));
+  return MA58_POLL_CATS.map(function(key,i){
+    var chosen=p.choice===key;
+    return '<button type="button" class="ma58-poll-opt'+(chosen?" chosen":"")+'" data-ma58-poll="'+key+'" aria-pressed="'+chosen+'">'
+      +'<span class="ma58-poll-fill" style="width:'+Math.round(counts[i]/max*100)+'%"></span>'
+      +'<span class="ma58-poll-lab">'+(chosen?"✓ ":"")+esc(ma58CatLabel(key))+'</span>'
+      +'<span class="ma58-poll-meta">'+esc(x.pollStories.replace("{n}",counts[i]))+'</span></button>';
+  }).join("");
+}
+function ma58PollMsg(){
+  var p=ma58PollState();
+  return p.choice?ma58().pollVote.replace("{x}",ma58CatLabel(p.choice)):"";
+}
+function ma58BindPoll(root){
+  if(!root)return;
+  var b=root.querySelectorAll("[data-ma58-poll]");
+  for(var i=0;i<b.length;i++)b[i].onclick=function(){
+    ma7Store("memo-aponte-poll",{day:ma58Today(),choice:this.getAttribute("data-ma58-poll")});
+    ma58RenderPoll();
+  };
+}
+function ma58RenderPoll(){
+  var x=ma58(),opts=ma58PollOptsHTML(),msg=ma58PollMsg();
+  var stripOpts=$("ma58PollOpts");if(stripOpts){stripOpts.innerHTML=opts;ma58BindPoll(stripOpts)}
+  var stripMsg=$("ma58PollMsg");if(stripMsg)stripMsg.textContent=msg;
+  /* Panel clásico de portada: misma encuesta honesta, sin votos de demo */
+  if($("pollHead"))$("pollHead").innerHTML=x.pollT;
+  if($("pollSub"))$("pollSub").textContent=x.pollSub;
+  if($("pollQ"))$("pollQ").textContent=x.pollQ;
+  if($("pollOpts")){$("pollOpts").innerHTML=opts;ma58BindPoll($("pollOpts"))}
+  if($("pollMsg"))$("pollMsg").textContent=msg;
+}
+renderPoll=function(){ma58RenderPoll()};
+function ma58PollHTML(){
+  var x=ma58();
+  return '<div class="ma58-panel"><h2>'+x.pollT+'</h2><p class="ma58-sub">'+esc(x.pollSub)+'</p>'
+    +'<p class="ma58-poll-q">'+esc(x.pollQ)+'</p><div id="ma58PollOpts"></div>'
+    +'<p class="ma58-poll-msg" id="ma58PollMsg" aria-live="polite"></p></div>';
+}
+/* --- Comparador de nombres con datos reales de ARTICLES --- */
+var ma58TagCache=null;
+function ma58TagList(){
+  if(ma58TagCache)return ma58TagCache;
+  var counts={};
+  ARTICLES.forEach(function(a){
+    (a.tags||[]).forEach(function(t){
+      t=String(t).trim();if(!t)return;
+      if(typeof MA38_GENERIC!=="undefined"&&MA38_GENERIC[t.toLowerCase()])return;
+      counts[t]=(counts[t]||0)+1;
+    });
+  });
+  ma58TagCache=Object.keys(counts).map(function(t){return{tag:t,n:counts[t]}})
+    .sort(function(a,b){return b.n-a.n||a.tag.localeCompare(b.tag)}).slice(0,60);
+  return ma58TagCache;
+}
+function ma58TagInfo(tag){
+  var arts=ARTICLES.filter(function(a){return (a.tags||[]).indexOf(tag)>-1})
+    .sort(function(a,b){return ma38Date(b)-ma38Date(a)});
+  var cats={},order=[];
+  arts.forEach(function(a){var k=CATKEY[a.cat]||a.cat;
+    if(!cats[k]){cats[k]=0;order.push(k)}cats[k]++});
+  order.sort(function(a,b){return cats[b]-cats[a]});
+  return{tag:tag,arts:arts,cats:order.map(function(k){return{key:k,n:cats[k]}})};
+}
+function ma58CompareState(){
+  var list=ma58TagList(),s=ma7Store("memo-aponte-compare");
+  var ok=function(t){return list.some(function(e){return e.tag===t})};
+  var a=s&&ok(s.a)?s.a:(list[0]&&list[0].tag);
+  var b=s&&ok(s.b)&&s.b!==a?s.b:((list[1]&&list[1].tag!==a)?list[1].tag:(list[0]&&list[0].tag));
+  return{a:a,b:b};
+}
+function ma58CompColHTML(tag){
+  var x=ma58(),info=ma58TagInfo(tag),latest=info.arts[0];
+  var cats=info.cats.map(function(c){
+    return '<li><span>'+esc(ma58CatLabel(c.key))+'</span><b>'+c.n+'</b></li>';
+  }).join("");
+  return '<div class="ma58-comp-col"><h3>'+esc(tag)+'</h3>'
+    +'<div class="ma58-comp-count">'+info.arts.length+' <span>'+esc(x.compNotes)+'</span></div>'
+    +(latest?'<p class="ma58-comp-lab">'+esc(x.compLatest)+'</p>'
+      +'<a class="ma58-comp-latest" href="'+maHashFor(state.lang,{type:"article",slug:latest.slug})+'">'+esc(loc(latest).title)+'</a>'
+      +'<div class="ma58-comp-meta">'+esc(catName(latest))+' · '+esc(metaLine(latest))+'</div>':"")
+    +'<p class="ma58-comp-lab">'+esc(x.compSections)+'</p><ul class="ma58-comp-cats">'+cats+'</ul></div>';
+}
+function ma58CompHTML(){
+  var x=ma58(),list=ma58TagList(),s=ma58CompareState();
+  function opts(sel){return list.map(function(e){
+    return '<option value="'+esc(e.tag)+'"'+(e.tag===sel?" selected":"")+'>'+esc(e.tag)+" ("+e.n+")</option>";
+  }).join("")}
+  return '<div class="ma58-panel ma58-panel-comp"><h2>'+x.compT+'</h2><p class="ma58-sub">'+esc(x.compSub)+'</p>'
+    +'<div class="ma58-comp-pick"><select id="ma58CompA" aria-label="'+esc(x.compPickA)+'">'+opts(s.a)+'</select>'
+    +'<span class="ma58-vs">VS</span>'
+    +'<select id="ma58CompB" aria-label="'+esc(x.compPickB)+'">'+opts(s.b)+'</select></div>'
+    +'<div class="ma58-comp-cols" id="ma58CompCols">'+ma58CompColHTML(s.a)+ma58CompColHTML(s.b)+'</div></div>';
+}
+function ma58BindCompare(){
+  var a=$("ma58CompA"),b=$("ma58CompB");if(!a||!b)return;
+  function onChange(){
+    ma7Store("memo-aponte-compare",{a:a.value,b:b.value});
+    $("ma58CompCols").innerHTML=ma58CompColHTML(a.value)+ma58CompColHTML(b.value);
+  }
+  a.onchange=onChange;b.onchange=onChange;
+}
+/* --- Franja de portada: racha + encuesta + comparador --- */
+function ma58RenderStrip(){
+  var host=$("ma58Sec");if(!host)return;
+  host.innerHTML='<div class="ma58-grid">'+ma58StreakHTML()+ma58PollHTML()+ma58CompHTML()+'</div>';
+  ma58RenderPoll();ma58BindCompare();
+}
+/* --- Cabecera: lectura accesible visible y sincronizada --- */
+function ma58SyncHeader(){
+  var x=ma58(),u=U();
+  var theme=$("themeToggle");
+  if(theme&&typeof ma6IsDark==="function")theme.setAttribute("aria-pressed",ma6IsDark()?"true":"false");
+  var fd=$("fontDown"),fu=$("fontUp");
+  if(fd){fd.setAttribute("aria-label",u.fontDown);fd.title=u.fontDown+" (−)"}
+  if(fu){fu.setAttribute("aria-label",u.fontUp);fu.title=u.fontUp+" (+)"}
+  var kb=$("ma58KeysBtn");
+  if(!kb){
+    var actions=document.querySelector(".mast-actions");
+    if(actions){
+      kb=document.createElement("button");
+      kb.type="button";kb.id="ma58KeysBtn";kb.className="icon-btn";kb.textContent="?";
+      var yt=$("ytBtn");if(yt)actions.insertBefore(kb,yt);else actions.appendChild(kb);
+      kb.onclick=function(){ma58KeysDialog()};
+    }
+  }
+  if(kb){kb.setAttribute("aria-label",x.keysT);kb.title=x.keysT+" (?)"}
+}
+var __ma58RenderStatic=renderStatic;
+renderStatic=function(){
+  __ma58RenderStatic();
+  ma58RenderStrip();ma58SyncHeader();
+};
+/* --- Tarjeta PNG para compartir (canvas, descarga real) --- */
+function ma58WrapText(g,text,maxWidth,maxLines){
+  var words=String(text).split(/\s+/),lines=[],line="";
+  for(var i=0;i<words.length;i++){
+    var test=line?line+" "+words[i]:words[i];
+    if(g.measureText(test).width>maxWidth&&line){lines.push(line);line=words[i];
+      if(lines.length===maxLines-1){line=words.slice(i).join(" ");break}}
+    else line=test;
+  }
+  if(line)lines.push(line);
+  if(lines.length>maxLines)lines=lines.slice(0,maxLines);
+  return lines;
+}
+function ma58ShareCard(a){
+  var x=ma58(),l=loc(a),rtl=U().dir==="rtl";
+  var c=document.createElement("canvas");c.width=1200;c.height=630;
+  var g=c.getContext("2d");
+  function finish(){
+    if(c.toBlob)c.toBlob(function(blob){
+      if(!blob)return;
+      var url=URL.createObjectURL(blob),link=document.createElement("a");
+      link.href=url;link.download="memo-aponte-"+a.slug+".png";
+      document.body.appendChild(link);link.click();link.remove();
+      setTimeout(function(){URL.revokeObjectURL(url)},4000);
+      if(typeof ma7Toast==="function")ma7Toast(x.cardDone);
+    },"image/png");
+  }
+  function draw(img){
+    g.fillStyle="#111114";g.fillRect(0,0,1200,630);
+    if(img&&img.width){
+      var iw=560,scale=Math.max(iw/img.width,630/img.height);
+      var w=img.width*scale,h=img.height*scale;
+      var ix=rtl?0:1200-iw;
+      g.save();g.beginPath();g.rect(ix,0,iw,630);g.clip();
+      g.drawImage(img,ix+(iw-w)/2,(630-h)/2,w,h);
+      var grad=g.createLinearGradient(rtl?iw:1200-iw,0,rtl?0:1200,0);
+      grad.addColorStop(0,"rgba(17,17,20,.92)");grad.addColorStop(1,"rgba(17,17,20,.15)");
+      g.fillStyle=grad;g.fillRect(ix,0,iw,630);g.restore();
+    }
+    g.fillStyle="#c8102e";g.fillRect(0,0,1200,12);
+    var margin=64,textW=640;
+    var tx=rtl?1200-margin:margin;
+    g.direction=rtl?"rtl":"ltr";g.textAlign=rtl?"right":"left";
+    g.textBaseline="alphabetic";
+    g.font="900 46px Archivo, sans-serif";
+    var brandW=g.measureText("MEMO ").width;
+    g.fillStyle="#ffffff";g.fillText("MEMO",tx,104);
+    g.fillStyle="#ff3355";
+    g.fillText("APONTE",rtl?tx-brandW-6:tx+brandW+6,104);
+    g.font="800 25px Archivo, sans-serif";g.fillStyle="#ff8296";
+    g.fillText(catName(a).toUpperCase(),tx,168);
+    g.fillStyle="#ffffff";g.font="800 52px 'Playfair Display', Georgia, serif";
+    var lines=ma58WrapText(g,l.title,textW,5),y=232;
+    lines.forEach(function(line){g.fillText(line,tx,y);y+=62});
+    g.font="600 26px Archivo, sans-serif";g.fillStyle="#d8d8dc";
+    g.fillText(metaLine(a),tx,548);
+    g.font="900 30px Archivo, sans-serif";g.fillStyle="#ffffff";
+    g.fillText("memoaponte.com",tx,592);
+    finish();
+  }
+  var img=new Image();
+  img.onload=function(){draw(img)};
+  img.onerror=function(){draw(null)};
+  img.src=a.img;
+}
+var __ma58OpenArticle=openArticle;
+openArticle=function(slug){
+  __ma58OpenArticle(slug);
+  var a=bySlug(slug);if(!a)return;
+  ma58RecordRead(slug);
+  var host=document.querySelector("#articleBody .share-row")||document.querySelector("#articleBody .art-tools");
+  if(host&&!$("ma58CardBtn")){
+    host.insertAdjacentHTML("beforeend",
+      '<button type="button" class="share-btn" id="ma58CardBtn"><span class="s-ico" aria-hidden="true">▣</span>'+esc(ma58().cardBtn)+'</button>');
+    $("ma58CardBtn").onclick=function(){ma58ShareCard(a)};
+  }
+};
+/* --- Atajos de teclado + ayuda (?) --- */
+function ma58CloseKeys(){var b=$("ma58KeysBack");if(b)b.className="ma58-keys-back"}
+function ma58KeysDialog(){
+  var x=ma58(),back=$("ma58KeysBack");
+  if(!back){
+    back=document.createElement("div");back.id="ma58KeysBack";back.className="ma58-keys-back";
+    document.body.appendChild(back);
+    back.addEventListener("click",function(e){if(e.target===back)ma58CloseKeys()});
+  }
+  var rows=[["/",x.keysSearch],["D",x.keysDark],["+",x.keysFontUp],["−",x.keysFontDown],["?",x.keysHelp],["Esc",x.keysClose]];
+  back.innerHTML='<div class="ma58-keys" role="dialog" aria-modal="true" aria-label="'+esc(x.keysT)+'"><h2>'+esc(x.keysT)+'</h2><table>'
+    +rows.map(function(r){return '<tr><td><span class="ma58-kbd">'+esc(r[0])+'</span></td><td>'+esc(r[1])+'</td></tr>'}).join("")
+    +'</table><button type="button" class="ma58-keys-close" id="ma58KeysClose">'+esc(x.keysClose)+'</button></div>';
+  back.className="ma58-keys-back open";
+  var close=$("ma58KeysClose");close.onclick=ma58CloseKeys;close.focus();
+}
+document.addEventListener("keydown",function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  var t=e.target;
+  if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;
+  var k=e.key;
+  if(k==="/"){
+    e.preventDefault();
+    var row=$("searchRow");
+    if(row&&row.className.indexOf("open")===-1)$("searchToggle").click();
+    else if($("searchInput"))$("searchInput").focus();
+  }else if(k==="d"||k==="D"){
+    if($("themeToggle")){$("themeToggle").click();ma58SyncHeader()}
+  }else if(k==="+"||k==="="){
+    if($("fontUp"))$("fontUp").click();
+  }else if(k==="-"||k==="_"){
+    if($("fontDown"))$("fontDown").click();
+  }else if(k==="?"){
+    e.preventDefault();ma58KeysDialog();
+  }else if(k==="Escape"){
+    ma58CloseKeys();
+  }
+});
+ma58SyncHeader();
 
 renderAll();
 </script>
