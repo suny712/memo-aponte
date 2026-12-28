@@ -8927,5 +8927,127 @@ window.__ma62={countries:MA62_COUNTRIES,render:ma62render};
 })();
 </script>
 
+<script>
+/* MA65 features batch 4 — competitor-inspired: guías (People/HOLA), En fotos (HOLA),
+   buscador con filtros (JustJared hubs), mapa del sitio, breadcrumb+Qué se sabe+redacción
+   (Clarín/Infobae/HOLA), skip link accesibilidad. Datos reales, sin cifras inventadas. */
+(function(){
+var UI65={
+es:{skip:"Saltar al contenido",guides:"Guías y especiales",guidesSub:"Temas que la redacción sigue de cerca, con su número real de notas.",photos:"En fotos",photosSub:"Las imágenes más recientes, con su crédito.",finder:"Buscador con filtros",finderSub:"Busca por nombre y filtra por sección y fecha.",ph:"Nombre, tema o palabra…",allSec:"Todas las secciones",allDate:"Cualquier fecha",today:"Hoy",week:"Última semana",notes:"notas",map:"Mapa del sitio",sections:"Secciones",topics:"Temas",newsroom:"Redacción y estándares",data:"Usa nuestros datos",home:"Inicio",know:"Qué se sabe",source:"Fuente citada",pending:"Lo que falta confirmar se indica en el texto; no publicamos rumores como hechos.",by:"Redacción Memo Aponte",bySub:"Notas originales con fuentes citadas y fotos con crédito. Conoce cómo trabajamos y cómo pedir una corrección.",more:"Más sobre",none:"Sin resultados con esos filtros."},
+en:{skip:"Skip to content",guides:"Guides & specials",guidesSub:"Topics our newsroom follows closely, with their real story counts.",photos:"In photos",photosSub:"The latest images, with credits.",finder:"Search with filters",finderSub:"Search by name and filter by section and date.",ph:"Name, topic or word…",allSec:"All sections",allDate:"Any date",today:"Today",week:"Last week",notes:"stories",map:"Site map",sections:"Sections",topics:"Topics",newsroom:"Newsroom & standards",data:"Use our data",home:"Home",know:"What we know",source:"Cited source",pending:"Anything still unconfirmed is flagged in the text; we do not publish rumours as facts.",by:"Memo Aponte newsroom",bySub:"Original stories with cited sources and credited photos. See how we work and how to request a correction.",more:"More about",none:"No results with those filters."},
+ar:{skip:"تخطَّ إلى المحتوى",guides:"أدلة وملفات خاصة",guidesSub:"مواضيع تتابعها غرفة الأخبار، بعدد أخبارها الحقيقي.",photos:"بالصور",photosSub:"أحدث الصور مع ذكر مصدرها.",finder:"بحث مع مرشحات",finderSub:"ابحث بالاسم ورشّح حسب القسم والتاريخ.",ph:"اسم أو موضوع أو كلمة…",allSec:"كل الأقسام",allDate:"أي تاريخ",today:"اليوم",week:"الأسبوع الماضي",notes:"خبرًا",map:"خريطة الموقع",sections:"الأقسام",topics:"المواضيع",newsroom:"غرفة الأخبار والمعايير",data:"استخدم بياناتنا",home:"الرئيسية",know:"ما نعرفه",source:"المصدر المذكور",pending:"ما لم يتأكد بعد يُشار إليه في النص؛ لا ننشر الشائعات كحقائق.",by:"غرفة أخبار ميمو أبونتي",bySub:"أخبار أصلية بمصادر مذكورة وصور موثقة. تعرّف على عملنا وطلب التصحيح.",more:"المزيد عن",none:"لا نتائج بهذه المرشحات."},
+zh:{skip:"跳到内容",guides:"指南与专题",guidesSub:"编辑部密切关注的主题，附真实报道数量。",photos:"图片新闻",photosSub:"最新图片，附来源署名。",finder:"筛选搜索",finderSub:"按姓名搜索，并按栏目和日期筛选。",ph:"姓名、主题或关键词…",allSec:"所有栏目",allDate:"任何日期",today:"今天",week:"最近一周",notes:"篇报道",map:"网站地图",sections:"栏目",topics:"主题",newsroom:"编辑部与标准",data:"使用我们的数据",home:"首页",know:"已知信息",source:"引用来源",pending:"尚未确认的内容会在文中标明；我们不把传闻当事实。",by:"Memo Aponte 编辑部",bySub:"原创报道，注明来源与图片署名。了解我们的工作与更正方式。",more:"更多关于",none:"这些筛选条件下没有结果。"},
+ja:{skip:"コンテンツへ移動",guides:"ガイドと特集",guidesSub:"編集部が注視するテーマと実際の記事数。",photos:"写真で見る",photosSub:"最新の写真、クレジット付き。",finder:"絞り込み検索",finderSub:"名前で検索し、セクションと日付で絞り込み。",ph:"名前・テーマ・言葉…",allSec:"すべてのセクション",allDate:"すべての日付",today:"今日",week:"過去1週間",notes:"件の記事",map:"サイトマップ",sections:"セクション",topics:"テーマ",newsroom:"編集部と基準",data:"データを使う",home:"ホーム",know:"分かっていること",source:"引用元",pending:"未確認の点は本文で明示します。噂を事実として出しません。",by:"Memo Aponte 編集部",bySub:"出典と写真クレジット付きのオリジナル記事。訂正の依頼方法も。",more:"関連：",none:"その条件では結果がありません。"},
+ko:{skip:"콘텐츠로 건너뛰기",guides:"가이드와 특집",guidesSub:"편집국이 주목하는 주제와 실제 기사 수.",photos:"사진으로 보기",photosSub:"최신 사진, 출처 표기 포함.",finder:"필터 검색",finderSub:"이름으로 검색하고 섹션과 날짜로 거르세요.",ph:"이름, 주제 또는 단어…",allSec:"모든 섹션",allDate:"모든 날짜",today:"오늘",week:"지난주",notes:"개 기사",map:"사이트맵",sections:"섹션",topics:"주제",newsroom:"편집국과 기준",data:"데이터 사용하기",home:"홈",know:"알려진 내용",source:"인용 출처",pending:"아직 확인되지 않은 내용은 본문에 표시합니다. 소문을 사실로 내지 않습니다.",by:"Memo Aponte 편집국",bySub:"출처와 사진 크레딧이 있는 오리지널 기사. 정정 요청 방법 안내.",more:"더 보기:",none:"해당 필터로 결과가 없습니다."},
+fr:{skip:"Aller au contenu",guides:"Guides et dossiers",guidesSub:"Les sujets suivis par la rédaction, avec leur nombre réel d'articles.",photos:"En photos",photosSub:"Les dernières images, avec leurs crédits.",finder:"Recherche avec filtres",finderSub:"Cherchez par nom, filtrez par rubrique et date.",ph:"Nom, sujet ou mot…",allSec:"Toutes les rubriques",allDate:"Toutes les dates",today:"Aujourd'hui",week:"Dernière semaine",notes:"articles",map:"Plan du site",sections:"Rubriques",topics:"Sujets",newsroom:"Rédaction et standards",data:"Utiliser nos données",home:"Accueil",know:"Ce que l'on sait",source:"Source citée",pending:"Ce qui reste à confirmer est signalé dans le texte ; aucune rumeur présentée comme un fait.",by:"Rédaction Memo Aponte",bySub:"Articles originaux, sources citées et photos créditées. Notre méthode et les corrections.",more:"Plus sur",none:"Aucun résultat avec ces filtres."},
+ur:{skip:"مواد پر جائیں",guides:"رہنما اور خصوصی سلسلے",guidesSub:"وہ موضوعات جن پر ادارہ نظر رکھتا ہے، اصل خبروں کی تعداد کے ساتھ۔",photos:"تصاویر میں",photosSub:"تازہ ترین تصاویر، کریڈٹ کے ساتھ۔",finder:"فلٹر کے ساتھ تلاش",finderSub:"نام سے تلاش کریں، سیکشن اور تاریخ سے چھانٹیں۔",ph:"نام، موضوع یا لفظ…",allSec:"تمام سیکشنز",allDate:"کوئی بھی تاریخ",today:"آج",week:"گزشتہ ہفتہ",notes:"خبریں",map:"سائٹ کا نقشہ",sections:"سیکشنز",topics:"موضوعات",newsroom:"ادارہ اور معیارات",data:"ہمارا ڈیٹا استعمال کریں",home:"ہوم",know:"جو معلوم ہے",source:"حوالہ شدہ ماخذ",pending:"جو ابھی تصدیق طلب ہے وہ متن میں واضح کیا جاتا ہے؛ افواہ کو خبر نہیں بناتے۔",by:"میمو اپونتے ادارہ",bySub:"اصل خبریں، حوالہ شدہ ماخذ اور کریڈٹ شدہ تصاویر۔ ہمارا طریقہ اور تصحیح کی درخواست۔",more:"مزید:",none:"ان فلٹرز سے کوئی نتیجہ نہیں۔"}
+};
+function u65(){return UI65[state.lang]||UI65.es}
+function e65(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function tagCount(t){var n=0;ARTICLES.forEach(function(a){if((a.tags||[]).indexOf(t)>-1)n++});return n}
+function catCount(c){var n=0;ARTICLES.forEach(function(a){if(a.cat===c)n++});return n}
+var st=document.createElement("style");
+st.textContent=".ma65-skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:999;background:var(--red,#c00);color:#fff;padding:10px 16px;font-weight:700;text-decoration:none;transition:top .15s}.ma65-skip:focus{top:12px}"
++".ma65-sec{margin:34px 0}.ma65-sec h2{font-family:Archivo,sans-serif;font-size:1.4rem;font-weight:900;margin:0}.ma65-sec h2 em{color:var(--red);font-style:normal}.ma65-sub{color:var(--muted);margin:6px 0 16px}"
++".ma65-chips{display:flex;flex-wrap:wrap;gap:8px}.ma65-chip{border:1px solid var(--line);border-top:3px solid var(--red);background:var(--surface);padding:10px 14px;text-decoration:none;color:inherit}.ma65-chip span{color:var(--muted);font-size:.82rem;margin-inline-start:6px}"
++".ma65-photos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,280px);gap:12px;overflow-x:auto;padding-bottom:8px}.ma65-photo{text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line)}.ma65-photo img{width:100%;height:160px;object-fit:cover;display:block}.ma65-photo div{padding:10px 12px}.ma65-photo strong{display:block;font-size:.92rem;line-height:1.3}.ma65-photo small{color:var(--muted);display:block;margin-top:6px;font-size:.72rem}"
++".ma65-finder{display:flex;flex-wrap:wrap;gap:8px}.ma65-finder input,.ma65-finder select{padding:11px 12px;border:1px solid var(--line);background:var(--surface);color:inherit;font:inherit}.ma65-finder input{flex:1 1 220px}.ma65-results{list-style:none;margin:14px 0 0;padding:0}.ma65-results li{border-top:1px solid var(--line);padding:9px 0}.ma65-results a{color:inherit;text-decoration:none;font-weight:650}.ma65-results span{color:var(--muted);font-size:.82rem;margin-inline-start:8px}"
++".ma65-map{border:1px solid var(--line);background:var(--surface);padding:14px 16px}.ma65-map summary{cursor:pointer;font-weight:800}.ma65-map h3{margin:16px 0 8px;font-size:.95rem}.ma65-map a{color:inherit}"
++".ma65-crumb{font-size:.85rem;color:var(--muted);margin:0 0 14px}.ma65-crumb a{color:inherit}"
++".ma65-box{border:1px solid var(--line);border-inline-start:4px solid var(--red);background:var(--surface);padding:16px 18px;margin:26px 0}.ma65-box h2{font-size:1.05rem;margin:0 0 8px}.ma65-box p{margin:6px 0}.ma65-box .ma65-src{color:var(--muted);font-size:.88rem}"
++"@media(max-width:640px){.ma65-photos{grid-auto-columns:78%}.ma65-finder select{flex:1 1 45%}}"
++"@media print{.ma65-sec,.ma65-skip{display:none!important}}";
+document.head.appendChild(st);
+function skipLink(){
+ var a=document.getElementById("ma65Skip");
+ if(!a){a=document.createElement("a");a.id="ma65Skip";a.className="ma65-skip";a.href="#homeView";document.body.insertBefore(a,document.body.firstChild)}
+ a.textContent=u65().skip;
+}
+function finderResults(){
+ var q=(document.getElementById("ma65Q")||{}).value||"";
+ var cat=(document.getElementById("ma65Cat")||{}).value||"";
+ var when=(document.getElementById("ma65When")||{}).value||"";
+ q=q.trim().toLowerCase();
+ var out=[];
+ for(var i=0;i<ARTICLES.length&&out.length<8;i++){
+  var a=ARTICLES[i];
+  if(cat&&a.cat!==cat)continue;
+  if(when==="today"&&!a.d28)continue;
+  if(when==="week"&&!(a.d28||a.d27||a.d26||a.d25||a.d24||a.d23||a.d22))continue;
+  if(q){var l=loc(a);var hay=(l.title+" "+l.excerpt+" "+a.title+" "+(a.tags||[]).join(" ")+" "+a.cat).toLowerCase();if(hay.indexOf(q)===-1)continue}
+  out.push(a);
+ }
+ var ul=document.getElementById("ma65Results");if(!ul)return;
+ ul.innerHTML=out.length?out.map(function(a){return '<li><a href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'">'+e65(loc(a).title)+'</a><span>'+e65(a.cat)+'</span></li>'}).join(""):'<li>'+e65(u65().none)+'</li>';
+}
+function home65(){
+ skipLink();
+ var home=document.getElementById("homeView");if(!home)return;
+ var sec=document.getElementById("ma65Sec");
+ if(sec&&sec.getAttribute("data-lang")===state.lang)return;
+ var u=u65();
+ var guideTags=["Año Nuevo 2027","Navidad","Hollywood","España","México","Argentina","Colombia","Fútbol"];
+ var chips=guideTags.map(function(t){var n=tagCount(t);if(!n)return"";return '<a class="ma65-chip" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'"><strong>'+e65(t)+'</strong><span>'+n+' '+u.notes+'</span></a>'}).join("");
+ var photos=ARTICLES.filter(function(a){return a.img}).slice(0,8).map(function(a){
+  return '<a class="ma65-photo" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+e65(a.img)+'" alt="'+e65(loc(a).title)+'" loading="lazy" decoding="async" style="object-position:'+e65(a.pos||"center")+'"><div><strong>'+e65(loc(a).title)+'</strong><small>'+e65(a.credit||"")+'</small></div></a>';
+ }).join("");
+ var cats=[];ARTICLES.forEach(function(a){if(cats.indexOf(a.cat)===-1)cats.push(a.cat)});
+ var catOpts='<option value="">'+u.allSec+'</option>'+cats.map(function(c){return '<option value="'+e65(c)+'">'+e65(c)+' ('+catCount(c)+')</option>'}).join("");
+ var secLinks=cats.map(function(c){var key=(typeof CATKEY!=="undefined"&&CATKEY[c])?CATKEY[c]:c.toLowerCase();return '<a class="ma65-chip" href="'+maHashFor(state.lang,{type:"cat",cat:key})+'"><strong>'+e65(c)+'</strong><span>'+catCount(c)+' '+u.notes+'</span></a>'}).join("");
+ var html='<h2>'+u.guides+'</h2><p class="ma65-sub">'+u.guidesSub+'</p><div class="ma65-chips">'+chips+'</div>'
+ +'<h2 style="margin-top:30px">'+u.photos+'</h2><p class="ma65-sub">'+u.photosSub+'</p><div class="ma65-photos">'+photos+'</div>'
+ +'<h2 style="margin-top:30px">'+u.finder+'</h2><p class="ma65-sub">'+u.finderSub+'</p>'
+ +'<div class="ma65-finder"><input id="ma65Q" type="search" placeholder="'+e65(u.ph)+'" aria-label="'+e65(u.finder)+'"><select id="ma65Cat" aria-label="'+e65(u.allSec)+'">'+catOpts+'</select>'
+ +'<select id="ma65When" aria-label="'+e65(u.allDate)+'"><option value="">'+u.allDate+'</option><option value="today">'+u.today+'</option><option value="week">'+u.week+'</option></select></div>'
+ +'<ul class="ma65-results" id="ma65Results"></ul>'
+ +'<details class="ma65-map" style="margin-top:26px"><summary>'+u.map+' · '+ARTICLES.length+' '+u.notes+'</summary>'
+ +'<h3>'+u.sections+'</h3><div class="ma65-chips">'+secLinks+'</div>'
+ +'<h3>'+u.topics+'</h3><div class="ma65-chips">'
+ +'<a class="ma65-chip" href="#/'+state.lang+'/temas"><strong>'+u.topics+'</strong></a>'
+ +'<a class="ma65-chip" href="#/'+state.lang+'/redaccion"><strong>'+u.newsroom+'</strong></a>'
+ +'<a class="ma65-chip" href="#/'+state.lang+'/datos"><strong>'+u.data+'</strong></a>'
+ +'</div></details>';
+ if(!sec){
+  sec=document.createElement("section");sec.id="ma65Sec";sec.className="ma65-sec wrap";
+  var anchor=document.getElementById("ma62Sec");
+  if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(sec,anchor);
+  else home.appendChild(sec);
+ }
+ sec.innerHTML=html;sec.setAttribute("data-lang",state.lang);
+ ["ma65Q","ma65Cat","ma65When"].forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener("input",finderResults);el.addEventListener("change",finderResults)}});
+ finderResults();
+}
+function article65(){
+ var m=(location.hash||"").match(/articulo\/([^/?#]+)/);if(!m)return;
+ var slug=decodeURIComponent(m[1]);
+ var a=null;for(var i=0;i<ARTICLES.length;i++)if(ARTICLES[i].slug===slug)a=ARTICLES[i];
+ var body=document.getElementById("articleBody");if(!a||!body||!body.innerHTML)return;
+ var key=slug+"|"+state.lang;
+ if(body.getAttribute("data-ma65")===key)return;
+ var u=u65(),l=loc(a);
+ if(!body.querySelector(".ma65-crumb")){
+  var crumb=document.createElement("nav");crumb.className="ma65-crumb";crumb.setAttribute("aria-label","breadcrumb");
+  var key2=(typeof CATKEY!=="undefined"&&CATKEY[a.cat])?CATKEY[a.cat]:a.cat.toLowerCase();
+  crumb.innerHTML='<a href="#/'+state.lang+'/">'+u.home+'</a> › <a href="'+maHashFor(state.lang,{type:"cat",cat:key2})+'">'+e65(a.cat)+'</a> › <span>'+e65(l.title)+'</span>';
+  body.insertBefore(crumb,body.firstChild);
+ }
+ if(!body.querySelector(".ma65-box")){
+  var chips=(a.tags||[]).slice(0,6).map(function(t){return '<a class="ma65-chip" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'"><strong>'+e65(t)+'</strong><span>'+tagCount(t)+' '+u.notes+'</span></a>'}).join("");
+  var box=document.createElement("aside");box.className="ma65-box";
+  box.innerHTML='<h2>'+u.know+'</h2><p>'+e65(l.excerpt)+'</p>'
+   +(a.source?'<p class="ma65-src">'+u.source+': '+e65(a.source)+'</p>':"")
+   +'<p class="ma65-src">'+u.pending+'</p>'
+   +'<h2 style="margin-top:18px">'+u.by+'</h2><p>'+u.bySub+'</p><p><a href="#/'+state.lang+'/redaccion">'+u.newsroom+' ›</a></p>'
+   +(chips?'<h2 style="margin-top:18px">'+u.more+'</h2><div class="ma65-chips">'+chips+'</div>':"");
+  body.appendChild(box);
+ }
+ body.setAttribute("data-ma65",key);
+}
+function tick65(){try{home65();article65()}catch(e){}}
+tick65();setInterval(tick65,900);
+window.__ma65={render:tick65};
+})();
+</script>
+
 </body>
 </html>

@@ -75,3 +75,5 @@ Full terms: https://memoaponte.com/#/es/datos
 
 ## Language auto-detect
 - The site opens in the visitor's browser language automatically (es, en, ar, zh, ja, ko, fr, ur; Spanish by default). A manual language choice is remembered on the visitor's device and overrides detection; direct language/article links open exactly as shared.
+
+Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
