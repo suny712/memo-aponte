@@ -72,3 +72,6 @@ Full terms: https://memoaponte.com/#/es/datos
 
 ## Cobertura hispana mundial
 - Sección Política y hub de 21 países hispanohablantes en portada (España, México, Argentina, Colombia, Perú, Chile, Venezuela, Ecuador, Bolivia, Paraguay, Uruguay, Guatemala, Cuba, República Dominicana, Honduras, El Salvador, Nicaragua, Costa Rica, Panamá, Puerto Rico, Guinea Ecuatorial).
+
+## Language auto-detect
+- The site opens in the visitor's browser language automatically (es, en, ar, zh, ja, ko, fr, ur; Spanish by default). A manual language choice is remembered on the visitor's device and overrides detection; direct language/article links open exactly as shared.
