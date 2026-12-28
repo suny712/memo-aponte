@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/harry-potter-record-hbo-468-millones-episodio-3-enero/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
+      <news:title>«Harry Potter» rompe el récord de HBO: 46,8 millones en tres días y el episodio 3 llega el 3 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/muere-eve-brenner-101-reina-raton-ocho-decadas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
+      <news:title>Muere Eve Brenner a los 101 años: la voz de la Reina Ratón que trabajó ocho décadas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/telehit-33-anos-conductora-anuncia-cierre-febrero-televisaunivision-calla/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
+      <news:title>Telehit, 33 años después: una conductora anuncia el cierre en febrero y TelevisaUnivision calla</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/joe-russo-doomsday-postcreditos-dinosaurios-hulks-rojos-spoilers/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
+      <news:title>Joe Russo explica la escena postcréditos de «Doomsday»: dinosaurios, Hulks rojos y «las cosas se van a poner locas» — con spoilers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/muere-marlin-boots-southerland-yellowstone-80-navidad/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -30,38 +62,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-28T21:24:00+00:00</news:publication_date>
       <news:title>Kevin De Bruyne, ¿de Nápoles a Eindhoven? El PSV sube su oferta y quiere cerrarlo antes de 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/anabel-pantoja-corta-preguntas-crisis-david-rodriguez/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:24:00+00:00</news:publication_date>
-      <news:title>Anabel Pantoja corta las preguntas sobre la supuesta crisis con David Rodríguez: «Es lo mismo de siempre»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-norbert-putnam-bajista-elvis-productor-margaritaville-84/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:24:00+00:00</news:publication_date>
-      <news:title>Muere Norbert Putnam, el bajista de Elvis y productor de «Margaritaville», a los 84 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/samantha-morton-guion-odisea-volcan-erupcion-circe/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:24:00+00:00</news:publication_date>
-      <news:title>Samantha Morton: leer el guion de «La Odisea» fue como si «un volcán erupcionara»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/esmee-brugts-renueva-barcelona-2030/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T19:24:00+00:00</news:publication_date>
-      <news:title>Esmee Brugts renueva con el Barcelona hasta 2030</news:title>
     </news:news>
   </url>
 </urlset>
