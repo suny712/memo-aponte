@@ -6448,7 +6448,7 @@ function ma38RenderPulso(){
     +'<div class="pulso-meter"><div class="pulso-meter-top"><strong>'+esc(x.editionPulse)+'</strong><span>'+today.length+' '+esc(x.notesToday)+'</span></div>'
     +'<div class="pulso-bar" role="img" aria-label="'+esc(x.editionPulse)+': '+pct+'%"><i style="width:'+pct+'%"></i></div>'
     +'<div class="pulso-stats"><span><b>'+Object.keys(cats).length+'</b> '+esc(x.catsActive)+'</span>'
-    +'<span><b>'+ARTICLES.length+'</b> '+esc(x.total)+'</span></div></div>'
+    +'<span><b data-ma-pulse-total>'+ARTICLES.length+'</b> '+esc(x.total)+'</span></div></div>'
     +'<div class="pulso-heat"><h3>'+esc(x.heat)+' <span style="font-weight:700;letter-spacing:0;text-transform:none">· '+esc(x.heatSub)+'</span></h3>'+heat.map(function(h){
       var on=ma38IsFollowing("tag",h.tag);
       return '<div class="heat-row"><a class="heat-name" href="'+maHashFor(state.lang,{type:"tag",tag:h.tag})+'">'+esc(h.tag)+'</a>'
@@ -8895,7 +8895,7 @@ var MA62_T={"arturo-vidal-buffon-colo-colo-despedida-tevez-bombonera": {"ar": {"
 for(var s in MA62_T)TRANS[s]=MA62_T[s];
 /* MA64/314fix: MA62 suma 4 notas DESPUES del render principal (310->314);
    refrescar nav (Política), contador, tarjetas, hero-side, secciones y pulso */
-try{renderNav();renderCards();renderHeroSide();renderCatSections();renderFeatures()}catch(e){}
+try{renderNav();renderCards();renderHeroSide();renderCatSections();renderFeatures();if(typeof ma38RenderPulso==="function")ma38RenderPulso()}catch(e){}
 var MA62_COUNTRIES=["España", "México", "Argentina", "Colombia", "Perú", "Chile", "Venezuela", "Ecuador", "Bolivia", "Paraguay", "Uruguay", "Guatemala", "Cuba", "República Dominicana", "Honduras", "El Salvador", "Nicaragua", "Costa Rica", "Panamá", "Puerto Rico", "Guinea Ecuatorial"];
 function ma62esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function ma62count(c){var n=0;ARTICLES.forEach(function(a){if((a.tags||[]).indexOf(c)>-1)n++});return n}
@@ -9049,5 +9049,28 @@ window.__ma65={render:tick65};
 })();
 </script>
 
+<script>
+/* MA66 pulsefix: el contador del Pulso Memo siempre sale de ARTICLES.length.
+   Si un parche futuro suma notas despues del render del pulso, esto lo
+   re-renderiza solo cuando el numero mostrado no coincide. */
+(function(){
+ function syncPulse(){
+  try{
+   if(typeof ARTICLES==="undefined")return;
+   var n=ARTICLES.length;
+   var els=document.querySelectorAll("[data-ma-pulse-total]");
+   var stale=!els.length;
+   for(var i=0;i<els.length;i++){if(els[i].textContent.trim()!==String(n))stale=true}
+   if(stale&&typeof ma38RenderPulso==="function"&&document.getElementById("pulsoRail"))ma38RenderPulso();
+   els=document.querySelectorAll("[data-ma-pulse-total]");
+   for(var j=0;j<els.length;j++)els[j].textContent=n;
+  }catch(e){}
+ }
+ syncPulse();
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",syncPulse);
+ setInterval(syncPulse,1000);
+ window.__ma66PulseSync=syncPulse;
+})();
+</script>
 </body>
 </html>
