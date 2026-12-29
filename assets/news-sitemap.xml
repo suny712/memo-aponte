@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/miguelito-barraza-revela-cancer-esofago-77-no-deprimirse/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T09:24:00+00:00</news:publication_date>
+      <news:title>«No me voy a deprimir, eso baja las defensas»: Miguelito Barraza revela que tiene cáncer de esófago a los 77 años</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sergio-ramos-no-ficho-eldense-messi-inocentada/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T09:24:00+00:00</news:publication_date>
+      <news:title>No, Sergio Ramos no fichó por el Eldense de Messi: fue una inocentada del 28 de diciembre</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/julian-araujo-rayados-cesion-bournemouth-vuelve-casa/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T09:24:00+00:00</news:publication_date>
+      <news:title>Julián Araujo vuelve a casa: Rayados oficializa su cesión desde el Bournemouth</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/liga-mx-german-barrios-juarez-ronald-pereira-necaxa/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T09:24:00+00:00</news:publication_date>
+      <news:title>Lunes de fichajes en la Liga MX: Germán Barrios llega a Juárez y Ronald Pereira, al Necaxa</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/tom-cruise-digger-digital-29-diciembre-fracaso/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -94,38 +122,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T03:24:00+00:00</news:publication_date>
       <news:title>Inocentes palomillas: Syntek «presidente», Cristian Castro busca doble y Luis Ángel ya no es «El Flaco» — todo broma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/zac-brown-kendra-scott-separan-siete-meses-boda-grecia/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
-      <news:title>Zac Brown y Kendra Scott se separan siete meses después de casarse en Grecia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/harry-styles-berlin-berlin-27-diciembre-diez-minutos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
-      <news:title>Harry Styles convierte el 27 de diciembre en su fecha: «Berlin, Berlin», diez minutos dentro de su disco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/carmen-machi-goya-2027-pamplona-hemos-de-ir/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
-      <news:title>Carmen Machi, de rojo y con la voz de José Sacristán: «¡A Pamplona hemos de ir!»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/dune-parte-tres-imax-116-millones-fin-semana-navidad/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
-      <news:title>«Dune: Parte tres» devora IMAX: 116 millones en diez días y el mejor fin de semana navideño de su historia</news:title>
     </news:news>
   </url>
 </urlset>
