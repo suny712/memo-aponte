@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (29 dic 2026, 374 total)
+## Latest stories (29 dic 2026, 378 total)
+- https://memoaponte.com/es/articulo/kevin-de-bruyne-paris-fc-psv-puja-napoli-7-millones/ — Kevin De Bruyne, entre París y Eindhoven: el Paris FC entra en la puja y el PSV se atasca en los 7 millones del Napoli
+- https://memoaponte.com/es/articulo/camryn-manheim-110-libras-glp1-people/ — Camryn Manheim perdió 110 libras con un GLP-1 y lo cuenta sin renegar de su cuerpo
+- https://memoaponte.com/es/articulo/artificial-pelicula-openai-neon-91166-cine/ — «Artificial», la película de OpenAI que Amazon soltó, llena salas: 91.166 dólares por cine
+- https://memoaponte.com/es/articulo/muere-suki-ewers-mazzy-star-66-anos/ — Muere Suki Ewers a los 66 años, cofundadora de Mazzy Star y alma de «Fade Into You»
 - https://memoaponte.com/es/articulo/ilias-akhomach-valencia-fichaje-invierno/ — Oficial: Ilias Akhomach, primer fichaje de invierno del Valencia, cedido del Villarreal con compra obligatoria hasta 2031
 - https://memoaponte.com/es/articulo/lukaku-celta-si-baja-sueldo-fenerbahce/ — Lukaku dio el sí al Celta y acepta bajarse el sueldo; falta cerrar su salida del Fenerbahçe
 - https://memoaponte.com/es/articulo/river-alvaro-montoro-botafogo-16-millones/ — River negocia por Álvaro Montoro: Botafogo pide 16 millones de euros y Palmeiras también compite
@@ -87,7 +91,3 @@ Features batch 4: guides/specials with real counts, En fotos gallery with credit
 - https://memoaponte.com/es/articulo/nick-cannon-gravamen-fiscal-irs/ — Nick Cannon enfrenta un gravamen fiscal federal de 6,6 millones de dólares del IRS, según documentos revelados
 - https://memoaponte.com/es/articulo/jake-paul-retiro-ksi-doumbe/ — Jake Paul sopesa retirarse tras dos nocauts seguidos y apunta a KSI si decide seguir
 - https://memoaponte.com/es/articulo/gigi-hadid-bradley-cooper-gorros-cachemira/ — Gigi Hadid y Bradley Cooper lanzan su primera colaboración de negocios: gorros de cachemira para Danny & Coop's
-- https://memoaponte.com/es/articulo/wanda-nara-migueles-indagatoria-nordelta-venta/ — Wanda Nara respaldó a Martín Migueles con un «Te Amoooooo» tras el pedido de indagatoria y vende su mansión de Nordelta
-- https://memoaponte.com/es/articulo/boca-mateo-del-blanco-estrasburgo-prestamo/ — Boca avanza por Mateo del Blanco: el lateral dio el visto bueno para volver al país
-- https://memoaponte.com/es/articulo/tigres-alvaro-fidalgo-oferta-betis-cska-celta/ — Tigres presentó una oferta cercana a 4 millones de euros por Álvaro Fidalgo; CSKA y Celta también compiten
-- https://memoaponte.com/es/articulo/marcelo-tinelli-agata-lescano-separacion-incompatibles/ — Marcelo Tinelli y Ágata Lescano confirmaron su separación: «Somos incompatibles»
