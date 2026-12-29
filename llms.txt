@@ -77,3 +77,9 @@ Full terms: https://memoaponte.com/#/es/datos
 - The site opens in the visitor's browser language automatically (es, en, ar, zh, ja, ko, fr, ur; Spanish by default). A manual language choice is remembered on the visitor's device and overrides detection; direct language/article links open exactly as shared.
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
+
+## Latest stories (28 dic 2026, 342 total)
+- https://memoaponte.com/es/articulo/magaly-medina-confiesa-embarazo-gemelos-melcochita-broma-inocentes/ — «Los hicimos inocentes a todos»: Magaly Medina confiesa que el embarazo de gemelos de Melcochita fue una broma
+- https://memoaponte.com/es/articulo/roger-waters-trump-deja-cuba-en-paz-ataques/ — Roger Waters a Trump: «Deja a Cuba en paz» tras los ataques de EE.UU.
+- https://memoaponte.com/es/articulo/jorge-mendes-alejandro-balde-queda-barca-no-hay-opciones/ — «No hay opciones de que salga»: Jorge Mendes cierra la puerta a la salida de Alejandro Balde del Barça
+- https://memoaponte.com/es/articulo/ilyes-hamache-villarreal-firma-2032-cambuur/ — Ilyes Hamache ya es groguet: el Villarreal lo firma hasta 2032

@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/magaly-medina-confiesa-embarazo-gemelos-melcochita-broma-inocentes/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:24:00+00:00</news:publication_date>
+      <news:title>«Los hicimos inocentes a todos»: Magaly Medina confiesa que el embarazo de gemelos de Melcochita fue una broma</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/roger-waters-trump-deja-cuba-en-paz-ataques/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:24:00+00:00</news:publication_date>
+      <news:title>Roger Waters a Trump: «Deja a Cuba en paz» tras los ataques de EE.UU.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/jorge-mendes-alejandro-balde-queda-barca-no-hay-opciones/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:24:00+00:00</news:publication_date>
+      <news:title>«No hay opciones de que salga»: Jorge Mendes cierra la puerta a la salida de Alejandro Balde del Barça</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/ilyes-hamache-villarreal-firma-2032-cambuur/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T05:24:00+00:00</news:publication_date>
+      <news:title>Ilyes Hamache ya es groguet: el Villarreal lo firma hasta 2032</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/kelly-yazdi-karma-separacion-zac-brown-kendra-scott/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -62,38 +94,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
       <news:title>«Dune: Parte tres» devora IMAX: 116 millones en diez días y el mejor fin de semana navideño de su historia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/harry-potter-record-hbo-468-millones-episodio-3-enero/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
-      <news:title>«Harry Potter» rompe el récord de HBO: 46,8 millones en tres días y el episodio 3 llega el 3 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-eve-brenner-101-reina-raton-ocho-decadas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
-      <news:title>Muere Eve Brenner a los 101 años: la voz de la Reina Ratón que trabajó ocho décadas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/telehit-33-anos-conductora-anuncia-cierre-febrero-televisaunivision-calla/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
-      <news:title>Telehit, 33 años después: una conductora anuncia el cierre en febrero y TelevisaUnivision calla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/joe-russo-doomsday-postcreditos-dinosaurios-hulks-rojos-spoilers/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
-      <news:title>Joe Russo explica la escena postcréditos de «Doomsday»: dinosaurios, Hulks rojos y «las cosas se van a poner locas» — con spoilers</news:title>
     </news:news>
   </url>
 </urlset>
