@@ -1608,8 +1608,8 @@ html.ma-lh .article .body p,html.ma-lh .article .deck{line-height:2.05}
         </div>
       </div>
       <div>
-        <form class="news-form" id="newsForm">
-          <input type="email" id="newsEmail" required>
+        <form class="news-form" id="newsForm" action="https://buttondown.com/api/emails/embed-subscribe/memoaponte" method="post">
+          <input type="email" id="newsEmail" name="email" required>
           <button type="submit" id="newsBtn"></button>
         </form>
         <div class="news-msg" id="newsMsg" aria-live="polite"></div>
@@ -2921,7 +2921,7 @@ var SITE_CONFIG={
      analyticsProvider: "ga4" o "plausible" + analyticsId (G-XXXX o dominio Plausible);
      adsensePublisherId: "ca-pub-XXXXXXXXXXXXXXXX" cuando AdSense apruebe el sitio.
      Mientras un valor esté vacío, esa función NO carga nada externo ni inventa datos. */
-  origin:"https://memoaponte.com",contactEmail:"",newsletterEndpoint:"",newsletterProvider:"",
+  origin:"https://memoaponte.com",contactEmail:"",newsletterEndpoint:"https://buttondown.com/api/emails/embed-subscribe/memoaponte",newsletterProvider:"buttondown",
   analyticsProvider:"ga4",analyticsId:"G-6CT82LX67K",adsensePublisherId:""
 };
 var MA_LANGS=["es","en","ar","zh","ja","ko","fr","ur"];
@@ -3393,7 +3393,7 @@ setCat=function(cat,scroll){
 (function maInitNewsletter(){
   var form=document.getElementById("newsForm");if(!form)return;
   var clone=form.cloneNode(true);form.parentNode.replaceChild(clone,form);form=clone;
-  form.setAttribute("novalidate","");
+  form.setAttribute("novalidate","");form.setAttribute("action","https://buttondown.com/api/emails/embed-subscribe/memoaponte");form.setAttribute("method","post");var _ne=form.querySelector("#newsEmail");if(_ne)_ne.setAttribute("name","email");
   var consentRow=document.createElement("label");
   consentRow.className="news-consent";
   consentRow.innerHTML='<input type="checkbox" id="newsConsent" autocomplete="off" required><span id="newsConsentTxt"></span>';var _nc=consentRow.querySelector("#newsConsent");if(_nc){_nc.checked=false;_nc.defaultChecked=false;_nc.removeAttribute("checked")}
@@ -3414,11 +3414,10 @@ setCat=function(cat,scroll){
     if(SITE_CONFIG.newsletterEndpoint){
       msg.textContent="…";
       fetch(SITE_CONFIG.newsletterEndpoint,{
-        method:"POST",headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({email:email,lang:state.lang,consent:true,source:"memo-aponte",
-          provider:SITE_CONFIG.newsletterProvider||""})
+        method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},
+        body:"email="+encodeURIComponent(email)+"&embed=1"
       }).then(function(r){
-        if(!r.ok)throw new Error("bad");
+        if(r.type!=="opaque"&&!r.ok)throw new Error("bad");
         msg.textContent=x.newsOkConfirm;form.reset();
       }).catch(function(){msg.textContent=x.newsErrSend});
     }else{
