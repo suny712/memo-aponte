@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/zac-brown-kendra-scott-separan-siete-meses-boda-grecia/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
+      <news:title>Zac Brown y Kendra Scott se separan siete meses después de casarse en Grecia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/harry-styles-berlin-berlin-27-diciembre-diez-minutos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
+      <news:title>Harry Styles convierte el 27 de diciembre en su fecha: «Berlin, Berlin», diez minutos dentro de su disco</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/carmen-machi-goya-2027-pamplona-hemos-de-ir/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
+      <news:title>Carmen Machi, de rojo y con la voz de José Sacristán: «¡A Pamplona hemos de ir!»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/dune-parte-tres-imax-116-millones-fin-semana-navidad/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T01:24:00+00:00</news:publication_date>
+      <news:title>«Dune: Parte tres» devora IMAX: 116 millones en diez días y el mejor fin de semana navideño de su historia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/harry-potter-record-hbo-468-millones-episodio-3-enero/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -30,38 +62,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-28T23:24:00+00:00</news:publication_date>
       <news:title>Joe Russo explica la escena postcréditos de «Doomsday»: dinosaurios, Hulks rojos y «las cosas se van a poner locas» — con spoilers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-marlin-boots-southerland-yellowstone-80-navidad/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:24:00+00:00</news:publication_date>
-      <news:title>Muere Marlin «Boots» Southerland, el villano de «Yellowstone», a los 80 años el día de Navidad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ozuna-choliseo-ocho-anos-56-temas-nueva-fecha-abril/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:24:00+00:00</news:publication_date>
-      <news:title>Ozuna vuelve al Choliseo tras ocho años: 56 temas, escenario 360 y nueva fecha en abril</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/hamilton-cancela-shanghai-pekin-hong-kong-permisos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:24:00+00:00</news:publication_date>
-      <news:title>«Hamilton» cancela Shanghái, Pekín y Hong Kong: los permisos «no se han conseguido» y nadie da una razón</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kevin-de-bruyne-psv-oferta-napoli-informe/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:24:00+00:00</news:publication_date>
-      <news:title>Kevin De Bruyne, ¿de Nápoles a Eindhoven? El PSV sube su oferta y quiere cerrarlo antes de 2027</news:title>
     </news:news>
   </url>
 </urlset>
