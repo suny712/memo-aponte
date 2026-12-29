@@ -78,12 +78,12 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (29 dic 2026, 354 total)
+## Latest stories (29 dic 2026, 358 total)
+- https://memoaponte.com/es/articulo/julieta-prandi-emanuel-ortega-acercamiento-campo-reconciliacion/ — Julieta Prandi y Emanuel Ortega, más cerca: ella pasa unos días en el campo de él, pero la reconciliación no está confirmada
+- https://memoaponte.com/es/articulo/pablo-lyle-sale-prision-29-diciembre-ice-custodia/ — Pablo Lyle podría salir de prisión este martes 29, pero ICE podría asumir su custodia
+- https://memoaponte.com/es/articulo/enzo-diaz-racing-primer-refuerzo-barros-schelotto-revision-medica/ — Enzo Díaz, a un paso de Racing: acuerdo cerrado, revisión médica este martes y firma pendiente
+- https://memoaponte.com/es/articulo/jhonatan-candia-deportivo-madryn-segundo-refuerzo-primera/ — Deportivo Madryn suma a Jhonatan Candia, su segundo refuerzo para el histórico debut en Primera
 - https://memoaponte.com/es/articulo/maria-susini-masterchef-celebrity-voy-por-todo-repechaje/ — «Voy por todo»: María Susini vuelve a la televisión en MasterChef Celebrity tras separarse de Facundo Arana
 - https://memoaponte.com/es/articulo/santa-fe-compra-franco-fagundez-fichaje-mas-caro-historia/ — Santa Fe rompe su récord: compra a Franco Fagúndez, el fichaje más caro de su historia
 - https://memoaponte.com/es/articulo/muere-jose-antonio-iturriaga-premio-mayor-sonadoras/ — Luto en las telenovelas: muere José Antonio Iturriaga, de El premio mayor y Soñadoras
 - https://memoaponte.com/es/articulo/leticia-china-franco-muere-hija-nieto-incendio-rio-grande/ — Tragedia en Río Grande: la cantante Leticia «La China» Franco murió con su hija y su nieto en un incendio
-- https://memoaponte.com/es/articulo/miguelito-barraza-revela-cancer-esofago-77-no-deprimirse/ — «No me voy a deprimir, eso baja las defensas»: Miguelito Barraza revela que tiene cáncer de esófago a los 77 años
-- https://memoaponte.com/es/articulo/sergio-ramos-no-ficho-eldense-messi-inocentada/ — No, Sergio Ramos no fichó por el Eldense de Messi: fue una inocentada del 28 de diciembre
-- https://memoaponte.com/es/articulo/julian-araujo-rayados-cesion-bournemouth-vuelve-casa/ — Julián Araujo vuelve a casa: Rayados oficializa su cesión desde el Bournemouth
-- https://memoaponte.com/es/articulo/liga-mx-german-barrios-juarez-ronald-pereira-necaxa/ — Lunes de fichajes en la Liga MX: Germán Barrios llega a Juárez y Ronald Pereira, al Necaxa
