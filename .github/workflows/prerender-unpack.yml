@@ -1,0 +1,20 @@
+name: Unpack prerender
+on:
+  push:
+    paths: ['memo-prerender-3032.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o memo-prerender-3032.zip
+          rm memo-prerender-3032.zip
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Prerender clean paths 3032 pages" || echo "nothing"
+          git push
