@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/jesica-cirio-punta-del-este-piccirillo-indagatoria/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:24:00+00:00</news:publication_date>
+      <news:title>Jesica Cirio se fue a Punta del Este tras la citación a indagatoria de Elías Piccirillo, según Puro Show</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sergio-rochet-inter-miami-messi-suarez-acuerdo/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:24:00+00:00</news:publication_date>
+      <news:title>Sergio Rochet acordó con Inter Miami y será compañero de Messi y Suárez</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/guarani-refuerzos-2027-balbuena-caceres/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:24:00+00:00</news:publication_date>
+      <news:title>Guaraní presentó a sus dos primeros refuerzos para 2027: Rodrigo Balbuena y Jesús Cáceres</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/carmen-borrego-niega-reconciliacion-terelu-campos-exclusiva/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:24:00+00:00</news:publication_date>
+      <news:title>Carmen Borrego niega una reconciliación con Terelu Campos vía exclusiva: «Me río mucho»</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/julieta-prandi-emanuel-ortega-acercamiento-campo-reconciliacion/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -84,36 +112,4 @@
       <news:publication_date>2026-12-29T09:24:00+00:00</news:publication_date>
       <news:title>Lunes de fichajes en la Liga MX: Germán Barrios llega a Juárez y Ronald Pereira, al Necaxa</news:title>
     </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/tom-cruise-digger-digital-29-diciembre-fracaso/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T07:24:00+00:00</news:publication_date>
-      <news:title>El mayor fracaso de Tom Cruise busca revancha en digital: «Digger» llega hoy 29 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-ana-gabriela-esparza-flores-esposa-julian-quinones/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T07:24:00+00:00</news:publication_date>
-      <news:title>Luto en el fútbol mexicano: muere Ana Gabriela Esparza Flores, esposa de Julián Quiñones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/niurka-marcos-cuba-lagrimas-marzo-resurgen-ataque/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T07:24:00+00:00</news:publication_date>
-      <news:title>«Es una inmundicia»: las lágrimas de Niurka Marcos por Cuba resurgen tras el ataque de EE.UU., pero no son nuevas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/adela-noriega-no-regresa-broma-inocentes/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T07:24:00+00:00</news:publication_date>
-      <news:title>No, Adela Noriega no regresa: el supuesto «regreso» fue una broma del Día de los Inocentes</news:title>
-    </news:news>
-  </url>
 </urlset>
