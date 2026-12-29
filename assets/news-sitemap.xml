@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/maria-susini-masterchef-celebrity-voy-por-todo-repechaje/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T11:24:00+00:00</news:publication_date>
+      <news:title>«Voy por todo»: María Susini vuelve a la televisión en MasterChef Celebrity tras separarse de Facundo Arana</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/santa-fe-compra-franco-fagundez-fichaje-mas-caro-historia/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T11:24:00+00:00</news:publication_date>
+      <news:title>Santa Fe rompe su récord: compra a Franco Fagúndez, el fichaje más caro de su historia</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/muere-jose-antonio-iturriaga-premio-mayor-sonadoras/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T11:24:00+00:00</news:publication_date>
+      <news:title>Luto en las telenovelas: muere José Antonio Iturriaga, de El premio mayor y Soñadoras</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/leticia-china-franco-muere-hija-nieto-incendio-rio-grande/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-29T11:24:00+00:00</news:publication_date>
+      <news:title>Tragedia en Río Grande: la cantante Leticia «La China» Franco murió con su hija y su nieto en un incendio</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/miguelito-barraza-revela-cancer-esofago-77-no-deprimirse/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -90,38 +118,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T05:24:00+00:00</news:publication_date>
       <news:title>Ilyes Hamache ya es groguet: el Villarreal lo firma hasta 2032</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kelly-yazdi-karma-separacion-zac-brown-kendra-scott/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T03:24:00+00:00</news:publication_date>
-      <news:title>«Karma comes back around»: Kelly Yazdi celebra en público la separación de Zac Brown y Kendra Scott</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ariana-grande-ricky-alvarez-navidad-diez-anos-despues/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T03:24:00+00:00</news:publication_date>
-      <news:title>Ariana Grande y Ricky Alvarez, diez años después: la Navidad que confirmó el regreso</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/chris-hemsworth-elsa-pataky-navidad-byron-bay-rumores/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T03:24:00+00:00</news:publication_date>
-      <news:title>Chris Hemsworth y Elsa Pataky responden a los rumores sin decir una palabra: Navidad en Byron Bay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/inocentes-palomillas-syntek-cristian-castro-luis-angel-bromas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T03:24:00+00:00</news:publication_date>
-      <news:title>Inocentes palomillas: Syntek «presidente», Cristian Castro busca doble y Luis Ángel ya no es «El Flaco» — todo broma</news:title>
     </news:news>
   </url>
 </urlset>
