@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/nicole-neumann-manu-urcera-separacion-lam-clausula-15000/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
+      <news:title>Nicole Neumann y Manu Urcera, ¿separados tras la Navidad en Disney? LAM habla de crisis y una cláusula de 15.000 dólares</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/muere-jozue-elizalde-banda-la-ejecutiva-tres-meses-hospitalizado/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
+      <news:title>Muere Jozué Elizalde, vocalista de Banda La Ejecutiva, tras tres meses hospitalizado</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lucero-yuri-entre-amigas-tour-mexico-sin-egos-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
+      <news:title>Lucero y Yuri traen el Entre Amigas Tour a México «sin egos»: Puebla, Monterrey, CDMX y Querétaro en 2027</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/david-gonzalez-deja-america-de-cali-reinaldo-rueda-candidato/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
+      <news:title>David González deja América de Cali a días del centenario y la Libertadores: Reinaldo Rueda, candidato número uno</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/neymar-helicoptero-busqueda-diogenes-portero-santos-buzios/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -111,33 +139,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T05:24:00+00:00</news:publication_date>
       <news:title>Ignacio Miramón acordó cuatro años con Rayados, pero el Lille rechazó la primera oferta</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/emanuel-ortega-julieta-prandi-divorcio-por-algo-se-empieza/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
-      <news:title>«Por algo se empieza»: Emanuel Ortega descarta volver con Julieta Prandi, pero ella confirma que el divorcio ya es un hecho</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/atletico-nacional-farinez-goyes-acuerdo-2027-examenes/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
-      <news:title>Atlético Nacional acordó a Wuilker Faríñez y Hervin Goyes para 2027, a falta de exámenes médicos</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/dina-paucar-ruben-sanchez-matrimonio-civil-lima-30-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
-      <news:title>Tras 30 años y cinco hijos, Dina Páucar y Rubén Sánchez se casaron por civil en Lima</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/murio-gilda-mendez-chica-a-go-go-75-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
-      <news:title>Murió Gilda Méndez, la «Chica a Go-Gó», a los 75 años</news:title>
     </news:news>  </url>
 </urlset>
