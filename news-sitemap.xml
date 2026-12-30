@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/liverpool-remonta-aston-villa-5-2-arsenal-lider-premier/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
+      <news:title>El Liverpool remonta un 2-0 y golea 5-2 al Aston Villa; el Arsenal sigue líder de la Premier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/icardi-china-suarez-nueva-york-ano-nuevo-varon/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
+      <news:title>Icardi y la China Suárez reciben 2027 en Nueva York, a la espera de su primer hijo varón</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/dave-keuning-killers-cirugia-corazon-ictus/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
+      <news:title>Dave Keuning, de The Killers, se opera del corazón tras el ictus que casi lo mata en noviembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/victoria-beckham-beneficios-18-anos-perdidas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
+      <news:title>Victoria Beckham logra beneficios tras 18 años de pérdidas: la belleza salvó a la marca</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/yuya-siddhartha-boda-secreta-playa-hijo-mar/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -203,33 +235,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
       <news:title>Lil Wayne abrirá 2027 en el Paseo de la Fama: estrella 2.867 el 14 de enero con Big Boy de maestro de ceremonias</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/cade-cowell-atlas-oficial-burla-chivas-campeon-jalisco/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
-      <news:title>Cade Cowell ya es del Atlas: fichaje oficial y burla a Chivas, «primer y último campeón de Jalisco»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/liz-hurley-navidad-bota-arbol-cyrus-california/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
-      <news:title>Liz Hurley, a los 61, celebró la Navidad junto al árbol y con fiesta ensamblada junto a los Cyrus en California</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/sza-low-video-travis-scott-cuatro-anos-sos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
-      <news:title>SZA lanzó por sorpresa el video de «Low» con Travis Scott, cuatro años después de SOS</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/emilia-dides-debut-vertigo-canal-13-miercoles/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
-      <news:title>Emilia Dides debuta en Vértigo, el estelar de Canal 13 que despide 2026 este miércoles</news:title>
     </news:news>  </url>
 </urlset>
