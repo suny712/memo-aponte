@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/don-francisco-86-anos-reflexion-vejez-mas-presente-que-futuro/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
+      <news:title>Don Francisco cumple 86 años: «Aprendí a disfrutar más de lo que tengo»</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/tamara-falco-no-soy-infeliz-por-no-tener-hijos-sin-confirmacion/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
+      <news:title>Tamara Falcó, portada de Diez Minutos: «No soy infeliz por no tener hijos»</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/amad-diallo-psg-milan-atletico-preguntan-united-sin-ofertas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
+      <news:title>PSG, Milan y Atlético preguntan por Amad Diallo, pero el United no lo vende (todavía)</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/hilary-duff-comeback-luck-or-something-lucky-me-tour-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
+      <news:title>Hilary Duff y su «full-circle moment»: el regreso que se convirtió en gira millonaria</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/ronda-rousey-espera-tercer-hijo-primer-varon-its-a-boy/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -139,33 +167,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
       <news:title>Emilia Dides debuta en Vértigo, el estelar de Canal 13 que despide 2026 este miércoles</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/luciana-roy-nuevo-galan-shippeo-israel-dreyfus/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T05:24:00+00:00</news:publication_date>
-      <news:title>Luciana Roy fue captada con un nuevo galán y el «shippeo» con Israel Dreyfus queda en especulación</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/neymar-bruna-biancardi-nacio-mariah-quinta-hija-sao-paulo/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T05:24:00+00:00</news:publication_date>
-      <news:title>Nació Mariah, la quinta hija de Neymar y la tercera con Bruna Biancardi, en São Paulo</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/casper-smart-orden-alejamiento-michelle-saules-arresto/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T05:24:00+00:00</news:publication_date>
-      <news:title>Casper Smart pidió una orden de alejamiento contra Michelle Saules tras su arresto</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ignacio-miramon-rayados-acuerdo-lille-rechazo-oferta/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T05:24:00+00:00</news:publication_date>
-      <news:title>Ignacio Miramón acordó cuatro años con Rayados, pero el Lille rechazó la primera oferta</news:title>
     </news:news>  </url>
 </urlset>
