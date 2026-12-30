@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Memo Aponte sitemap. Generado desde los datos del sitio (414 notas x 8 idiomas, URLs limpias sin hash).
+<!-- Memo Aponte sitemap. Generado desde los datos del sitio (418 notas x 8 idiomas, URLs limpias sin hash).
      Dominio: https://memoaponte.com (SITE_CONFIG.origin en index.html).
      Servir en la raiz del dominio: /sitemap.xml -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -1154,6 +1154,54 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/seccion/futbol/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/seccion/futbol/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/seccion/futbol/"/>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://memoaponte.com/es/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://memoaponte.com/en/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://memoaponte.com/ar/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://memoaponte.com/zh/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://memoaponte.com/ja/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://memoaponte.com/ko/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/"/>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://memoaponte.com/es/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://memoaponte.com/en/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://memoaponte.com/ar/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://memoaponte.com/zh/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://memoaponte.com/ja/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://memoaponte.com/ko/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/"/>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://memoaponte.com/es/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://memoaponte.com/en/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://memoaponte.com/ar/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://memoaponte.com/zh/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://memoaponte.com/ja/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://memoaponte.com/ko/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/"/>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://memoaponte.com/es/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://memoaponte.com/en/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://memoaponte.com/ar/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://memoaponte.com/zh/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://memoaponte.com/ja/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://memoaponte.com/ko/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://memoaponte.com/fr/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://memoaponte.com/ur/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://memoaponte.com/es/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/"/>
   </url>
   <url>
     <loc>https://memoaponte.com/es/articulo/don-francisco-86-anos-reflexion-vejez-mas-presente-que-futuro/</loc>
