@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/neymar-helicoptero-busqueda-diogenes-portero-santos-buzios/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
+      <news:title>Neymar pone su helicóptero y su bolsillo en la búsqueda de Diógenes, el portero del Santos desaparecido en Búzios</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/baekhyun-chen-xiumin-dejan-exo-8-enero-sm-exo-cbx/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
+      <news:title>Baekhyun, Chen y Xiumin dejan EXO el 8 de enero: SM cierra la era EXO-CBX</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lamine-yamal-doble-corona-dubai-globe-soccer-mvp-laliga/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
+      <news:title>Lamine Yamal, doble corona en Dubái: MVP de la temporada y mejor jugador de LaLiga en los Globe Soccer</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/law-roach-zendaya-factura-decada-350-dolares-look/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
+      <news:title>Law Roach revela que Zendaya no ve una factura suya desde hace una década: «350 dólares por look, nunca subí la tarifa»</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/ana-obregon-portada-hola-perdon-antonia-dellatte-paz/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -111,33 +139,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
       <news:title>Murió Gilda Méndez, la «Chica a Go-Gó», a los 75 años</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/wanda-nara-compromiso-martin-migueles-boda-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
-      <news:title>«Sí a todo»: Wanda Nara confirmó su compromiso con Martín Migueles y planea boda en 2027</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/sean-diddy-combs-liberacion-7-enero-2028/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
-      <news:title>Sean «Diddy» Combs saldría antes: su fecha de liberación se adelantó al 7 de enero de 2028</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/rayan-cherki-salida-manchester-city-maresca-enero/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
-      <news:title>Rayan Cherki se plantea salir del Manchester City en enero por su choque con Maresca</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lily-collins-emily-en-paris-maniqui-ia-margaux/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
-      <news:title>«No es un maniquí ni es IA»: Lily Collins aclara la escena viral de «Emily en París»</news:title>
     </news:news>  </url>
 </urlset>
