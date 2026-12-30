@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/wanda-nara-compromiso-martin-migueles-boda-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
+      <news:title>«Sí a todo»: Wanda Nara confirmó su compromiso con Martín Migueles y planea boda en 2027</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sean-diddy-combs-liberacion-7-enero-2028/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
+      <news:title>Sean «Diddy» Combs saldría antes: su fecha de liberación se adelantó al 7 de enero de 2028</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/rayan-cherki-salida-manchester-city-maresca-enero/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
+      <news:title>Rayan Cherki se plantea salir del Manchester City en enero por su choque con Maresca</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lily-collins-emily-en-paris-maniqui-ia-margaux/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
+      <news:title>«No es un maniquí ni es IA»: Lily Collins aclara la escena viral de «Emily en París»</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/kevin-de-bruyne-paris-fc-psv-puja-napoli-7-millones/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -83,33 +111,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T19:24:00+00:00</news:publication_date>
       <news:title>Gigi Hadid y Bradley Cooper lanzan su primera colaboración de negocios: gorros de cachemira para Danny &amp; Coop&#x27;s</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/wanda-nara-migueles-indagatoria-nordelta-venta/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:24:00+00:00</news:publication_date>
-      <news:title>Wanda Nara respaldó a Martín Migueles con un «Te Amoooooo» tras el pedido de indagatoria y vende su mansión de Nordelta</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/boca-mateo-del-blanco-estrasburgo-prestamo/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:24:00+00:00</news:publication_date>
-      <news:title>Boca avanza por Mateo del Blanco: el lateral dio el visto bueno para volver al país</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/tigres-alvaro-fidalgo-oferta-betis-cska-celta/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:24:00+00:00</news:publication_date>
-      <news:title>Tigres presentó una oferta cercana a 4 millones de euros por Álvaro Fidalgo; CSKA y Celta también compiten</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/marcelo-tinelli-agata-lescano-separacion-incompatibles/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:24:00+00:00</news:publication_date>
-      <news:title>Marcelo Tinelli y Ágata Lescano confirmaron su separación: «Somos incompatibles»</news:title>
     </news:news>  </url>
 </urlset>
