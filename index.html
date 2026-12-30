@@ -1442,6 +1442,69 @@ html.ma-hc[data-theme="dark"]{--bg:#000;--bg2:#000;--surface:#0a0a0a;--ink:#fff;
 @media (prefers-color-scheme:dark){html.ma-hc:not([data-theme="light"]){--bg:#000;--bg2:#000;--surface:#0a0a0a;--ink:#fff;--muted:#eee;--line:#999;--ad-bg:#000}}
 html.ma-lh .article .body p,html.ma-lh .article .deck{line-height:2.05}
 @media(max-width:760px){.ma2-grid{grid-template-columns:minmax(0,1fr)}.ma2-card{padding:16px}.ma2-list img{width:62px;height:46px}}
+/* MA89: ticker profesional tipo canal de noticias — franja oscura, etiqueta
+   roja degradada con borde inclinado, titulares en marquesina continua. */
+:root{--tick-bg1:#1c1c22;--tick-bg2:#101014;--tick-ink:#f6f4f6;--tick-line:rgba(255,255,255,.14)}
+@media (prefers-color-scheme:dark){:root{--tick-bg1:#26262e;--tick-bg2:#17171c}}
+html[data-theme="light"]{--tick-bg1:#1c1c22;--tick-bg2:#101014}
+html[data-theme="dark"]{--tick-bg1:#26262e;--tick-bg2:#17171c}
+.ticker{position:relative;display:flex;align-items:stretch;min-height:46px;overflow:hidden;color:var(--tick-ink);background:linear-gradient(180deg,var(--tick-bg1),var(--tick-bg2));border-bottom:1px solid var(--line);box-shadow:0 8px 22px rgba(16,8,16,.16)}
+.ticker-label{position:relative;z-index:3;flex:none;display:flex;align-items:center;gap:9px;padding:11px 30px 11px 18px;color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0) 46%),linear-gradient(100deg,#e4002b,#b00024 58%,#8f0020);font-family:var(--sans);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+[dir="rtl"] .ticker-label{padding:11px 18px 11px 30px;letter-spacing:0;clip-path:polygon(16px 0,100% 0,100% 100%,0 100%)}
+.ticker-label .pulse{flex:none;width:8px;height:8px;border-radius:50%;background:#fff;animation:maPulseRing 1.6s ease-out infinite}
+@keyframes maPulseRing{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}70%{box-shadow:0 0 0 8px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.ticker-viewport{flex:1;min-width:0;overflow:hidden;direction:ltr;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent)}
+.ticker-track{display:flex;align-items:center;width:max-content;will-change:transform;animation:maTickerMove 90s linear infinite}
+[dir="rtl"] .ticker-track{animation-direction:reverse}
+@keyframes maTickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track,.ticker.ma-tick-paused .ticker-track,.ticker.ma-tick-off .ticker-track{animation-play-state:paused}
+.ticker-seq{display:flex;align-items:center;flex:none}
+.ticker-item{display:inline-flex;align-items:center;gap:10px;padding:11px 2px;color:var(--tick-ink);text-decoration:none;font-family:var(--sans);font-weight:600;font-size:.95rem;letter-spacing:.01em;line-height:1.35;white-space:nowrap}
+.ticker-item:hover{color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold)}
+.ticker-cat{color:#ff6b87;font-size:.68rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+[dir="rtl"] .ticker-cat{letter-spacing:0}
+.ticker-sep{margin:0 20px;color:var(--gold);font-size:.52rem;line-height:1}
+.ticker-prev,.ticker-next{flex:none;width:40px;min-height:46px;border:0;border-inline-start:1px solid var(--tick-line);background:transparent;color:rgba(255,255,255,.68);font-size:1.3rem;line-height:1}
+.ticker-prev:hover,.ticker-next:hover{color:var(--gold);background:rgba(255,255,255,.06)}
+[dir="rtl"] .ticker-prev,[dir="rtl"] .ticker-next{transform:scaleX(-1)}
+@media (max-width:640px){
+.ticker{min-height:42px}
+.ticker-label{padding:9px 22px 9px 12px;font-size:.68rem;letter-spacing:.1em;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+[dir="rtl"] .ticker-label{padding:9px 12px 9px 22px;letter-spacing:0;clip-path:polygon(12px 0,100% 0,100% 100%,0 100%)}
+.ticker-item{font-size:.88rem;padding:9px 2px}
+.ticker-sep{margin:0 14px}
+.ticker-prev,.ticker-next{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+.ticker-label .pulse{animation:none}
+.ticker-track{animation:none}
+.ticker-viewport{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+}
+/* MA89: «En fotos» justo debajo del hero, a la vista sin bajar media portada */
+.ma89-photos-sec{margin:26px auto 2px}
+.ma89-photos-sec .ma65-photos{scroll-snap-type:x proximity;scrollbar-width:thin;padding-bottom:10px}
+.ma89-photos-sec .ma65-photo{scroll-snap-align:start}
+.ma89-photos-sec .ma65-photo:hover{border-color:var(--red)}
+.ma89-photos-sec .ma65-photo:hover strong{color:var(--red)}
+@media (max-width:640px){.ma89-photos-sec{margin-top:20px}}
+/* MA89: sin huecos blancos en portada. La foto principal ocupaba ~540px y el
+   raíl de titulares ~1400px: debajo del hero quedaba una columna vacía (no es
+   espacio de anuncios). Ahora la foto llena su columna, el Pulso es un panel
+   tintado a toda altura y las rejillas de paneles no se estiran con blanco
+   dentro. Los huecos de anuncio muestran la promo propia, nunca quedan vacíos. */
+@media (min-width:981px){
+.hero-grid{align-items:stretch}
+.hero-main{height:100%}
+#pulsoRail{background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--red);padding:14px 16px}
+}
+.ma2-grid,.ma3-grid{align-items:start}
+/* MA89: en móvil el texto del banner Año Nuevo es más alto que la foto y se
+   recortaba por arriba; la copia pasa a fluir bajo la imagen, sin recorte. */
+@media (max-width:640px){
+#ma63NY .ma63-card{display:flex;flex-direction:column}
+#ma63NY .ma63-img{height:170px;flex:none}
+#ma63NY .ma63-copy{position:static;background:linear-gradient(180deg,#141a3a,#040618);padding:18px 16px 16px}
+}
 </style>
 </head>
 <body>
@@ -1492,11 +1555,11 @@ html.ma-lh .article .body p,html.ma-lh .article .deck{line-height:2.05}
 
 <nav class="mainnav" id="mainNav"><div class="wrap" id="navWrap"></div></nav>
 
-<div class="ticker">
+<div class="ticker" id="tickerBar" role="region" aria-label="Última hora">
   <div class="ticker-label"><span class="pulse" aria-hidden="true"></span><span id="tickerLabel"></span></div>
+  <div class="ticker-viewport" id="tickerViewport"><div class="ticker-track" id="tickerTrack"></div></div>
   <button type="button" class="ticker-prev" id="tickerPrev" aria-label="Titular anterior">‹</button>
-  <a class="ticker-current" id="tickerCurrent" href="#/es/articulo/50-cent-indulto-kathy-hochul-nueva-york"></a>
-  <button type="button" class="ticker-next" id="tickerNext">›</button>
+  <button type="button" class="ticker-next" id="tickerNext" aria-label="Siguiente titular">›</button>
 </div>
 
 <main id="homeView">
@@ -2668,7 +2731,7 @@ function bindLegal(){var b=document.querySelectorAll("[data-legal]");for(var i=0
 
 var tickerItems=["muere-clint-eastwood-96-anos","bam-margera-detenido-florida-presunto-dui","lucas-arnau-muerte-azul-gemela-recien-nacida","charli-xcx-responde-sky-ferreira-chains-of-love","marvel-doctor-doom-instagram-battleworld","muere-ralphe-armstrong-70-anos","olivia-rodrigo-album-numero-uno-2026","lupillo-rivera-boda-sorpresa-erika-batres","kenia-os-deja-de-seguir-peso-pluma","zhamira-zambrano-no-embarazada-broma","pablito-castillo-papa-nella-milla","james-kennedy-jordan-meyers-poppy","mirtha-legrand-despedida-resultado-rating","dua-lipa-fotos-boda-callum-turner","ailee-choi-si-hun-divorcio","emily-swallow-embarazo-47-anos","britney-spears-justin-timberlake-dejen-de-odiarlo","luisito-comunica-ary-tenorio-compromiso-japon","anuel-aa-fabiana-buitrago-quinto-hijo","muere-richard-portnow-79-anos-sopranos","julio-iglesias-reaparece-punta-cana-83-anos","belinda-santiago-campos-dos-versiones","deva-cassel-el-hormiguero-22-diciembre","anya-taylor-joy-cine-en-espanol","muere-mohamed-mounir-72-anos","niurka-marcos-gana-la-granja-vip-2","michael-bolton-salud-reportes","raulin-rosendo-sale-coma-inducido","muere-frankie-valli-92-anos","shakira-cancela-ano-nuevo-brasil","elton-john-cmat-step-into-christmas-numero-uno","penelope-cruz-la-invitacion-globos-oro","mirtha-legrand-especial-despedida-eltrece","muere-lance-henriksen-86-anos","jennifer-aniston-termina-rodaje-naughty","tom-cruise-dunesday-dune-avengers","casper-smart-arresto-los-angeles","william-kate-tarjeta-navidad-2026","ari-telch-detenido-cuernavaca","big-freedia-demanda-lizzo","masterchef-celebrity-colombia-gran-final","niall-horan-cancela-fechas-gira-2027","aja-wilson-bam-adebayo-compromiso-bebe","muere-daniel-betancourth-46-anos","timothee-chalamet-snl-ia-limites","bts-condolencias-chef-jacky-liang","luis-landriscina-muere-91-anos","harry-meghan-navidad-california","la-granja-vip-gran-final","shah-rukh-khan-king-dubai","scarlett-johansson-batman-parte-dos","olivia-rodrigo-cancion-navidad","dune-parte-tres-china-cancelacion","pablo-lyle-traslado-florida","luis-miguel-septima-fecha-gnp","celine-dion-aniversario-rene-angelil","avengers-doomsday-record-taquilla","doctor-doom-rdj-criticas-secret-wars","wanda-nara-40-fiesta","harry-potter-serie-navidad","tini-de-paul-boda","premios-forque-2026","raphael-regreso-madrid","teofilo-gutierrez-despedida","carlos-tevez-bombonera","avengers-dune-cartelera"];
 var tickerIdx=0;
-function showTicker(){var a=bySlug(tickerItems[tickerIdx]);$("tickerCurrent").innerHTML='<span class="ticker-text">● '+esc(loc(a).title)+'</span>';$("tickerCurrent").setAttribute("data-open",a.slug);$("tickerCurrent").setAttribute("href",maHashFor(state.lang,{type:"article",slug:a.slug}))}
+function showTicker(){if(!$("tickerCurrent"))return;var a=bySlug(tickerItems[tickerIdx]);$("tickerCurrent").innerHTML='<span class="ticker-text">● '+esc(loc(a).title)+'</span>';$("tickerCurrent").setAttribute("data-open",a.slug);$("tickerCurrent").setAttribute("href",maHashFor(state.lang,{type:"article",slug:a.slug}))}
 
 function renderHeroSide(){
   $("heroSide").innerHTML=["bam-margera-detenido-florida-presunto-dui", "lucas-arnau-muerte-azul-gemela-recien-nacida", "charli-xcx-responde-sky-ferreira-chains-of-love"].map(function(s){var a=bySlug(s);
@@ -2760,10 +2823,8 @@ function renderAll(){renderStatic();renderFeatures();renderNav();showTicker();re
 
 var langBtns=document.querySelectorAll(".lang-btn");
 for(var li=0;li<langBtns.length;li++)langBtns[li].onclick=function(){state.lang=this.getAttribute("data-lang");try{localStorage.setItem("memo-aponte-lang",state.lang)}catch(e){}renderAll()};
-$("tickerCurrent").onclick=function(e){e.preventDefault();location.hash=maHashFor(state.lang,{type:"article",slug:this.getAttribute("data-open")})};
-$("tickerNext").onclick=function(){tickerIdx=(tickerIdx+1)%tickerItems.length;showTicker()};
-if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)
-  setInterval(function(){tickerIdx=(tickerIdx+1)%tickerItems.length;showTicker()},6000);
+/* MA89: el ticker ya no rota un titular cada 6 s; es una marquesina continua
+   de los últimos titulares (ver el bloque MA89 al final del documento). */
 $("backBtn").onclick=function(){location.hash=state.cat&&state.cat!=="inicio"?maHashFor(state.lang,{type:"cat",cat:state.cat}):maHashFor(state.lang,{type:"home"})};
 $("resetFilter").onclick=function(){setCat("inicio",false)};
 $("searchToggle").onclick=function(){
@@ -7720,18 +7781,30 @@ function home65(){
  skipLink();
  var home=document.getElementById("homeView");if(!home)return;
  var sec=document.getElementById("ma65Sec");
- if(sec&&sec.getAttribute("data-lang")===state.lang)return;
+ /* MA89: «En fotos» vive en su propia sección justo debajo del hero (antes
+    iba enterrada dentro de este bloque, muy abajo); aquí solo se vigila que
+    siga en su sitio y al día de idioma/nota más reciente. */
+ var psec=document.getElementById("ma89Photos");
+ var heroEl=home.querySelector(".hero");
+ /* Escritorio: justo debajo del hero. Móvil: el hero se apila (foto+Pulso+
+    raíl) y quedaría lejísimos, así que va antes del hero, tras el banner. */
+ function placePhotos(){
+  if(!psec||!heroEl)return;
+  if(window.innerWidth<=980){if(psec.nextElementSibling!==heroEl)home.insertBefore(psec,heroEl)}
+  else if(psec.previousElementSibling!==heroEl)home.insertBefore(psec,heroEl.nextSibling);
+ }
+ placePhotos();
+ if(sec&&psec&&sec.getAttribute("data-lang")===state.lang&&psec.getAttribute("data-key")===(state.lang+"|"+(ARTICLES[0]?ARTICLES[0].slug:"")))return;
  var u=u65();
  var guideTags=["Año Nuevo 2027","Navidad","Hollywood","España","México","Argentina","Colombia","Fútbol"];
  var chips=guideTags.map(function(t){var n=tagCount(t);if(!n)return"";return '<a class="ma65-chip" href="'+maHashFor(state.lang,{type:"tag",tag:t})+'"><strong>'+e65(t)+'</strong><span>'+n+' '+u.notes+'</span></a>'}).join("");
- var photos=ARTICLES.filter(function(a){return a.img}).slice(0,8).map(function(a){
-  return '<a class="ma65-photo" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+e65(a.img)+'" alt="'+e65(loc(a).title)+'" loading="lazy" decoding="async" style="object-position:'+e65(a.pos||"center")+'"><div><strong>'+e65(loc(a).title)+'</strong><small>'+e65(typeof maCreditText==="function"?maCreditText(a):(a.credit||""))+'</small></div></a>';
+ var photos=ARTICLES.filter(function(a){return a.img}).slice(0,8).map(function(a,i){
+  return '<a class="ma65-photo" href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><img src="'+e65(a.img)+'" alt="'+e65(loc(a).title)+'" loading="'+(i<4?"eager":"lazy")+'" decoding="async" style="object-position:'+e65(a.pos||"center")+'"><div><strong>'+e65(loc(a).title)+'</strong><small>'+e65(typeof maCreditText==="function"?maCreditText(a):(a.credit||""))+'</small></div></a>';
  }).join("");
  var cats=[];ARTICLES.forEach(function(a){if(cats.indexOf(a.cat)===-1)cats.push(a.cat)});
  var catOpts='<option value="">'+u.allSec+'</option>'+cats.map(function(c){return '<option value="'+e65(c)+'">'+e65(c)+' ('+catCount(c)+')</option>'}).join("");
  var secLinks=cats.map(function(c){var key=(typeof CATKEY!=="undefined"&&CATKEY[c])?CATKEY[c]:c.toLowerCase();return '<a class="ma65-chip" href="'+maHashFor(state.lang,{type:"cat",cat:key})+'"><strong>'+e65(c)+'</strong><span>'+catCount(c)+' '+u.notes+'</span></a>'}).join("");
  var html='<h2>'+u.guides+'</h2><p class="ma65-sub">'+u.guidesSub+'</p><div class="ma65-chips">'+chips+'</div>'
- +'<h2 style="margin-top:30px">'+u.photos+'</h2><p class="ma65-sub">'+u.photosSub+'</p><div class="ma65-photos">'+photos+'</div>'
  +'<h2 style="margin-top:30px">'+u.finder+'</h2><p class="ma65-sub">'+u.finderSub+'</p>'
  +'<div class="ma65-finder"><input id="ma65Q" type="search" placeholder="'+e65(u.ph)+'" aria-label="'+e65(u.finder)+'"><select id="ma65Cat" aria-label="'+e65(u.allSec)+'">'+catOpts+'</select>'
  +'<select id="ma65When" aria-label="'+e65(u.allDate)+'"><option value="">'+u.allDate+'</option><option value="today">'+u.today+'</option><option value="week">'+u.week+'</option></select></div>'
@@ -7750,6 +7823,13 @@ function home65(){
   else home.appendChild(sec);
  }
  sec.innerHTML=html;sec.setAttribute("data-lang",state.lang);
+ if(!psec){psec=document.createElement("section");psec.id="ma89Photos";psec.className="ma65-sec wrap ma89-photos-sec"}
+ psec.setAttribute("aria-label",u.photos);
+ if(heroEl)placePhotos();
+ else if(psec.parentNode!==home)home.insertBefore(psec,home.firstChild);
+ psec.innerHTML='<h2>'+u.photos+'</h2><p class="ma65-sub">'+u.photosSub+'</p><div class="ma65-photos">'+photos+'</div>';
+ psec.setAttribute("data-lang",state.lang);
+ psec.setAttribute("data-key",state.lang+"|"+(ARTICLES[0]?ARTICLES[0].slug:""));
  ["ma65Q","ma65Cat","ma65When"].forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener("input",finderResults);el.addEventListener("change",finderResults)}});
  finderResults();
 }
@@ -8350,6 +8430,82 @@ try{var ma88CreditOrig=maCreditText;var MA88_PLACES={"en": [["Neymar con el Sant
 try{["ma62Sec","ma65Sec"].forEach(function(id){var el=document.getElementById(id);if(el)el.removeAttribute("data-lang")});if(typeof renderAll==="function")renderAll();if(window.__ma62&&window.__ma62.render)window.__ma62.render()}catch(e){}
 try{if(typeof renderAgenda==="function")renderAgenda();if(typeof renderFeatures==="function")renderFeatures();if(window.__ma3&&window.__ma3.renderHome3)window.__ma3.renderHome3()}catch(e){}
 window.__ma88={count:ARTICLES.length};
+})();
+</script>
+<script>
+/* MA89 (30 dic 2026): ticker profesional tipo canal de noticias.
+   Marquesina continua y sin costuras con los 12 titulares más recientes
+   (secuencia duplicada, la segunda copia oculta a lectores de pantalla),
+   cada titular enlaza a su nota en el idioma actual. Pausa al pasar el
+   ratón, al enfocar con teclado o al tocar en móvil; flechas prev/next
+   adelantan/atrasan la cinta. En árabe/urdu la cinta se mueve en sentido
+   contrario (animation-direction:reverse) y cada titular lleva dir="auto".
+   Con prefers-reduced-motion la cinta queda fija y desplazable a mano.
+   showTicker pasa a ser esta construcción: es idempotente (misma clave =
+   no reconstruye), así las rondas futuras que antepongan slugs y llamen
+   showTicker() o un cambio de idioma la actualizan sin reiniciar el giro. */
+(function(){
+  var track=document.getElementById("tickerTrack");
+  var bar=document.getElementById("tickerBar");
+  if(!track||!bar)return;
+  var builtKey="";
+  function latest(){
+    var seen={},out=[];
+    for(var i=0;i<tickerItems.length&&out.length<12;i++){
+      var s=tickerItems[i];
+      if(seen[s])continue;
+      seen[s]=1;
+      var a=null;
+      try{a=bySlug(s)}catch(e){}
+      if(a)out.push(a);
+    }
+    return out;
+  }
+  function seqHTML(list,dup){
+    return '<div class="ticker-seq"'+(dup?' aria-hidden="true"':'')+'>'+list.map(function(a){
+      return '<a class="ticker-item" dir="auto"'+(dup?' tabindex="-1"':'')+' href="'+maHashFor(state.lang,{type:"article",slug:a.slug})+'"><span class="ticker-cat">'+esc(catName(a))+'</span><span>'+esc(loc(a).title)+'</span></a><span class="ticker-sep" aria-hidden="true">◆</span>';
+    }).join("")+'</div>';
+  }
+  function setSpeed(){
+    var half=track.scrollWidth/2;
+    if(half>0)track.style.animationDuration=Math.max(30,half/52)+"s";
+  }
+  function buildTicker(){
+    try{bar.setAttribute("aria-label",U().ticker)}catch(e){}
+    var list=latest();
+    if(!list.length)return;
+    var key=state.lang+"|"+list[0].slug+"|"+list.length;
+    if(key===builtKey&&track.children.length)return;
+    builtKey=key;
+    track.innerHTML=seqHTML(list,false)+seqHTML(list,true);
+    setSpeed();
+  }
+  showTicker=buildTicker;
+  buildTicker();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(setSpeed);
+  window.addEventListener("resize",setSpeed);
+  function nudge(dir){
+    var anims=track.getAnimations?track.getAnimations():[];
+    if(!anims.length)return;
+    var anim=anims[0];
+    var dur=anim.effect&&anim.effect.getTiming?anim.effect.getTiming().duration:0;
+    if(!dur||typeof dur!=="number")return;
+    var half=track.scrollWidth/2||1;
+    var step=dur*Math.min(.5,420/half);
+    var rtl=document.documentElement.dir==="rtl";
+    var t=(anim.currentTime||0)+dir*(rtl?-step:step);
+    anim.currentTime=((t%dur)+dur)%dur;
+  }
+  var prev=document.getElementById("tickerPrev"),next=document.getElementById("tickerNext");
+  if(prev)prev.onclick=function(){nudge(-1)};
+  if(next)next.onclick=function(){nudge(1)};
+  var resumeT=null;
+  bar.addEventListener("touchstart",function(){bar.classList.add("ma-tick-paused");clearTimeout(resumeT)},{passive:true});
+  bar.addEventListener("touchend",function(){clearTimeout(resumeT);resumeT=setTimeout(function(){bar.classList.remove("ma-tick-paused")},3000)},{passive:true});
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){bar.classList.toggle("ma-tick-off",!es[0].isIntersecting)},{threshold:0}).observe(bar);
+  }
+  window.__ma89={ticker:function(){return track.querySelectorAll(".ticker-seq:first-child .ticker-item").length}};
 })();
 </script>
 </body>
