@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/cade-cowell-atlas-oficial-burla-chivas-campeon-jalisco/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
+      <news:title>Cade Cowell ya es del Atlas: fichaje oficial y burla a Chivas, «primer y último campeón de Jalisco»</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/liz-hurley-navidad-bota-arbol-cyrus-california/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
+      <news:title>Liz Hurley, a los 61, celebró la Navidad junto al árbol y con fiesta ensamblada junto a los Cyrus en California</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sza-low-video-travis-scott-cuatro-anos-sos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
+      <news:title>SZA lanzó por sorpresa el video de «Low» con Travis Scott, cuatro años después de SOS</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/emilia-dides-debut-vertigo-canal-13-miercoles/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T07:24:00+00:00</news:publication_date>
+      <news:title>Emilia Dides debuta en Vértigo, el estelar de Canal 13 que despide 2026 este miércoles</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/luciana-roy-nuevo-galan-shippeo-israel-dreyfus/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -111,33 +139,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T23:24:00+00:00</news:publication_date>
       <news:title>Muere Suki Ewers a los 66 años, cofundadora de Mazzy Star y alma de «Fade Into You»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ilias-akhomach-valencia-fichaje-invierno/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T21:24:00+00:00</news:publication_date>
-      <news:title>Oficial: Ilias Akhomach, primer fichaje de invierno del Valencia, cedido del Villarreal con compra obligatoria hasta 2031</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lukaku-celta-si-baja-sueldo-fenerbahce/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T21:24:00+00:00</news:publication_date>
-      <news:title>Lukaku dio el sí al Celta y acepta bajarse el sueldo; falta cerrar su salida del Fenerbahçe</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/river-alvaro-montoro-botafogo-16-millones/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T21:24:00+00:00</news:publication_date>
-      <news:title>River negocia por Álvaro Montoro: Botafogo pide 16 millones de euros y Palmeiras también compite</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/joey-lawrence-demanda-150000-prestamos-joyas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T21:24:00+00:00</news:publication_date>
-      <news:title>Joey Lawrence, demandado por 150.000 dólares: préstamos impagos y joyas de una ex amiga, según documentos</news:title>
     </news:news>  </url>
 </urlset>
