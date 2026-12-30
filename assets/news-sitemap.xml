@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/ana-obregon-portada-hola-perdon-antonia-dellatte-paz/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
+      <news:title>Ana Obregón cierra 2026 en la portada de ¡Hola! explicando su perdón a Antonia Dell'Atte: «Cerrar ese capítulo supone la paz que necesito»</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/ivan-angulo-krasnodar-2030-orlando-city-rusia/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
+      <news:title>Iván Angulo es del Krasnodar hasta 2030: el extremo colombiano deja Orlando City rumbo a Rusia</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/kylie-jenner-timothee-chalamet-rosa-aspen-stormi/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
+      <news:title>Kylie Jenner y Timothée Chalamet, de rosa a juego en la nieve de Aspen con Stormi</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lil-wayne-estrella-paseo-fama-2867-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
+      <news:title>Lil Wayne abrirá 2027 en el Paseo de la Fama: estrella 2.867 el 14 de enero con Big Boy de maestro de ceremonias</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/cade-cowell-atlas-oficial-burla-chivas-campeon-jalisco/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -111,33 +139,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T01:24:00+00:00</news:publication_date>
       <news:title>«No es un maniquí ni es IA»: Lily Collins aclara la escena viral de «Emily en París»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kevin-de-bruyne-paris-fc-psv-puja-napoli-7-millones/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T23:24:00+00:00</news:publication_date>
-      <news:title>Kevin De Bruyne, entre París y Eindhoven: el Paris FC entra en la puja y el PSV se atasca en los 7 millones del Napoli</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/camryn-manheim-110-libras-glp1-people/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T23:24:00+00:00</news:publication_date>
-      <news:title>Camryn Manheim perdió 110 libras con un GLP-1 y lo cuenta sin renegar de su cuerpo</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/artificial-pelicula-openai-neon-91166-cine/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T23:24:00+00:00</news:publication_date>
-      <news:title>«Artificial», la película de OpenAI que Amazon soltó, llena salas: 91.166 dólares por cine</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-suki-ewers-mazzy-star-66-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T23:24:00+00:00</news:publication_date>
-      <news:title>Muere Suki Ewers a los 66 años, cofundadora de Mazzy Star y alma de «Fade Into You»</news:title>
     </news:news>  </url>
 </urlset>
