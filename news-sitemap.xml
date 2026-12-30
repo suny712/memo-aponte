@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/emanuel-ortega-julieta-prandi-divorcio-por-algo-se-empieza/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
+      <news:title>«Por algo se empieza»: Emanuel Ortega descarta volver con Julieta Prandi, pero ella confirma que el divorcio ya es un hecho</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/atletico-nacional-farinez-goyes-acuerdo-2027-examenes/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
+      <news:title>Atlético Nacional acordó a Wuilker Faríñez y Hervin Goyes para 2027, a falta de exámenes médicos</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/dina-paucar-ruben-sanchez-matrimonio-civil-lima-30-anos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
+      <news:title>Tras 30 años y cinco hijos, Dina Páucar y Rubén Sánchez se casaron por civil en Lima</news:title>
+    </news:news>  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/murio-gilda-mendez-chica-a-go-go-75-anos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-30T03:24:00+00:00</news:publication_date>
+      <news:title>Murió Gilda Méndez, la «Chica a Go-Gó», a los 75 años</news:title>
+    </news:news>  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/wanda-nara-compromiso-martin-migueles-boda-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -83,33 +111,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-29T21:24:00+00:00</news:publication_date>
       <news:title>Joey Lawrence, demandado por 150.000 dólares: préstamos impagos y joyas de una ex amiga, según documentos</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/boca-merentiel-tigres-oferta-rechazada/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:24:00+00:00</news:publication_date>
-      <news:title>Boca rechazó 4 millones de Tigres por Miguel Merentiel y pide 8 millones limpios</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/nick-cannon-gravamen-fiscal-irs/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:24:00+00:00</news:publication_date>
-      <news:title>Nick Cannon enfrenta un gravamen fiscal federal de 6,6 millones de dólares del IRS, según documentos revelados</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jake-paul-retiro-ksi-doumbe/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:24:00+00:00</news:publication_date>
-      <news:title>Jake Paul sopesa retirarse tras dos nocauts seguidos y apunta a KSI si decide seguir</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/gigi-hadid-bradley-cooper-gorros-cachemira/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-29T19:24:00+00:00</news:publication_date>
-      <news:title>Gigi Hadid y Bradley Cooper lanzan su primera colaboración de negocios: gorros de cachemira para Danny &amp; Coop&#x27;s</news:title>
     </news:news>  </url>
 </urlset>
