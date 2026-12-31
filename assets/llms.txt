@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 434 total)
+## Latest stories (31 dic 2026, 438 total)
+- https://memoaponte.com/es/articulo/amelia-gray-hamlin-compromiso-nicolai-marciano-guess/ — Amelia Gray Hamlin dice sí: compromiso sorpresa al atardecer con el heredero de Guess
+- https://memoaponte.com/es/articulo/carlos-robles-muere-46-anos-accidente-laboral-toledo/ — Muere Carlos Robles a los 46 años: el actor de Águila Roja cayó de un tejado en Toledo
+- https://memoaponte.com/es/articulo/pablo-alboran-sinfonico-numero-uno-ventas-espana/ — Pablo Alborán cierra 2026 en lo más alto: SINFØNICO, número 1 de ventas en España
+- https://memoaponte.com/es/articulo/aitana-42-llenos-cuarto-azul-485000-espectadores/ — Aitana cierra 2026 con 42 llenos: la gira Cuarto Azul supera los 485.000 espectadores
 - https://memoaponte.com/es/articulo/checo-perez-emily-en-paris-cinco-vueltas-lily-collins/ — Checo Pérez acelera en París: su cameo en la temporada final de Emily in Paris
 - https://memoaponte.com/es/articulo/patti-smith-80-anos-year-of-horses-cines-febrero-2027/ — Patti Smith cumple 80 años con el anuncio de «Year of Horses», su nuevo documental de concierto
 - https://memoaponte.com/es/articulo/mario-hermoso-renueva-roma-2028-opcion-otro-ano/ — Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más
