@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/andy-cohen-compromiso-kevin-sobieski-nochevieja/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T21:24:00+00:00</news:publication_date>
+      <news:title>Andy Cohen se compromete con Kevin Sobieski y lo anuncia horas antes de su especial de Nochevieja</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/abraham-vazquez-muerte-reportada-nuevo-laredo/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T21:24:00+00:00</news:publication_date>
+      <news:title>Reportan la muerte de Abraham Vázquez, voz de los corridos tumbados, a los 27 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/barbara-mori-trance-hermandad-blanca-podcast-viral/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T21:24:00+00:00</news:publication_date>
+      <news:title>Bárbara Mori entra en trance en un podcast y relata una nave de la «Hermandad Blanca»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/caroline-thompson-muere-70-als-guionista-tim-burton/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T21:24:00+00:00</news:publication_date>
+      <news:title>Muere Caroline Thompson, guionista de «Edward Scissorhands», a los 70 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/thalia-arthur-hanlon-asi-fue-feliz-2027-univision/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T07:24:00+00:00</news:publication_date>
       <news:title>Vicki Gunvalson dice sí: compromiso con Michael Smith tras más de cuatro años juntos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/amelia-gray-hamlin-compromiso-nicolai-marciano-guess/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
-      <news:title>Amelia Gray Hamlin dice sí: compromiso sorpresa al atardecer con el heredero de Guess</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/carlos-robles-muere-46-anos-accidente-laboral-toledo/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
-      <news:title>Muere Carlos Robles a los 46 años: el actor de Águila Roja cayó de un tejado en Toledo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/pablo-alboran-sinfonico-numero-uno-ventas-espana/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
-      <news:title>Pablo Alborán cierra 2026 en lo más alto: SINFØNICO, número 1 de ventas en España</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/aitana-42-llenos-cuarto-azul-485000-espectadores/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
-      <news:title>Aitana cierra 2026 con 42 llenos: la gira Cuarto Azul supera los 485.000 espectadores</news:title>
     </news:news>
   </url>
 </urlset>
