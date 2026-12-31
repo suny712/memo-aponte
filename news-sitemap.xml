@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/thalia-arthur-hanlon-asi-fue-feliz-2027-univision/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:24:00+00:00</news:publication_date>
+      <news:title>Thalía recibe 2027 cantando «Así Fue» con Arthur Hanlon en el especial de Univision</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/guaynaa-times-square-fin-ano-2026-nueva-york/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:24:00+00:00</news:publication_date>
+      <news:title>Guaynaa cierra 2026 en Times Square: actuación a las 11:05 p.m. antes de la bola</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/jack-black-kate-winslet-cate-blanchett-confunde-nombre/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:24:00+00:00</news:publication_date>
+      <news:title>Jack Black confiesa que siempre llama Cate Blanchett a Kate Winslet: «Nunca volverá a trabajar conmigo»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sara-stewart-brown-jorge-lanata-dos-anos-muerte/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T19:24:00+00:00</news:publication_date>
+      <news:title>«Cada día más, no menos»: Sara Stewart Brown recuerda a Jorge Lanata a dos años de su muerte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/john-legend-padre-ronald-stephens-muere-77-anos/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
       <news:title>Aitana cierra 2026 con 42 llenos: la gira Cuarto Azul supera los 485.000 espectadores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/checo-perez-emily-en-paris-cinco-vueltas-lily-collins/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
-      <news:title>Checo Pérez acelera en París: su cameo en la temporada final de Emily in Paris</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/patti-smith-80-anos-year-of-horses-cines-febrero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
-      <news:title>Patti Smith cumple 80 años con el anuncio de «Year of Horses», su nuevo documental de concierto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/mario-hermoso-renueva-roma-2028-opcion-otro-ano/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
-      <news:title>Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/itati-cantoral-senora-wormwood-matilda-musical-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
-      <news:title>Itatí Cantoral será la señora Wormwood en Matilda, el musical en Ciudad de México</news:title>
     </news:news>
   </url>
 </urlset>
