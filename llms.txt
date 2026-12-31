@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 454 total)
+## Latest stories (31 dic 2026, 458 total)
+- https://memoaponte.com/es/articulo/snooki-diverticulitis-urgencias-tras-superar-cancer/ — Snooki vuelve a urgencias: diverticulitis meses después de superar el cáncer
+- https://memoaponte.com/es/articulo/peter-walker-hombre-marlboro-muere-99-anos/ — Muere a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro
+- https://memoaponte.com/es/articulo/joyce-carol-oates-disculpa-madre-seth-rogen/ — Joyce Carol Oates se disculpa con la madre de Seth Rogen tras llamarlo «totalmente poco atractivo»
+- https://memoaponte.com/es/articulo/kaia-gerber-quinn-hughes-podcast-esposas-wild/ — «Little Miss Kaia»: las esposas del Minnesota Wild avivan el romance de Kaia Gerber y Quinn Hughes
 - https://memoaponte.com/es/articulo/cristina-pedroche-alberto-chicote-campanadas-100000-euros/ — Pedroche y Chicote dan las Campanadas con 100.000 euros en juego en Antena 3
 - https://memoaponte.com/es/articulo/thibaut-courtois-esguince-tobillo-real-madrid-getafe/ — Courtois sufre un esguince de tobillo y pone en vilo al Real Madrid ante el Getafe
 - https://memoaponte.com/es/articulo/anthony-hopkins-51-anos-sobrio-cumple-89/ — Anthony Hopkins cumple 89 años celebrando 51 sin beber: «Podía haberme matado»
