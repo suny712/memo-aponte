@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (1 ene 2027, 470 total)
+## Latest stories (1 ene 2027, 474 total)
+- https://memoaponte.com/es/articulo/lainey-wilson-times-square-rockin-eve-2027/ — Lainey Wilson encabeza la despedida de 2026 en Times Square en el especial de Ryan Seacrest
+- https://memoaponte.com/es/articulo/tono-rosario-ramon-orlando-despedida-2026-republica-dominicana/ — Toño Rosario y Ramón Orlando ponen la música a la despedida de 2026 en República Dominicana
+- https://memoaponte.com/es/articulo/sofia-castro-paris-pablo-bernot-fin-2026/ — Sofía Castro despide 2026 en París junto a Pablo Bernot, con la Torre Eiffel de fondo
+- https://memoaponte.com/es/articulo/aleks-syntek-presidencia-dia-inocentes-broma/ — Aleks Syntek «se lanza» a la presidencia de México… en pleno Día de los Inocentes
 - https://memoaponte.com/es/articulo/andy-cohen-compromiso-kevin-sobieski-nochevieja/ — Andy Cohen se compromete con Kevin Sobieski y lo anuncia horas antes de su especial de Nochevieja
 - https://memoaponte.com/es/articulo/abraham-vazquez-muerte-reportada-nuevo-laredo/ — Reportan la muerte de Abraham Vázquez, voz de los corridos tumbados, a los 27 años
 - https://memoaponte.com/es/articulo/barbara-mori-trance-hermandad-blanca-podcast-viral/ — Bárbara Mori entra en trance en un podcast y relata una nave de la «Hermandad Blanca»
