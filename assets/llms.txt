@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 430 total)
+## Latest stories (31 dic 2026, 434 total)
+- https://memoaponte.com/es/articulo/checo-perez-emily-en-paris-cinco-vueltas-lily-collins/ — Checo Pérez acelera en París: su cameo en la temporada final de Emily in Paris
+- https://memoaponte.com/es/articulo/patti-smith-80-anos-year-of-horses-cines-febrero-2027/ — Patti Smith cumple 80 años con el anuncio de «Year of Horses», su nuevo documental de concierto
+- https://memoaponte.com/es/articulo/mario-hermoso-renueva-roma-2028-opcion-otro-ano/ — Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más
+- https://memoaponte.com/es/articulo/itati-cantoral-senora-wormwood-matilda-musical-2027/ — Itatí Cantoral será la señora Wormwood en Matilda, el musical en Ciudad de México
 - https://memoaponte.com/es/articulo/ricky-martin-ano-nuevo-cnn-hard-rock-florida/ — Ricky Martin despedirá 2026 en vivo en CNN, desde Florida, junto a Anderson Cooper y Andy Cohen
 - https://memoaponte.com/es/articulo/elvis-presley-regresa-las-vegas-fontainebleau-elvatar/ — Elvis Presley «regresará» a Las Vegas: mega show en el Fontainebleau y entradas el 8 de enero, su 92 cumpleaños
 - https://memoaponte.com/es/articulo/pedro-pascal-billie-eilish-deadline-82-peliculas-2027/ — Pedro Pascal y Billie Eilish encabezan la lista de Deadline de 82 películas rumbo a los festivales de 2027

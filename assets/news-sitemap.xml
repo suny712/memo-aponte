@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/checo-perez-emily-en-paris-cinco-vueltas-lily-collins/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
+      <news:title>Checo Pérez acelera en París: su cameo en la temporada final de Emily in Paris</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/patti-smith-80-anos-year-of-horses-cines-febrero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
+      <news:title>Patti Smith cumple 80 años con el anuncio de «Year of Horses», su nuevo documental de concierto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/mario-hermoso-renueva-roma-2028-opcion-otro-ano/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
+      <news:title>Mario Hermoso renueva con la Roma hasta 2028, con opción a un año más</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/itati-cantoral-senora-wormwood-matilda-musical-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:24:00+00:00</news:publication_date>
+      <news:title>Itatí Cantoral será la señora Wormwood en Matilda, el musical en Ciudad de México</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/ricky-martin-ano-nuevo-cnn-hard-rock-florida/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -211,33 +243,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
       <news:title>David González deja América de Cali a días del centenario y la Libertadores: Reinaldo Rueda, candidato número uno</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/neymar-helicoptero-busqueda-diogenes-portero-santos-buzios/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
-      <news:title>Neymar pone su helicóptero y su bolsillo en la búsqueda de Diógenes, el portero del Santos desaparecido en Búzios</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/baekhyun-chen-xiumin-dejan-exo-8-enero-sm-exo-cbx/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
-      <news:title>Baekhyun, Chen y Xiumin dejan EXO el 8 de enero: SM cierra la era EXO-CBX</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lamine-yamal-doble-corona-dubai-globe-soccer-mvp-laliga/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
-      <news:title>Lamine Yamal, doble corona en Dubái: MVP de la temporada y mejor jugador de LaLiga en los Globe Soccer</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/law-roach-zendaya-factura-decada-350-dolares-look/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
-      <news:title>Law Roach revela que Zendaya no ve una factura suya desde hace una década: «350 dólares por look, nunca subí la tarifa»</news:title>
     </news:news>  </url>
 </urlset>
