@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/jesus-vazquez-campanadas-rtve-testamento-refugiados/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:24:00+00:00</news:publication_date>
+      <news:title>Jesús Vázquez da las Campanadas en RTVE y deja su herencia a los refugiados vía ACNUR</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/marta-hazas-49-anos-nochevieja-viaje-sorpresa/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:24:00+00:00</news:publication_date>
+      <news:title>Marta Hazas cumple 49 años en Nochevieja y lo celebra con un viaje sorpresa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/scarlett-johansson-homenaje-marvel-black-widow-doomsday/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:24:00+00:00</news:publication_date>
+      <news:title>Marvel homenajea a Scarlett Johansson y reaviva el debate sobre el regreso de la Viuda Negra</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/silvia-abril-campanadas-rtve-sueno-aplazado-buenafuente/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:24:00+00:00</news:publication_date>
+      <news:title>Silvia Abril cumple su sueño aplazado: presenta las Campanadas de RTVE un año después</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/kelly-osbourne-ozzy-ano-mas-duro-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T21:24:00+00:00</news:publication_date>
       <news:title>El City se atasca en Everton y el Leeds golea 5-0 al Hull para meterse en el top 4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/fernando-colunga-blanca-soto-hijo-crucero-disney-video-viral/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T19:24:00+00:00</news:publication_date>
-      <news:title>Fernando Colunga y Blanca Soto, captados por primera vez con su hijo en un crucero de Disney</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lara-alvarez-francisco-cacho-ruptura-tres-semanas-romance/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T19:24:00+00:00</news:publication_date>
-      <news:title>Lara Álvarez y Francisco Cacho rompen tres semanas después de hacerse público su romance, según su entorno</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/miley-cyrus-primera-navidad-casada-reconciliada-billy-ray/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T19:24:00+00:00</news:publication_date>
-      <news:title>Miley Cyrus, primera Navidad casada y reconciliada con su padre Billy Ray</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-barry-cutler-79-anos-parrot-man-days-of-our-lives/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T19:24:00+00:00</news:publication_date>
-      <news:title>Muere Barry Cutler a los 79 años, el inolvidable Parrot Man de «Days of Our Lives»</news:title>
     </news:news>
   </url>
 </urlset>

@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 446 total)
+## Latest stories (31 dic 2026, 450 total)
+- https://memoaponte.com/es/articulo/jesus-vazquez-campanadas-rtve-testamento-refugiados/ — Jesús Vázquez da las Campanadas en RTVE y deja su herencia a los refugiados vía ACNUR
+- https://memoaponte.com/es/articulo/marta-hazas-49-anos-nochevieja-viaje-sorpresa/ — Marta Hazas cumple 49 años en Nochevieja y lo celebra con un viaje sorpresa
+- https://memoaponte.com/es/articulo/scarlett-johansson-homenaje-marvel-black-widow-doomsday/ — Marvel homenajea a Scarlett Johansson y reaviva el debate sobre el regreso de la Viuda Negra
+- https://memoaponte.com/es/articulo/silvia-abril-campanadas-rtve-sueno-aplazado-buenafuente/ — Silvia Abril cumple su sueño aplazado: presenta las Campanadas de RTVE un año después
 - https://memoaponte.com/es/articulo/kelly-osbourne-ozzy-ano-mas-duro-2027/ — Kelly Osbourne despide «uno de los años más duros de mi vida» recordando a Ozzy
 - https://memoaponte.com/es/articulo/connor-storrie-villano-ghost-rider-marvel-gosling/ — Connor Storrie será el villano de «Ghost Rider» frente a Ryan Gosling, según Deadline
 - https://memoaponte.com/es/articulo/angela-torres-cuerpo-brasil-felicidad-peso/ — Ángela Torres responde a los comentarios sobre su cuerpo: «Mi felicidad no depende de cuánto peso»
