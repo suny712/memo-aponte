@@ -8905,12 +8905,22 @@ var css=document.createElement("style");css.id="maVipNy";css.textContent=
 +".heroKicker,.hero-main .kicker{background:linear-gradient(100deg,#f6d365,#d4af37)!important;color:#241a00!important}"
 /* movil: copia SOBRE la foto, sin bloque plano */
 +"@media(max-width:640px){"
-+"#ma63NY .ma63-img{height:560px!important}"
-+"#ma63NY .ma63-copy{padding:150px 18px 18px!important;background:linear-gradient(0deg,rgba(8,4,18,.95) 0%,rgba(8,4,18,.68) 52%,transparent 100%)!important}"
-+"#ma63NY .ma63-h{font-size:2.35rem!important}"
-+"#ma63NY .ma63-p{font-size:.98rem}"
-+"#ma63NY .ma63-num{font-size:1.75rem!important;padding:4px 11px!important}"
-+"#ma63NY .ma63-card::after{font-size:5.2rem;top:-14px}"
+/* Card grows with its copy (flex + margin-top:auto over an absolute
+   full-bleed photo) so the headline can never spill off the top,
+   whatever the language/countdown/link wrapping does. */
++"#ma63NY .ma63-card{display:flex;flex-direction:column;min-height:620px}"
++"#ma63NY .ma63-img{position:absolute;inset:0;width:100%;height:100%!important}"
++"#ma63NY .ma63-copy{position:relative!important;inset:auto;margin-top:auto;padding:120px 16px 16px!important;background:linear-gradient(0deg,rgba(8,4,18,.95) 0%,rgba(8,4,18,.72) 55%,transparent 100%)!important}"
++"#ma63NY .ma63-k{font-size:.72rem;padding:6px 12px}"
++"#ma63NY .ma63-h{font-size:2rem!important;line-height:1.02;margin:10px 0 6px}"
++"#ma63NY .ma63-p{font-size:.94rem;margin-bottom:10px}"
++"#ma63NY .ma63-cd{gap:5px;margin-bottom:10px}"
++"#ma63NY .ma63-cdlab{flex-basis:100%;margin-bottom:2px}"
++"#ma63NY .ma63-num{font-size:1.35rem!important;padding:3px 8px!important;border-radius:11px}"
++"#ma63NY .ma63-cd small{font-size:.62rem;letter-spacing:.04em}"
++"#ma63NY .ma63-links{gap:6px}"
++"#ma63NY .ma63-link{padding:7px 12px;font-size:.85rem}"
++"#ma63NY .ma63-card::after{font-size:4.6rem;top:-10px;right:6px}"
 +"}"
 +"@media(prefers-reduced-motion:reduce){#ma63NY .ma63-card::before{animation:none}}";
 document.head.appendChild(css);
