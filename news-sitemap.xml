@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/amelia-gray-hamlin-compromiso-nicolai-marciano-guess/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
+      <news:title>Amelia Gray Hamlin dice sí: compromiso sorpresa al atardecer con el heredero de Guess</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/carlos-robles-muere-46-anos-accidente-laboral-toledo/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
+      <news:title>Muere Carlos Robles a los 46 años: el actor de Águila Roja cayó de un tejado en Toledo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/pablo-alboran-sinfonico-numero-uno-ventas-espana/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
+      <news:title>Pablo Alborán cierra 2026 en lo más alto: SINFØNICO, número 1 de ventas en España</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/aitana-42-llenos-cuarto-azul-485000-espectadores/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T05:24:00+00:00</news:publication_date>
+      <news:title>Aitana cierra 2026 con 42 llenos: la gira Cuarto Azul supera los 485.000 espectadores</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/checo-perez-emily-en-paris-cinco-vueltas-lily-collins/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -215,33 +247,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T15:24:00+00:00</news:publication_date>
       <news:title>La granja de David Beckham en los Cotswolds: huerta, dos invernaderos y 28 colmenas de miel Golden Beez</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/nicole-neumann-manu-urcera-separacion-lam-clausula-15000/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
-      <news:title>Nicole Neumann y Manu Urcera, ¿separados tras la Navidad en Disney? LAM habla de crisis y una cláusula de 15.000 dólares</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/muere-jozue-elizalde-banda-la-ejecutiva-tres-meses-hospitalizado/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
-      <news:title>Muere Jozué Elizalde, vocalista de Banda La Ejecutiva, tras tres meses hospitalizado</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lucero-yuri-entre-amigas-tour-mexico-sin-egos-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
-      <news:title>Lucero y Yuri traen el Entre Amigas Tour a México «sin egos»: Puebla, Monterrey, CDMX y Querétaro en 2027</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/david-gonzalez-deja-america-de-cali-reinaldo-rueda-candidato/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T13:24:00+00:00</news:publication_date>
-      <news:title>David González deja América de Cali a días del centenario y la Libertadores: Reinaldo Rueda, candidato número uno</news:title>
     </news:news>  </url>
 </urlset>
