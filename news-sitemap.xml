@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/ricky-martin-ano-nuevo-cnn-hard-rock-florida/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T01:24:00+00:00</news:publication_date>
+      <news:title>Ricky Martin despedirá 2026 en vivo en CNN, desde Florida, junto a Anderson Cooper y Andy Cohen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/elvis-presley-regresa-las-vegas-fontainebleau-elvatar/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T01:24:00+00:00</news:publication_date>
+      <news:title>Elvis Presley «regresará» a Las Vegas: mega show en el Fontainebleau y entradas el 8 de enero, su 92 cumpleaños</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/pedro-pascal-billie-eilish-deadline-82-peliculas-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T01:24:00+00:00</news:publication_date>
+      <news:title>Pedro Pascal y Billie Eilish encabezan la lista de Deadline de 82 películas rumbo a los festivales de 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/nochevieja-famosos-espanoles-ana-torroja-puerta-sol-belen-esteban/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T01:24:00+00:00</news:publication_date>
+      <news:title>Nochevieja de los famosos españoles: Ana Torroja cantará «Un año más» en la Puerta del Sol y Belén Esteban recibe 2027 en EE. UU.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/liverpool-remonta-aston-villa-5-2-arsenal-lider-premier/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -207,33 +239,5 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T11:24:00+00:00</news:publication_date>
       <news:title>Law Roach revela que Zendaya no ve una factura suya desde hace una década: «350 dólares por look, nunca subí la tarifa»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ana-obregon-portada-hola-perdon-antonia-dellatte-paz/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
-      <news:title>Ana Obregón cierra 2026 en la portada de ¡Hola! explicando su perdón a Antonia Dell'Atte: «Cerrar ese capítulo supone la paz que necesito»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ivan-angulo-krasnodar-2030-orlando-city-rusia/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
-      <news:title>Iván Angulo es del Krasnodar hasta 2030: el extremo colombiano deja Orlando City rumbo a Rusia</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kylie-jenner-timothee-chalamet-rosa-aspen-stormi/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
-      <news:title>Kylie Jenner y Timothée Chalamet, de rosa a juego en la nieve de Aspen con Stormi</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lil-wayne-estrella-paseo-fama-2867-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T09:24:00+00:00</news:publication_date>
-      <news:title>Lil Wayne abrirá 2027 en el Paseo de la Fama: estrella 2.867 el 14 de enero con Big Boy de maestro de ceremonias</news:title>
     </news:news>  </url>
 </urlset>
