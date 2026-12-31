@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/cristina-pedroche-alberto-chicote-campanadas-100000-euros/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
+      <news:title>Pedroche y Chicote dan las Campanadas con 100.000 euros en juego en Antena 3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/thibaut-courtois-esguince-tobillo-real-madrid-getafe/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
+      <news:title>Courtois sufre un esguince de tobillo y pone en vilo al Real Madrid ante el Getafe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/anthony-hopkins-51-anos-sobrio-cumple-89/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
+      <news:title>Anthony Hopkins cumple 89 años celebrando 51 sin beber: «Podía haberme matado»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/andres-hurtado-chibolin-prision-preventiva-ocho-meses/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
+      <news:title>Chibolín seguirá ocho meses más en prisión preventiva en Perú por presunto lavado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/jesus-vazquez-campanadas-rtve-testamento-refugiados/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
       <news:title>Victoria Beckham logra beneficios tras 18 años de pérdidas: la belleza salvó a la marca</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/yuya-siddhartha-boda-secreta-playa-hijo-mar/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T21:24:00+00:00</news:publication_date>
-      <news:title>Yuya y Siddhartha confirman su boda secreta en la playa, con su hijo Mar como testigo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/shakira-fortnite-sorpresa-2-enero-loba/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T21:24:00+00:00</news:publication_date>
-      <news:title>Shakira anuncia una sorpresa en Fortnite para el 2 de enero: «¡Auuuuuu!»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/zach-bryan-samantha-leonard-primer-bebe-embarazo/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T21:24:00+00:00</news:publication_date>
-      <news:title>Zach Bryan anuncia su primer bebé con Samantha Leonard, a punto de cumplir un año de casados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/manchester-city-everton-leeds-hull-premier-league/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T21:24:00+00:00</news:publication_date>
-      <news:title>El City se atasca en Everton y el Leeds golea 5-0 al Hull para meterse en el top 4</news:title>
     </news:news>
   </url>
 </urlset>
