@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/kelly-osbourne-ozzy-ano-mas-duro-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
+      <news:title>Kelly Osbourne despide «uno de los años más duros de mi vida» recordando a Ozzy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/connor-storrie-villano-ghost-rider-marvel-gosling/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
+      <news:title>Connor Storrie será el villano de «Ghost Rider» frente a Ryan Gosling, según Deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/angela-torres-cuerpo-brasil-felicidad-peso/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
+      <news:title>Ángela Torres responde a los comentarios sobre su cuerpo: «Mi felicidad no depende de cuánto peso»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/denise-richards-charlie-sheen-version-ia-facelift/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
+      <news:title>Denise Richards cuenta el piropo de Charlie Sheen tras su lifting: «Pareces una versión IA de ti misma»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/jose-mota-historias-para-no-vivir-nochevieja-la-1/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -224,32 +256,4 @@
       <news:title>Muere Barry Cutler a los 79 años, el inolvidable Parrot Man de «Days of Our Lives»</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/don-francisco-86-anos-reflexion-vejez-mas-presente-que-futuro/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
-      <news:title>Don Francisco cumple 86 años: «Aprendí a disfrutar más de lo que tengo»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/tamara-falco-no-soy-infeliz-por-no-tener-hijos-sin-confirmacion/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
-      <news:title>Tamara Falcó, portada de Diez Minutos: «No soy infeliz por no tener hijos»</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/amad-diallo-psg-milan-atletico-preguntan-united-sin-ofertas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
-      <news:title>PSG, Milan y Atlético preguntan por Amad Diallo, pero el United no lo vende (todavía)</news:title>
-    </news:news>  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/hilary-duff-comeback-luck-or-something-lucky-me-tour-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T17:45:00+00:00</news:publication_date>
-      <news:title>Hilary Duff y su «full-circle moment»: el regreso que se convirtió en gira millonaria</news:title>
-    </news:news>  </url>
 </urlset>
