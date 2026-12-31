@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 438 total)
+## Latest stories (31 dic 2026, 442 total)
+- https://memoaponte.com/es/articulo/jose-mota-historias-para-no-vivir-nochevieja-la-1/ — José Mota despide 2026 en La 1: «Historias para no vivir», su Nochevieja número 26
+- https://memoaponte.com/es/articulo/ashley-judd-20-anos-sin-alcohol-recuperacion/ — Ashley Judd celebra 20 años sin alcohol: «Hip, hip, hurra»
+- https://memoaponte.com/es/articulo/can-yaman-espana-laberinto-mariposas-netflix/ — Can Yaman apuesta por España: aprendió español, rechazó Italia y prepara una película de Netflix
+- https://memoaponte.com/es/articulo/vicki-gunvalson-compromiso-michael-smith/ — Vicki Gunvalson dice sí: compromiso con Michael Smith tras más de cuatro años juntos
 - https://memoaponte.com/es/articulo/amelia-gray-hamlin-compromiso-nicolai-marciano-guess/ — Amelia Gray Hamlin dice sí: compromiso sorpresa al atardecer con el heredero de Guess
 - https://memoaponte.com/es/articulo/carlos-robles-muere-46-anos-accidente-laboral-toledo/ — Muere Carlos Robles a los 46 años: el actor de Águila Roja cayó de un tejado en Toledo
 - https://memoaponte.com/es/articulo/pablo-alboran-sinfonico-numero-uno-ventas-espana/ — Pablo Alborán cierra 2026 en lo más alto: SINFØNICO, número 1 de ventas en España
