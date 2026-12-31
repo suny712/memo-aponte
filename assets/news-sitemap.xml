@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/snooki-diverticulitis-urgencias-tras-superar-cancer/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
+      <news:title>Snooki vuelve a urgencias: diverticulitis meses después de superar el cáncer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/peter-walker-hombre-marlboro-muere-99-anos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
+      <news:title>Muere a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/joyce-carol-oates-disculpa-madre-seth-rogen/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
+      <news:title>Joyce Carol Oates se disculpa con la madre de Seth Rogen tras llamarlo «totalmente poco atractivo»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/kaia-gerber-quinn-hughes-podcast-esposas-wild/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
+      <news:title>«Little Miss Kaia»: las esposas del Minnesota Wild avivan el romance de Kaia Gerber y Quinn Hughes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/cristina-pedroche-alberto-chicote-campanadas-100000-euros/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T01:24:00+00:00</news:publication_date>
       <news:title>Nochevieja de los famosos españoles: Ana Torroja cantará «Un año más» en la Puerta del Sol y Belén Esteban recibe 2027 en EE. UU.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/liverpool-remonta-aston-villa-5-2-arsenal-lider-premier/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
-      <news:title>El Liverpool remonta un 2-0 y golea 5-2 al Aston Villa; el Arsenal sigue líder de la Premier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/icardi-china-suarez-nueva-york-ano-nuevo-varon/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
-      <news:title>Icardi y la China Suárez reciben 2027 en Nueva York, a la espera de su primer hijo varón</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/dave-keuning-killers-cirugia-corazon-ictus/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
-      <news:title>Dave Keuning, de The Killers, se opera del corazón tras el ictus que casi lo mata en noviembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/victoria-beckham-beneficios-18-anos-perdidas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:24:00+00:00</news:publication_date>
-      <news:title>Victoria Beckham logra beneficios tras 18 años de pérdidas: la belleza salvó a la marca</news:title>
     </news:news>
   </url>
 </urlset>
