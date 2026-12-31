@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (31 dic 2026, 458 total)
+## Latest stories (31 dic 2026, 462 total)
+- https://memoaponte.com/es/articulo/john-legend-padre-ronald-stephens-muere-77-anos/ — John Legend despide a su padre, Ronald Lamar Stephens, muerto a los 77 años tras un cáncer
+- https://memoaponte.com/es/articulo/gracie-abrams-protagonista-please-debut-actriz-a24/ — Gracie Abrams no debutará con un papel pequeño: será la protagonista de Please, de A24
+- https://memoaponte.com/es/articulo/adele-rumor-album-sorpresa-fin-ano-sin-confirmacion/ — El falso álbum sorpresa de Adele: un rumor de fin de año que la cantante nunca confirmó
+- https://memoaponte.com/es/articulo/jj-gabriel-real-madrid-fichaje-manchester-united-2027/ — JJ Gabriel, la joya de 16 años del Manchester United, firma con el Real Madrid desde el 1 de enero
 - https://memoaponte.com/es/articulo/snooki-diverticulitis-urgencias-tras-superar-cancer/ — Snooki vuelve a urgencias: diverticulitis meses después de superar el cáncer
 - https://memoaponte.com/es/articulo/peter-walker-hombre-marlboro-muere-99-anos/ — Muere a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro
 - https://memoaponte.com/es/articulo/joyce-carol-oates-disculpa-madre-seth-rogen/ — Joyce Carol Oates se disculpa con la madre de Seth Rogen tras llamarlo «totalmente poco atractivo»
