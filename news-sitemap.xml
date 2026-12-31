@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/lainey-wilson-times-square-rockin-eve-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
+      <news:title>Lainey Wilson encabeza la despedida de 2026 en Times Square en el especial de Ryan Seacrest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/tono-rosario-ramon-orlando-despedida-2026-republica-dominicana/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
+      <news:title>Toño Rosario y Ramón Orlando ponen la música a la despedida de 2026 en República Dominicana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sofia-castro-paris-pablo-bernot-fin-2026/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
+      <news:title>Sofía Castro despide 2026 en París junto a Pablo Bernot, con la Torre Eiffel de fondo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/aleks-syntek-presidencia-dia-inocentes-broma/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
+      <news:title>Aleks Syntek «se lanza» a la presidencia de México… en pleno Día de los Inocentes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/andy-cohen-compromiso-kevin-sobieski-nochevieja/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
       <news:title>Denise Richards cuenta el piropo de Charlie Sheen tras su lifting: «Pareces una versión IA de ti misma»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jose-mota-historias-para-no-vivir-nochevieja-la-1/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:24:00+00:00</news:publication_date>
-      <news:title>José Mota despide 2026 en La 1: «Historias para no vivir», su Nochevieja número 26</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ashley-judd-20-anos-sin-alcohol-recuperacion/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:24:00+00:00</news:publication_date>
-      <news:title>Ashley Judd celebra 20 años sin alcohol: «Hip, hip, hurra»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/can-yaman-espana-laberinto-mariposas-netflix/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:24:00+00:00</news:publication_date>
-      <news:title>Can Yaman apuesta por España: aprendió español, rechazó Italia y prepara una película de Netflix</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/vicki-gunvalson-compromiso-michael-smith/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T07:24:00+00:00</news:publication_date>
-      <news:title>Vicki Gunvalson dice sí: compromiso con Michael Smith tras más de cuatro años juntos</news:title>
     </news:news>
   </url>
 </urlset>
