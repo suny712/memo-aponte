@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/jencarlos-canela-boda-2027-olivia-elliott/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
+      <news:title>Jencarlos Canela confirma que se casa en 2027 con Olivia Elliott: «Esa era la sorpresa que yo no iba a decir»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/danna-paola-alex-hoyer-ano-nuevo-2027-juntos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
+      <news:title>Danna Paola y Alex Hoyer reaparecen juntos en Año Nuevo y frenan los rumores de separación</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/silvestre-dangond-agenda-2027-vina-del-mar-vivir-bonito/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
+      <news:title>Silvestre Dangond arranca 2027 en Ocaña y prepara dos debuts: Viña del Mar y el Estadio Monumental de Caracas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/hilary-duff-mintz-plasse-bajo-nochevieja-las-vegas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
+      <news:title>McLovin al bajo: Christopher Mintz-Plasse sorprende en la banda de Hilary Duff en Nochevieja en Las Vegas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/kim-kardashian-lewis-hamilton-2027-enamorados/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
       <news:title>Freya Skye ofrecerá su primer concierto en la Ciudad de México el 18 de enero: boletos agotados en el Auditorio BB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/alicia-keys-presentara-grammys-2027-tercera-vez/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
-      <news:title>Alicia Keys presentará los Grammys 2027 por tercera vez: «No sabía que iba a hacer esto otra vez»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/niurka-marcos-boda-bruno-espino-12-enero-merida/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
-      <news:title>Niurka Marcos se casa el 12 de enero en Mérida: su cuarta boda civil, tras ganar «La Granja VIP»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/victoria-ruffo-regreso-telenovelas-2027-guero-castro/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
-      <news:title>Victoria Ruffo prepara su regreso a las telenovelas en 2027, de nuevo con «El Güero» Castro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/laurita-fernandez-matias-busquet-punta-del-este-crisis/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
-      <news:title>Laurita Fernández y Matías Busquet, unidos en Punta del Este tras los rumores de crisis</news:title>
     </news:news>
   </url>
 </urlset>
