@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/kim-kardashian-lewis-hamilton-2027-enamorados/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
+      <news:title>Kim Kardashian y Lewis Hamilton empiezan 2027 enamorados tras un año de rumores que se hicieron visibles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/jimena-baron-ano-nuevo-mari-donante-rinon-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
+      <news:title>Jimena Barón recibe 2027 junto a Mari, la mujer que le donó un riñón: «¡Feliz vida nueva para mí!»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/millie-bobby-brown-4-of-us-4-ever-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
+      <news:title>Millie Bobby Brown recibe 2027 en familia con Jake Bongiovi y sus dos hijos: «4 of us 4 ever»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/vanessa-hudgens-nochevieja-batido-hijo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
+      <news:title>Vanessa Hudgens celebra no salir en Nochevieja: «Puedes ponerte lo que quieras y limpiar el batido de tu hijo»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/bts-mikrokosmos-seul-ano-nuevo-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
       <news:title>Laurita Fernández y Matías Busquet, unidos en Punta del Este tras los rumores de crisis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/karol-g-recibe-2027-tokio-torre-vestido-negro/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T03:24:00+00:00</news:publication_date>
-      <news:title>Karol G recibe el 2027 desde Tokio: vestido negro, terraza y la Torre de Tokio iluminada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lucia-mendez-proposito-novio-2027-publico-exige/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T03:24:00+00:00</news:publication_date>
-      <news:title>Lucía Méndez cede ante su público: su propósito para 2027 es tener novio, pero sin perder su autonomía</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/nikki-glaser-globos-oro-no-asara-taylor-swift/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T03:24:00+00:00</news:publication_date>
-      <news:title>Nikki Glaser no «asará» a Taylor Swift en los Globos de Oro: «Mi trabajo es presentar, no asar»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kiefer-sutherland-acusado-tres-delitos-menores-uber/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T03:24:00+00:00</news:publication_date>
-      <news:title>Kiefer Sutherland, acusado de tres delitos menores por la presunta agresión a un conductor de Uber</news:title>
     </news:news>
   </url>
 </urlset>
