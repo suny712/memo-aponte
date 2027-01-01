@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (1 ene 2027, 482 total)
+## Latest stories (1 ene 2027, 486 total)
+- https://memoaponte.com/es/articulo/alicia-keys-presentara-grammys-2027-tercera-vez/ — Alicia Keys presentará los Grammys 2027 por tercera vez: «No sabía que iba a hacer esto otra vez»
+- https://memoaponte.com/es/articulo/niurka-marcos-boda-bruno-espino-12-enero-merida/ — Niurka Marcos se casa el 12 de enero en Mérida: su cuarta boda civil, tras ganar «La Granja VIP»
+- https://memoaponte.com/es/articulo/victoria-ruffo-regreso-telenovelas-2027-guero-castro/ — Victoria Ruffo prepara su regreso a las telenovelas en 2027, de nuevo con «El Güero» Castro
+- https://memoaponte.com/es/articulo/laurita-fernandez-matias-busquet-punta-del-este-crisis/ — Laurita Fernández y Matías Busquet, unidos en Punta del Este tras los rumores de crisis
 - https://memoaponte.com/es/articulo/karol-g-recibe-2027-tokio-torre-vestido-negro/ — Karol G recibe el 2027 desde Tokio: vestido negro, terraza y la Torre de Tokio iluminada
 - https://memoaponte.com/es/articulo/lucia-mendez-proposito-novio-2027-publico-exige/ — Lucía Méndez cede ante su público: su propósito para 2027 es tener novio, pero sin perder su autonomía
 - https://memoaponte.com/es/articulo/nikki-glaser-globos-oro-no-asara-taylor-swift/ — Nikki Glaser no «asará» a Taylor Swift en los Globos de Oro: «Mi trabajo es presentar, no asar»
