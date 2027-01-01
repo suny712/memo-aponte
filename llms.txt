@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (1 ene 2027, 486 total)
+## Latest stories (1 ene 2027, 490 total)
+- https://memoaponte.com/es/articulo/cachirula-dj-loojan-angel-independencia-ano-nuevo-2027/ — Cachirula cierra el Año Nuevo en el Ángel de la Independencia y anuncia seis canciones con DJ Loojan
+- https://memoaponte.com/es/articulo/angel-sarante-padre-yiyo-sarante-muere/ — Muere Ángel Sarante, padre de Yiyo Sarante y Julián Oro Duro: el salsero cancela sus conciertos en Estados Unidos
+- https://memoaponte.com/es/articulo/jaehyun-nct-gira-asia-album-enero-2027/ — Jaehyun, de NCT, anuncia su primera gira asiática en solitario y su segundo álbum para el 25 de enero
+- https://memoaponte.com/es/articulo/freya-skye-primer-concierto-cdmx-enero-2027/ — Freya Skye ofrecerá su primer concierto en la Ciudad de México el 18 de enero: boletos agotados en el Auditorio BB
 - https://memoaponte.com/es/articulo/alicia-keys-presentara-grammys-2027-tercera-vez/ — Alicia Keys presentará los Grammys 2027 por tercera vez: «No sabía que iba a hacer esto otra vez»
 - https://memoaponte.com/es/articulo/niurka-marcos-boda-bruno-espino-12-enero-merida/ — Niurka Marcos se casa el 12 de enero en Mérida: su cuarta boda civil, tras ganar «La Granja VIP»
 - https://memoaponte.com/es/articulo/victoria-ruffo-regreso-telenovelas-2027-guero-castro/ — Victoria Ruffo prepara su regreso a las telenovelas en 2027, de nuevo con «El Güero» Castro
