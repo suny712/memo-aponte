@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/alejandra-guzman-revancha-2027-cadera/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
+      <news:title>Alejandra Guzmán promete revancha en 2027 tras su cadera: «El que viene, viene bien duro. Ahí les va la mía»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/dave-chappelle-broma-andy-cohen-compromiso-cnn/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
+      <news:title>Dave Chappelle desata críticas por su broma sobre el compromiso de Andy Cohen en directo en CNN: «Pensé que eras la esposa»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/gisele-bundchen-despide-2026-momentos-preciosos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
+      <news:title>Gisele Bündchen despide 2026 con sus «momentos preciosos»: sus tres hijos, Joaquim Valente y una foto en muletas de Victoria's Secret</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/soulja-boy-cargos-felonia-drogas-georgia/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
+      <news:title>Soulja Boy afronta dos cargos de felonía por drogas en Georgia y podría enfrentar hasta 10 años de prisión</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/manuel-carrasco-campanadas-tve-puerta-sol-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
       <news:title>¿Sonarán las campanas? Las bodas de la farándula peruana que podrían celebrarse en 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/lainey-wilson-times-square-rockin-eve-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
-      <news:title>Lainey Wilson encabeza la despedida de 2026 en Times Square en el especial de Ryan Seacrest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/tono-rosario-ramon-orlando-despedida-2026-republica-dominicana/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
-      <news:title>Toño Rosario y Ramón Orlando ponen la música a la despedida de 2026 en República Dominicana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/sofia-castro-paris-pablo-bernot-fin-2026/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
-      <news:title>Sofía Castro despide 2026 en París junto a Pablo Bernot, con la Torre Eiffel de fondo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/aleks-syntek-presidencia-dia-inocentes-broma/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T23:24:00+00:00</news:publication_date>
-      <news:title>Aleks Syntek «se lanza» a la presidencia de México… en pleno Día de los Inocentes</news:title>
     </news:news>
   </url>
 </urlset>
