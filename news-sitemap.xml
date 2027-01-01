@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/bts-mikrokosmos-seul-ano-nuevo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
+      <news:title>«Mikrokosmos» de BTS suena en la cuenta atrás de Seúl y los fans lo celebran como el himno de entrada a 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/paris-hilton-seychelles-ano-nuevo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
+      <news:title>Paris Hilton recibe 2027 en una isla privada de Seychelles, en yate y rodeada de sus hijos pequeños</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/maluma-medellin-feliz-ano-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
+      <news:title>Maluma saluda 2027 desde Medellín con una foto familiar y un mensaje mínimo: «Feliz Año»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/ana-de-armas-beto-montenegro-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
+      <news:title>Ana de Armas y Beto Montenegro empiezan 2027 como una de las parejas a seguir del año</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/alejandra-guzman-revancha-2027-cadera/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T03:24:00+00:00</news:publication_date>
       <news:title>Kiefer Sutherland, acusado de tres delitos menores por la presunta agresión a un conductor de Uber</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/shakira-gira-record-44-millones-entradas-565-millones/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
-      <news:title>Shakira firma la gira latina más taquillera de la historia: 4,4 millones de entradas y más de 565 millones de dólares</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/bob-iger-despedida-disney-52-anos-josh-damaro/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
-      <news:title>Bob Iger se despide de Disney tras 52 años: «gratitud y optimismo» en el último día de 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/netflix-estrenos-enero-2027-frankenstein-gemelo/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
-      <news:title>Netflix abre 2027 con el «Frankenstein» extendido de Guillermo del Toro y Jamie Dornan por partida doble</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/bodas-peru-2027-ale-venturo-tatiana-calmell-tefi/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
-      <news:title>¿Sonarán las campanas? Las bodas de la farándula peruana que podrían celebrarse en 2027</news:title>
     </news:news>
   </url>
 </urlset>
