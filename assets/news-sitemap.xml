@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/cachirula-dj-loojan-angel-independencia-ano-nuevo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
+      <news:title>Cachirula cierra el Año Nuevo en el Ángel de la Independencia y anuncia seis canciones con DJ Loojan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/angel-sarante-padre-yiyo-sarante-muere/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
+      <news:title>Muere Ángel Sarante, padre de Yiyo Sarante y Julián Oro Duro: el salsero cancela sus conciertos en Estados Unidos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/jaehyun-nct-gira-asia-album-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
+      <news:title>Jaehyun, de NCT, anuncia su primera gira asiática en solitario y su segundo álbum para el 25 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/freya-skye-primer-concierto-cdmx-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
+      <news:title>Freya Skye ofrecerá su primer concierto en la Ciudad de México el 18 de enero: boletos agotados en el Auditorio BB</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/alicia-keys-presentara-grammys-2027-tercera-vez/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T17:24:00+00:00</news:publication_date>
       <news:title>JJ Gabriel, la joya de 16 años del Manchester United, firma con el Real Madrid desde el 1 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/snooki-diverticulitis-urgencias-tras-superar-cancer/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
-      <news:title>Snooki vuelve a urgencias: diverticulitis meses después de superar el cáncer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/peter-walker-hombre-marlboro-muere-99-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
-      <news:title>Muere a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/joyce-carol-oates-disculpa-madre-seth-rogen/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
-      <news:title>Joyce Carol Oates se disculpa con la madre de Seth Rogen tras llamarlo «totalmente poco atractivo»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kaia-gerber-quinn-hughes-podcast-esposas-wild/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
-      <news:title>«Little Miss Kaia»: las esposas del Minnesota Wild avivan el romance de Kaia Gerber y Quinn Hughes</news:title>
     </news:news>
   </url>
 </urlset>
