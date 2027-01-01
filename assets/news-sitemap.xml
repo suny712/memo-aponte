@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/shakira-gira-record-44-millones-entradas-565-millones/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
+      <news:title>Shakira firma la gira latina más taquillera de la historia: 4,4 millones de entradas y más de 565 millones de dólares</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/bob-iger-despedida-disney-52-anos-josh-damaro/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
+      <news:title>Bob Iger se despide de Disney tras 52 años: «gratitud y optimismo» en el último día de 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/netflix-estrenos-enero-2027-frankenstein-gemelo/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
+      <news:title>Netflix abre 2027 con el «Frankenstein» extendido de Guillermo del Toro y Jamie Dornan por partida doble</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/bodas-peru-2027-ale-venturo-tatiana-calmell-tefi/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T01:24:00+00:00</news:publication_date>
+      <news:title>¿Sonarán las campanas? Las bodas de la farándula peruana que podrían celebrarse en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/lainey-wilson-times-square-rockin-eve-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T11:24:00+00:00</news:publication_date>
       <news:title>Silvia Abril cumple su sueño aplazado: presenta las Campanadas de RTVE un año después</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kelly-osbourne-ozzy-ano-mas-duro-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
-      <news:title>Kelly Osbourne despide «uno de los años más duros de mi vida» recordando a Ozzy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/connor-storrie-villano-ghost-rider-marvel-gosling/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
-      <news:title>Connor Storrie será el villano de «Ghost Rider» frente a Ryan Gosling, según Deadline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/angela-torres-cuerpo-brasil-felicidad-peso/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
-      <news:title>Ángela Torres responde a los comentarios sobre su cuerpo: «Mi felicidad no depende de cuánto peso»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/denise-richards-charlie-sheen-version-ia-facelift/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T09:24:00+00:00</news:publication_date>
-      <news:title>Denise Richards cuenta el piropo de Charlie Sheen tras su lifting: «Pareces una versión IA de ti misma»</news:title>
     </news:news>
   </url>
 </urlset>

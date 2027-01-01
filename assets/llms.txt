@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (1 ene 2027, 474 total)
+## Latest stories (1 ene 2027, 478 total)
+- https://memoaponte.com/es/articulo/shakira-gira-record-44-millones-entradas-565-millones/ — Shakira firma la gira latina más taquillera de la historia: 4,4 millones de entradas y más de 565 millones de dólares
+- https://memoaponte.com/es/articulo/bob-iger-despedida-disney-52-anos-josh-damaro/ — Bob Iger se despide de Disney tras 52 años: «gratitud y optimismo» en el último día de 2026
+- https://memoaponte.com/es/articulo/netflix-estrenos-enero-2027-frankenstein-gemelo/ — Netflix abre 2027 con el «Frankenstein» extendido de Guillermo del Toro y Jamie Dornan por partida doble
+- https://memoaponte.com/es/articulo/bodas-peru-2027-ale-venturo-tatiana-calmell-tefi/ — ¿Sonarán las campanas? Las bodas de la farándula peruana que podrían celebrarse en 2027
 - https://memoaponte.com/es/articulo/lainey-wilson-times-square-rockin-eve-2027/ — Lainey Wilson encabeza la despedida de 2026 en Times Square en el especial de Ryan Seacrest
 - https://memoaponte.com/es/articulo/tono-rosario-ramon-orlando-despedida-2026-republica-dominicana/ — Toño Rosario y Ramón Orlando ponen la música a la despedida de 2026 en República Dominicana
 - https://memoaponte.com/es/articulo/sofia-castro-paris-pablo-bernot-fin-2026/ — Sofía Castro despide 2026 en París junto a Pablo Bernot, con la Torre Eiffel de fondo
