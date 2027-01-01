@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/alicia-keys-presentara-grammys-2027-tercera-vez/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
+      <news:title>Alicia Keys presentará los Grammys 2027 por tercera vez: «No sabía que iba a hacer esto otra vez»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/niurka-marcos-boda-bruno-espino-12-enero-merida/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
+      <news:title>Niurka Marcos se casa el 12 de enero en Mérida: su cuarta boda civil, tras ganar «La Granja VIP»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/victoria-ruffo-regreso-telenovelas-2027-guero-castro/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
+      <news:title>Victoria Ruffo prepara su regreso a las telenovelas en 2027, de nuevo con «El Güero» Castro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/laurita-fernandez-matias-busquet-punta-del-este-crisis/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T05:24:00+00:00</news:publication_date>
+      <news:title>Laurita Fernández y Matías Busquet, unidos en Punta del Este tras los rumores de crisis</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/karol-g-recibe-2027-tokio-torre-vestido-negro/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T15:24:00+00:00</news:publication_date>
       <news:title>«Little Miss Kaia»: las esposas del Minnesota Wild avivan el romance de Kaia Gerber y Quinn Hughes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/cristina-pedroche-alberto-chicote-campanadas-100000-euros/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
-      <news:title>Pedroche y Chicote dan las Campanadas con 100.000 euros en juego en Antena 3</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/thibaut-courtois-esguince-tobillo-real-madrid-getafe/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
-      <news:title>Courtois sufre un esguince de tobillo y pone en vilo al Real Madrid ante el Getafe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/anthony-hopkins-51-anos-sobrio-cumple-89/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
-      <news:title>Anthony Hopkins cumple 89 años celebrando 51 sin beber: «Podía haberme matado»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/andres-hurtado-chibolin-prision-preventiva-ocho-meses/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:24:00+00:00</news:publication_date>
-      <news:title>Chibolín seguirá ocho meses más en prisión preventiva en Perú por presunto lavado</news:title>
     </news:news>
   </url>
 </urlset>
