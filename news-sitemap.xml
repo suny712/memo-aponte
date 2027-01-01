@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/china-suarez-mauro-icardi-compromiso-ano-nuevo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:24:00+00:00</news:publication_date>
+      <news:title>La China Suárez y Mauro Icardi se comprometen en Año Nuevo: anillo Cartier con esmeralda y boda en camino</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/lola-indigo-nuevo-disco-unico-concierto-espana-2027-grx/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:24:00+00:00</news:publication_date>
+      <news:title>Lola Índigo anuncia disco nuevo con canciones inéditas y un solo concierto en España en 2027: «Voy a dejárselo todo a Granada»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/tainy-bestia-7-enero-2027-penelope-cruz-teaser/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:24:00+00:00</news:publication_date>
+      <news:title>Tainy pone fecha a «BESTIA»: su segundo álbum llega el 7 de enero con un teaser narrado por Penélope Cruz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/backstreet-boys-ano-nuevo-2027-sphere-las-vegas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:24:00+00:00</news:publication_date>
+      <news:title>Los Backstreet Boys reciben 2027 en The Sphere de Las Vegas y preparan gira internacional con parada en México</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/jencarlos-canela-boda-2027-olivia-elliott/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
       <news:title>81 jugadores de LaLiga ya pueden negociar con otros clubes desde este 1 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/cachirula-dj-loojan-angel-independencia-ano-nuevo-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
-      <news:title>Cachirula cierra el Año Nuevo en el Ángel de la Independencia y anuncia seis canciones con DJ Loojan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/angel-sarante-padre-yiyo-sarante-muere/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
-      <news:title>Muere Ángel Sarante, padre de Yiyo Sarante y Julián Oro Duro: el salsero cancela sus conciertos en Estados Unidos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jaehyun-nct-gira-asia-album-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
-      <news:title>Jaehyun, de NCT, anuncia su primera gira asiática en solitario y su segundo álbum para el 25 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/freya-skye-primer-concierto-cdmx-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T07:24:00+00:00</news:publication_date>
-      <news:title>Freya Skye ofrecerá su primer concierto en la Ciudad de México el 18 de enero: boletos agotados en el Auditorio BB</news:title>
     </news:news>
   </url>
 </urlset>

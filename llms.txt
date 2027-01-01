@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (2 ene 2027, 518 total)
+## Latest stories (2 ene 2027, 522 total)
+- https://memoaponte.com/es/articulo/china-suarez-mauro-icardi-compromiso-ano-nuevo-2027/ — La China Suárez y Mauro Icardi se comprometen en Año Nuevo: anillo Cartier con esmeralda y boda en camino
+- https://memoaponte.com/es/articulo/lola-indigo-nuevo-disco-unico-concierto-espana-2027-grx/ — Lola Índigo anuncia disco nuevo con canciones inéditas y un solo concierto en España en 2027: «Voy a dejárselo todo a Granada»
+- https://memoaponte.com/es/articulo/tainy-bestia-7-enero-2027-penelope-cruz-teaser/ — Tainy pone fecha a «BESTIA»: su segundo álbum llega el 7 de enero con un teaser narrado por Penélope Cruz
+- https://memoaponte.com/es/articulo/backstreet-boys-ano-nuevo-2027-sphere-las-vegas/ — Los Backstreet Boys reciben 2027 en The Sphere de Las Vegas y preparan gira internacional con parada en México
 - https://memoaponte.com/es/articulo/jencarlos-canela-boda-2027-olivia-elliott/ — Jencarlos Canela confirma que se casa en 2027 con Olivia Elliott: «Esa era la sorpresa que yo no iba a decir»
 - https://memoaponte.com/es/articulo/danna-paola-alex-hoyer-ano-nuevo-2027-juntos/ — Danna Paola y Alex Hoyer reaparecen juntos en Año Nuevo y frenan los rumores de separación
 - https://memoaponte.com/es/articulo/silvestre-dangond-agenda-2027-vina-del-mar-vivir-bonito/ — Silvestre Dangond arranca 2027 en Ocaña y prepara dos debuts: Viña del Mar y el Estadio Monumental de Caracas
