@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (1 ene 2027, 498 total)
+## Latest stories (1 ene 2027, 502 total)
+- https://memoaponte.com/es/articulo/manuel-carrasco-campanadas-tve-puerta-sol-2027/ — Manuel Carrasco debuta en las Campanadas de TVE y despide la noche improvisando «Soy afortunado» con su guitarra
+- https://memoaponte.com/es/articulo/jojo-compromiso-emmet-cohen-nochevieja/ — JoJo anuncia su compromiso con el pianista de jazz Emmet Cohen: «Fuera: novio. Dentro: prometido»
+- https://memoaponte.com/es/articulo/bombai-benidorm-fest-2027-gira/ — Bombai inaugura 2027 cantando en directo: Benidorm Fest a la tercera y gira nacional que cierra en el Roig Arena
+- https://memoaponte.com/es/articulo/chappell-roan-segundo-album-80-escrito/ — Chappell Roan: su segundo álbum está «como un 80 % escrito» tras «quizá el peor año de mi vida»
 - https://memoaponte.com/es/articulo/rebel-wilson-confesion-ansiedad-depresion-ano-nuevo-2027/ — Rebel Wilson abre 2027 con una confesión: «He tenido que lidiar con mucha ansiedad, estrés, tristeza y depresión»
 - https://memoaponte.com/es/articulo/abraham-mateo-ano-mas-dificil-vida-2027/ — Abraham Mateo despide «el año más difícil de su vida» y brinda por lo que está por venir
 - https://memoaponte.com/es/articulo/hiba-abouk-despide-2026-playa-hijos/ — Hiba Abouk despide 2026 en la playa con sus dos hijos: «Ser su madre siempre será mi favorito»
