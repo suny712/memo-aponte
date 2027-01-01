@@ -1,7 +1,7 @@
 name: Unpack prerender
 on:
   push:
-    paths: ['memo-prerender-498.zip']
+    paths: ['memo-prerender-502.zip']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,10 +11,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o memo-prerender-498.zip
-          rm memo-prerender-498.zip
+          unzip -o memo-prerender-502.zip
+          rm memo-prerender-502.zip
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A
-          git commit -m "Prerender 498: 32 páginas limpias" || echo "nothing"
+          git commit -m "Prerender 502: 32 páginas limpias" || echo "nothing"
           git push
