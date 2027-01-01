@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/louie-perez-los-lobos-muere-73-anos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
+      <news:title>Muere Louie Pérez, cofundador y letrista principal de Los Lobos, a los 73 años</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/taylor-swift-mensaje-sorpresa-rockin-eve-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
+      <news:title>Taylor Swift sorprende con un mensaje en vídeo en el Rockin' Eve y despide 2026 «desde el sofá»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sandra-bullock-hijo-louis-17-anos-carta/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
+      <news:title>Sandra Bullock celebra los 17 años de su hijo Louis con fotos de archivo y una carta llena de humor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/laliga-81-jugadores-libres-negociar-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
+      <news:title>81 jugadores de LaLiga ya pueden negociar con otros clubes desde este 1 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/cachirula-dj-loojan-angel-independencia-ano-nuevo-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-31T19:24:00+00:00</news:publication_date>
       <news:title>«Cada día más, no menos»: Sara Stewart Brown recuerda a Jorge Lanata a dos años de su muerte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/john-legend-padre-ronald-stephens-muere-77-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:24:00+00:00</news:publication_date>
-      <news:title>John Legend despide a su padre, Ronald Lamar Stephens, muerto a los 77 años tras un cáncer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/gracie-abrams-protagonista-please-debut-actriz-a24/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:24:00+00:00</news:publication_date>
-      <news:title>Gracie Abrams no debutará con un papel pequeño: será la protagonista de Please, de A24</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/adele-rumor-album-sorpresa-fin-ano-sin-confirmacion/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:24:00+00:00</news:publication_date>
-      <news:title>El falso álbum sorpresa de Adele: un rumor de fin de año que la cantante nunca confirmó</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jj-gabriel-real-madrid-fichaje-manchester-united-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-31T17:24:00+00:00</news:publication_date>
-      <news:title>JJ Gabriel, la joya de 16 años del Manchester United, firma con el Real Madrid desde el 1 de enero</news:title>
     </news:news>
   </url>
 </urlset>
