@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/hotspanish-bellakath-varados-dubai-alerta-misiles-ano-nuevo-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:24:00+00:00</news:publication_date>
+      <news:title>HotSpanish, Bellakath y otros influencers mexicanos quedan varados en Dubái tras la alerta de misiles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/fiesta-nochevieja-los-javis-ester-exposito-mbappe-almodovar-massiel/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:24:00+00:00</news:publication_date>
+      <news:title>La fiesta de Nochevieja de Los Javis reúne a Ester Expósito, Mbappé, Almodóvar, Úrsula Corberó y Massiel en Madrid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/luz-maria-zetina-lorena-ochoa-reciben-2027-rumores-romance/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:24:00+00:00</news:publication_date>
+      <news:title>Luz María Zetina y Lorena Ochoa reciben 2027 juntas y reavivan los rumores de romance, sin confirmación oficial</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sin-gluten-temporada-2-prime-video-diego-martin-estreno-2-enero/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T17:24:00+00:00</news:publication_date>
+      <news:title>«Sin gluten» estrena su temporada 2 en Prime Video: Diego Martín vuelve como el chef Ricardo con ocho episodios</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/raul-cimas-muere-50-anos-poquita-fe-hora-chanante/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
       <news:title>Tori Anderson, de «NCIS: Hawai’i», anuncia su primer embarazo con Mitch Myers: «Agradecida por lo que viene»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/el-malilla-prometi-bolero-4-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
-      <news:title>El Malilla recibe 2027 cantando «Prometí», el bolero con el que cambia de género: estreno el 4 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/mirtha-legrand-teatro-mar-del-plata-rumbo-100-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
-      <news:title>Mirtha Legrand arranca 2027 en el teatro de Mar del Plata, rumbo a sus 100 años: gala hasta las dos de la mañana y «Las hijas» en el Atlas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/melody-luz-alex-caniggia-ano-nuevo-embarazada-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
-      <news:title>Melody Luz, embarazada y de blanco, recibió 2027 con Alex Caniggia, su hija Venezia y sus padres</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/rosalia-libro-universo-creador-tablao-grammy/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
-      <news:title>Del Tablao de Carmen a los Grammy: el libro que estudia las claves del éxito de Rosalía y sus 20 premios en una década</news:title>
     </news:news>
   </url>
 </urlset>
