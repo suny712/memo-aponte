@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (2 ene 2027, 546 total)
+## Latest stories (2 ene 2027, 550 total)
+- https://memoaponte.com/es/articulo/republica-dominicana-quince-conciertos-2027-luis-miguel-karol-g-morat/ — Quince conciertos ya tienen fecha en República Dominicana en 2027: Luis Miguel, Karol G y Morat encabezan la cartelera
+- https://memoaponte.com/es/articulo/iu-unknown-person-album-4-enero-gira-a-known-person/ — IU prepara su regreso con «Unknown Person»: nuevo álbum el 4 de enero y gira mundial «A Known Person»
+- https://memoaponte.com/es/articulo/baywatch-2027-prime-video-stephen-amell-hobie-buchannon/ — «Baywatch» vuelve en 2027: Stephen Amell es el nuevo capitán, estreno el 3 de enero en Fox y el 7 en Prime Video
+- https://memoaponte.com/es/articulo/fangoria-auditorio-nacional-21-enero-la-verdad-o-la-imaginacion/ — Fangoria alista su primer concierto propio en el Auditorio Nacional: Alaska y Nacho Canut, el 21 de enero con disco nuevo
 - https://memoaponte.com/es/articulo/camilo-gira-para-cuando-sean-mayores-mexico-espana-2027/ — Camilo confirma doce conciertos en México para su gira «Para Cuando Sean Mayores»: de Tampico a Chihuahua, y luego Ecuador, Colombia y España
 - https://memoaponte.com/es/articulo/nicole-kidman-quito-ecuador-ano-nuevo-sidney/ — Nicole Kidman sorprende paseando por Quito el primer día de 2027, horas después de recibir el Año Nuevo en Sídney
 - https://memoaponte.com/es/articulo/the-rockford-files-david-boreanaz-estreno-nbc-2-enero/ — «The Rockford Files» vuelve este 2 de enero con David Boreanaz: el detective de James Garner regresa en libertad condicional

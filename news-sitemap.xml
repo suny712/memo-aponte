@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/republica-dominicana-quince-conciertos-2027-luis-miguel-karol-g-morat/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:24:00+00:00</news:publication_date>
+      <news:title>Quince conciertos ya tienen fecha en República Dominicana en 2027: Luis Miguel, Karol G y Morat encabezan la cartelera</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/iu-unknown-person-album-4-enero-gira-a-known-person/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:24:00+00:00</news:publication_date>
+      <news:title>IU prepara su regreso con «Unknown Person»: nuevo álbum el 4 de enero y gira mundial «A Known Person»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/baywatch-2027-prime-video-stephen-amell-hobie-buchannon/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:24:00+00:00</news:publication_date>
+      <news:title>«Baywatch» vuelve en 2027: Stephen Amell es el nuevo capitán, estreno el 3 de enero en Fox y el 7 en Prime Video</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/fangoria-auditorio-nacional-21-enero-la-verdad-o-la-imaginacion/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:24:00+00:00</news:publication_date>
+      <news:title>Fangoria alista su primer concierto propio en el Auditorio Nacional: Alaska y Nacho Canut, el 21 de enero con disco nuevo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/camilo-gira-para-cuando-sean-mayores-mexico-espana-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T23:24:00+00:00</news:publication_date>
       <news:title>Los Backstreet Boys reciben 2027 en The Sphere de Las Vegas y preparan gira internacional con parada en México</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jencarlos-canela-boda-2027-olivia-elliott/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
-      <news:title>Jencarlos Canela confirma que se casa en 2027 con Olivia Elliott: «Esa era la sorpresa que yo no iba a decir»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/danna-paola-alex-hoyer-ano-nuevo-2027-juntos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
-      <news:title>Danna Paola y Alex Hoyer reaparecen juntos en Año Nuevo y frenan los rumores de separación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/silvestre-dangond-agenda-2027-vina-del-mar-vivir-bonito/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
-      <news:title>Silvestre Dangond arranca 2027 en Ocaña y prepara dos debuts: Viña del Mar y el Estadio Monumental de Caracas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/hilary-duff-mintz-plasse-bajo-nochevieja-las-vegas/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
-      <news:title>McLovin al bajo: Christopher Mintz-Plasse sorprende en la banda de Hilary Duff en Nochevieja en Las Vegas</news:title>
     </news:news>
   </url>
 </urlset>
