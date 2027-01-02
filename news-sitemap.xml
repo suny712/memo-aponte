@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/paul-mescal-gracie-abrams-compromiso-anillo-29-diciembre/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T19:24:00+00:00</news:publication_date>
+      <news:title>Paul Mescal y Gracie Abrams anuncian su compromiso tras más de dos años de relación</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/def-leppard-long-live-documental-50-anos-estreno-25-febrero/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T19:24:00+00:00</news:publication_date>
+      <news:title>Def Leppard celebrará sus 50 años con «Long Live Def Leppard», su primer documental autorizado, en cines el 25 de febrero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/tom-holland-actor-mas-taquillero-historia-supera-zoe-saldana/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T19:24:00+00:00</news:publication_date>
+      <news:title>Tom Holland supera a Zoe Saldaña y se convierte en el actor más taquillero de la historia del cine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/bruno-mars-record-billboard-i-just-might-49-semanas/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T19:24:00+00:00</news:publication_date>
+      <news:title>Bruno Mars supera a The Weeknd y establece un nuevo récord histórico en Billboard con «I Just Might»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/hotspanish-bellakath-varados-dubai-alerta-misiles-ano-nuevo-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-02T05:24:00+00:00</news:publication_date>
       <news:title>Reba McEntire y Rex Linn ya piensan en fecha: «Todavía no estamos casados, pero lo estaremos; creo que será la próxima primavera»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/aymee-nuviola-bailame-lento-8-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
-      <news:title>Aymée Nuviola abre 2027 en clave romántica: «Báilame lento», su nuevo sencillo, llega el 8 de enero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/duki-emilia-gira-23-provincias-argentina-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
-      <news:title>Duki recibió 2027 con Emilia y anunció una gira por las 23 provincias argentinas: «Agárrense porque lo rompo todo»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/louis-tomlinson-gira-sudamerica-mexico-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
-      <news:title>Louis Tomlinson revela sus planes para 2027: gira por Chile, Argentina, Brasil y México, jurado con Simon Cowell y nuevo disco en camino</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/tori-anderson-embarazada-primer-hijo-mitch-myers/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
-      <news:title>Tori Anderson, de «NCIS: Hawai’i», anuncia su primer embarazo con Mitch Myers: «Agradecida por lo que viene»</news:title>
     </news:news>
   </url>
 </urlset>
