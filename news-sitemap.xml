@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/alice-wonder-nuevo-disco-concierto-madrid-3-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T05:24:00+00:00</news:publication_date>
+      <news:title>Alice Wonder empieza 2027 sin encajar en expectativas ajenas: concierto íntimo en Madrid el 3 de enero y nuevo disco producido por ella misma</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/dellafuente-cinco-conciertos-movistar-arena-septiembre-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T05:24:00+00:00</news:publication_date>
+      <news:title>Dellafuente rompe su silencio: «2027 es un año bisagra», muchas canciones nuevas y cinco conciertos en el Movistar Arena de Madrid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/anne-hathaway-quiere-colaborar-taylor-swift-inarritu-los-javis/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T05:24:00+00:00</news:publication_date>
+      <news:title>Anne Hathaway lo dice sin dudar: «Cualquier cosa que Taylor Swift quiera hacer, yo me apunto», y también sueña con Iñárritu y Los Javis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/reba-mcentire-rex-linn-boda-primavera-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T05:24:00+00:00</news:publication_date>
+      <news:title>Reba McEntire y Rex Linn ya piensan en fecha: «Todavía no estamos casados, pero lo estaremos; creo que será la próxima primavera»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/aymee-nuviola-bailame-lento-8-enero-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
       <news:title>Soulja Boy afronta dos cargos de felonía por drogas en Georgia y podría enfrentar hasta 10 años de prisión</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/manuel-carrasco-campanadas-tve-puerta-sol-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T13:24:00+00:00</news:publication_date>
-      <news:title>Manuel Carrasco debuta en las Campanadas de TVE y despide la noche improvisando «Soy afortunado» con su guitarra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jojo-compromiso-emmet-cohen-nochevieja/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T13:24:00+00:00</news:publication_date>
-      <news:title>JoJo anuncia su compromiso con el pianista de jazz Emmet Cohen: «Fuera: novio. Dentro: prometido»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/bombai-benidorm-fest-2027-gira/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T13:24:00+00:00</news:publication_date>
-      <news:title>Bombai inaugura 2027 cantando en directo: Benidorm Fest a la tercera y gira nacional que cierra en el Roig Arena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/chappell-roan-segundo-album-80-escrito/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T13:24:00+00:00</news:publication_date>
-      <news:title>Chappell Roan: su segundo álbum está «como un 80 % escrito» tras «quizá el peor año de mi vida»</news:title>
     </news:news>
   </url>
 </urlset>

@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (2 ene 2027, 530 total)
+## Latest stories (2 ene 2027, 534 total)
+- https://memoaponte.com/es/articulo/alice-wonder-nuevo-disco-concierto-madrid-3-enero-2027/ — Alice Wonder empieza 2027 sin encajar en expectativas ajenas: concierto íntimo en Madrid el 3 de enero y nuevo disco producido por ella misma
+- https://memoaponte.com/es/articulo/dellafuente-cinco-conciertos-movistar-arena-septiembre-2027/ — Dellafuente rompe su silencio: «2027 es un año bisagra», muchas canciones nuevas y cinco conciertos en el Movistar Arena de Madrid
+- https://memoaponte.com/es/articulo/anne-hathaway-quiere-colaborar-taylor-swift-inarritu-los-javis/ — Anne Hathaway lo dice sin dudar: «Cualquier cosa que Taylor Swift quiera hacer, yo me apunto», y también sueña con Iñárritu y Los Javis
+- https://memoaponte.com/es/articulo/reba-mcentire-rex-linn-boda-primavera-2027/ — Reba McEntire y Rex Linn ya piensan en fecha: «Todavía no estamos casados, pero lo estaremos; creo que será la próxima primavera»
 - https://memoaponte.com/es/articulo/aymee-nuviola-bailame-lento-8-enero-2027/ — Aymée Nuviola abre 2027 en clave romántica: «Báilame lento», su nuevo sencillo, llega el 8 de enero
 - https://memoaponte.com/es/articulo/duki-emilia-gira-23-provincias-argentina-2027/ — Duki recibió 2027 con Emilia y anunció una gira por las 23 provincias argentinas: «Agárrense porque lo rompo todo»
 - https://memoaponte.com/es/articulo/louis-tomlinson-gira-sudamerica-mexico-2027/ — Louis Tomlinson revela sus planes para 2027: gira por Chile, Argentina, Brasil y México, jurado con Simon Cowell y nuevo disco en camino
