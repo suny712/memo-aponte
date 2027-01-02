@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/aymee-nuviola-bailame-lento-8-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
+      <news:title>Aymée Nuviola abre 2027 en clave romántica: «Báilame lento», su nuevo sencillo, llega el 8 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/duki-emilia-gira-23-provincias-argentina-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
+      <news:title>Duki recibió 2027 con Emilia y anunció una gira por las 23 provincias argentinas: «Agárrense porque lo rompo todo»</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/louis-tomlinson-gira-sudamerica-mexico-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
+      <news:title>Louis Tomlinson revela sus planes para 2027: gira por Chile, Argentina, Brasil y México, jurado con Simon Cowell y nuevo disco en camino</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/tori-anderson-embarazada-primer-hijo-mitch-myers/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T03:24:00+00:00</news:publication_date>
+      <news:title>Tori Anderson, de «NCIS: Hawai’i», anuncia su primer embarazo con Mitch Myers: «Agradecida por lo que viene»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/el-malilla-prometi-bolero-4-enero-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T13:24:00+00:00</news:publication_date>
       <news:title>Chappell Roan: su segundo álbum está «como un 80 % escrito» tras «quizá el peor año de mi vida»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/rebel-wilson-confesion-ansiedad-depresion-ano-nuevo-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T11:24:00+00:00</news:publication_date>
-      <news:title>Rebel Wilson abre 2027 con una confesión: «He tenido que lidiar con mucha ansiedad, estrés, tristeza y depresión»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/abraham-mateo-ano-mas-dificil-vida-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T11:24:00+00:00</news:publication_date>
-      <news:title>Abraham Mateo despide «el año más difícil de su vida» y brinda por lo que está por venir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/hiba-abouk-despide-2026-playa-hijos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T11:24:00+00:00</news:publication_date>
-      <news:title>Hiba Abouk despide 2026 en la playa con sus dos hijos: «Ser su madre siempre será mi favorito»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/chiara-ferragni-recibe-2027-egipto/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T11:24:00+00:00</news:publication_date>
-      <news:title>Chiara Ferragni recibe 2027 de viaje por Egipto y marca el tono viajero del Año Nuevo de las estrellas</news:title>
     </news:news>
   </url>
 </urlset>
