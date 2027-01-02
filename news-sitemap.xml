@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/camilo-gira-para-cuando-sean-mayores-mexico-espana-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:24:00+00:00</news:publication_date>
+      <news:title>Camilo confirma doce conciertos en México para su gira «Para Cuando Sean Mayores»: de Tampico a Chihuahua, y luego Ecuador, Colombia y España</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/nicole-kidman-quito-ecuador-ano-nuevo-sidney/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:24:00+00:00</news:publication_date>
+      <news:title>Nicole Kidman sorprende paseando por Quito el primer día de 2027, horas después de recibir el Año Nuevo en Sídney</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/the-rockford-files-david-boreanaz-estreno-nbc-2-enero/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:24:00+00:00</news:publication_date>
+      <news:title>«The Rockford Files» vuelve este 2 de enero con David Boreanaz: el detective de James Garner regresa en libertad condicional</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/sandra-itzel-continental-mx-jugueton-sin-condiciones-bemba-colora/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T11:24:00+00:00</news:publication_date>
+      <news:title>Sandra Itzel y La Continental MX arrancan 2027 en el Juguetón: «Sin Condiciones», tributo a Celia Cruz y gira desde febrero</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/ricardo-arjona-error-ano-disco-de-todo-un-poco/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T21:24:00+00:00</news:publication_date>
       <news:title>McLovin al bajo: Christopher Mintz-Plasse sorprende en la banda de Hilary Duff en Nochevieja en Las Vegas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/kim-kardashian-lewis-hamilton-2027-enamorados/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
-      <news:title>Kim Kardashian y Lewis Hamilton empiezan 2027 enamorados tras un año de rumores que se hicieron visibles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/jimena-baron-ano-nuevo-mari-donante-rinon-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
-      <news:title>Jimena Barón recibe 2027 junto a Mari, la mujer que le donó un riñón: «¡Feliz vida nueva para mí!»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/millie-bobby-brown-4-of-us-4-ever-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
-      <news:title>Millie Bobby Brown recibe 2027 en familia con Jake Bongiovi y sus dos hijos: «4 of us 4 ever»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/vanessa-hudgens-nochevieja-batido-hijo-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
-      <news:title>Vanessa Hudgens celebra no salir en Nochevieja: «Puedes ponerte lo que quieras y limpiar el batido de tu hijo»</news:title>
     </news:news>
   </url>
 </urlset>
