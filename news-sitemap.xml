@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/el-malilla-prometi-bolero-4-enero-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
+      <news:title>El Malilla recibe 2027 cantando «Prometí», el bolero con el que cambia de género: estreno el 4 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/mirtha-legrand-teatro-mar-del-plata-rumbo-100-anos/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
+      <news:title>Mirtha Legrand arranca 2027 en el teatro de Mar del Plata, rumbo a sus 100 años: gala hasta las dos de la mañana y «Las hijas» en el Atlas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/melody-luz-alex-caniggia-ano-nuevo-embarazada-2027/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
+      <news:title>Melody Luz, embarazada y de blanco, recibió 2027 con Alex Caniggia, su hija Venezia y sus padres</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/rosalia-libro-universo-creador-tablao-grammy/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T01:24:00+00:00</news:publication_date>
+      <news:title>Del Tablao de Carmen a los Grammy: el libro que estudia las claves del éxito de Rosalía y sus 20 premios en una década</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/china-suarez-mauro-icardi-compromiso-ano-nuevo-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T11:24:00+00:00</news:publication_date>
       <news:title>Chiara Ferragni recibe 2027 de viaje por Egipto y marca el tono viajero del Año Nuevo de las estrellas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/louie-perez-los-lobos-muere-73-anos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
-      <news:title>Muere Louie Pérez, cofundador y letrista principal de Los Lobos, a los 73 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/taylor-swift-mensaje-sorpresa-rockin-eve-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
-      <news:title>Taylor Swift sorprende con un mensaje en vídeo en el Rockin' Eve y despide 2026 «desde el sofá»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/sandra-bullock-hijo-louis-17-anos-carta/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
-      <news:title>Sandra Bullock celebra los 17 años de su hijo Louis con fotos de archivo y una carta llena de humor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/laliga-81-jugadores-libres-negociar-enero-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T09:24:00+00:00</news:publication_date>
-      <news:title>81 jugadores de LaLiga ya pueden negociar con otros clubes desde este 1 de enero</news:title>
     </news:news>
   </url>
 </urlset>
