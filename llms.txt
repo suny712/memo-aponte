@@ -38,6 +38,12 @@ Full terms: https://memoaponte.com/#/es/datos
   article reactions, share-format copy buttons and reading-comfort controls
   (line spacing, contrast, voice speed): https://memoaponte.com/es/
 
+## Latest stories (3 January 2027)
+- https://memoaponte.com/es/articulo/dolly-parton-desfile-rosas-pasadena-homenaje-2-enero/ — Dolly Parton, gran mariscal póstuma de un Desfile de las Rosas aplazado por la tormenta
+- https://memoaponte.com/es/articulo/rafa-benitez-ipswich-regreso-premier-league-2027/ — Rafa Benítez regresa a la Premier League para rescatar al Ipswich Town
+- https://memoaponte.com/es/articulo/stray-kids-tres-albumes-2027-step-out-lee-know/ — Stray Kids promete tres álbumes en 2027: Lee Know abre el año con «KNOW»
+- https://memoaponte.com/es/articulo/elle-fanning-anillo-compromiso-gus-wenner-dakota/ — Elle Fanning presume su anillo de compromiso junto a Dakota y deja a 2027 una vara muy alta
+
 ## Sections
 
 - Home / Inicio: https://memoaponte.com/es/
@@ -55,7 +61,8 @@ Full terms: https://memoaponte.com/#/es/datos
 - Contact: https://memoaponte.com/es/pagina/contacto/
 - YouTube: https://www.youtube.com/@memoapont
 
-- Latest-news timeline, topic hubs with follow-topic (device-only), newsroom
+- Live mode (Modo directo) new-story alerts, 60-second key points and
+  Memo verification box on articles, plus latest-news timeline, topic hubs with follow-topic (device-only), newsroom
   and editorial-standards page, native share/print and on-device new-story
   alerts: https://memoaponte.com/#/es/temas and
   https://memoaponte.com/#/es/redaccion
