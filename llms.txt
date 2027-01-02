@@ -78,7 +78,11 @@ Full terms: https://memoaponte.com/#/es/datos
 
 Features batch 4: guides/specials with real counts, En fotos gallery with credits, search with section/date filters, HTML site map, article breadcrumb + What we know/source/newsroom box + related topic chips, skip-to-content accessibility link. UI in 8 languages.
 
-## Latest stories (2 ene 2027, 538 total)
+## Latest stories (2 ene 2027, 542 total)
+- https://memoaponte.com/es/articulo/ricardo-arjona-error-ano-disco-de-todo-un-poco/ — Ricardo Arjona se equivoca de año al despedir 2026 y sus fans no lo dejan pasar: así arranca su 2027 de disco nuevo y 28 conciertos
+- https://memoaponte.com/es/articulo/justin-bieber-empuja-fotografo-aspen-ano-nuevo/ — Justin Bieber empuja a un fotógrafo en Aspen en plena Nochevieja: el video que empañó su Año Nuevo con Hailey
+- https://memoaponte.com/es/articulo/carlos-sadness-deuda-mexico-gira-auditorio-nacional/ — Carlos Sadness se siente en deuda con México: gira de enero, Auditorio Nacional el 5 de febrero y un disco sobre el deseo
+- https://memoaponte.com/es/articulo/este-no-era-el-plan-juanpa-zurita-macarena-achaga-cines/ — «Este no era el plan»: Juanpa Zurita y Macarena Achaga abren 2027 en los cines de México con una bebé que lo cambia todo
 - https://memoaponte.com/es/articulo/festival-actual-2027-logrono-ivan-ferreiro-xoel-lopez/ — El Festival Actual abre el año cultural en Logroño: Iván Ferreiro y Xoel López estrenan el escenario principal este 2 de enero
 - https://memoaponte.com/es/articulo/feria-manizales-70-ediciones-juanes-marc-anthony/ — La Feria de Manizales cumple 70 ediciones: Juanes en el Gran Pregón gratuito y Marc Anthony en el gran concierto del 9 de enero
 - https://memoaponte.com/es/articulo/andrew-lloyd-webber-find-the-mona-lisa-musical-londres/ — Andrew Lloyd Webber ya tiene título y estrella secreta: «Find the Mona Lisa», el musical del robo del Louvre que apunta a Londres en otoño de 2027

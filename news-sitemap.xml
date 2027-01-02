@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/ricardo-arjona-error-ano-disco-de-todo-un-poco/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:24:00+00:00</news:publication_date>
+      <news:title>Ricardo Arjona se equivoca de año al despedir 2026 y sus fans no lo dejan pasar: así arranca su 2027 de disco nuevo y 28 conciertos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/justin-bieber-empuja-fotografo-aspen-ano-nuevo/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:24:00+00:00</news:publication_date>
+      <news:title>Justin Bieber empuja a un fotógrafo en Aspen en plena Nochevieja: el video que empañó su Año Nuevo con Hailey</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/carlos-sadness-deuda-mexico-gira-auditorio-nacional/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:24:00+00:00</news:publication_date>
+      <news:title>Carlos Sadness se siente en deuda con México: gira de enero, Auditorio Nacional el 5 de febrero y un disco sobre el deseo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/este-no-era-el-plan-juanpa-zurita-macarena-achaga-cines/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T09:24:00+00:00</news:publication_date>
+      <news:title>«Este no era el plan»: Juanpa Zurita y Macarena Achaga abren 2027 en los cines de México con una bebé que lo cambia todo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/festival-actual-2027-logrono-ivan-ferreiro-xoel-lopez/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T19:24:00+00:00</news:publication_date>
       <news:title>Vanessa Hudgens celebra no salir en Nochevieja: «Puedes ponerte lo que quieras y limpiar el batido de tu hijo»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/bts-mikrokosmos-seul-ano-nuevo-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
-      <news:title>«Mikrokosmos» de BTS suena en la cuenta atrás de Seúl y los fans lo celebran como el himno de entrada a 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/paris-hilton-seychelles-ano-nuevo-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
-      <news:title>Paris Hilton recibe 2027 en una isla privada de Seychelles, en yate y rodeada de sus hijos pequeños</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/maluma-medellin-feliz-ano-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
-      <news:title>Maluma saluda 2027 desde Medellín con una foto familiar y un mensaje mínimo: «Feliz Año»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/ana-de-armas-beto-montenegro-2027/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
-      <news:title>Ana de Armas y Beto Montenegro empiezan 2027 como una de las parejas a seguir del año</news:title>
     </news:news>
   </url>
 </urlset>
