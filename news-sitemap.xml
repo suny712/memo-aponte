@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://memoaponte.com/es/articulo/festival-actual-2027-logrono-ivan-ferreiro-xoel-lopez/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T07:24:00+00:00</news:publication_date>
+      <news:title>El Festival Actual abre el año cultural en Logroño: Iván Ferreiro y Xoel López estrenan el escenario principal este 2 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/feria-manizales-70-ediciones-juanes-marc-anthony/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T07:24:00+00:00</news:publication_date>
+      <news:title>La Feria de Manizales cumple 70 ediciones: Juanes en el Gran Pregón gratuito y Marc Anthony en el gran concierto del 9 de enero</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/andrew-lloyd-webber-find-the-mona-lisa-musical-londres/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T07:24:00+00:00</news:publication_date>
+      <news:title>Andrew Lloyd Webber ya tiene título y estrella secreta: «Find the Mona Lisa», el musical del robo del Louvre que apunta a Londres en otoño de 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://memoaponte.com/es/articulo/jessica-alba-cash-warren-pension-sag-divorcio/</loc>
+    <news:news>
+      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2027-01-02T07:24:00+00:00</news:publication_date>
+      <news:title>Jessica Alba compartirá su pensión de actriz con Cash Warren: recibirá el 50 % de lo acumulado durante el matrimonio, de por vida</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://memoaponte.com/es/articulo/alice-wonder-nuevo-disco-concierto-madrid-3-enero-2027/</loc>
     <news:news>
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
@@ -222,38 +254,6 @@
       <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2027-01-01T17:24:00+00:00</news:publication_date>
       <news:title>Ana de Armas y Beto Montenegro empiezan 2027 como una de las parejas a seguir del año</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/alejandra-guzman-revancha-2027-cadera/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
-      <news:title>Alejandra Guzmán promete revancha en 2027 tras su cadera: «El que viene, viene bien duro. Ahí les va la mía»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/dave-chappelle-broma-andy-cohen-compromiso-cnn/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
-      <news:title>Dave Chappelle desata críticas por su broma sobre el compromiso de Andy Cohen en directo en CNN: «Pensé que eras la esposa»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/gisele-bundchen-despide-2026-momentos-preciosos/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
-      <news:title>Gisele Bündchen despide 2026 con sus «momentos preciosos»: sus tres hijos, Joaquim Valente y una foto en muletas de Victoria's Secret</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://memoaponte.com/es/articulo/soulja-boy-cargos-felonia-drogas-georgia/</loc>
-    <news:news>
-      <news:publication><news:name>Memo Aponte</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2027-01-01T15:24:00+00:00</news:publication_date>
-      <news:title>Soulja Boy afronta dos cargos de felonía por drogas en Georgia y podría enfrentar hasta 10 años de prisión</news:title>
     </news:news>
   </url>
 </urlset>
